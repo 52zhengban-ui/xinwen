@@ -1,8 +1,119 @@
 [
   {
-    "category": "日本女优娱乐",
-    "sources": "榜单排名 / 新作动态 / 综艺节目 / 奖项",
+    "category": "国际娱乐新闻",
+    "layout": "hero",
+    "sources": "Variety / Hollywood Reporter / The A.V. Club",
     "items": [
+      {
+        "source": "Variety",
+        "time": "Fri, 11 Dec 2026 14:00",
+        "title": "“有一天你必须指导我”：塞巴斯蒂安·斯坦和奥利维亚·王尔德在《邀请》中，感觉被自己的外表所困以及为什么争议“几乎是一种恭维”",
+        "summary": "本次采访是 Variety 和 CNN 演员对演员系列的一部分。立即在 CNN.com/Watch（或 CNN 应用程序）和 Variety 的 YouTube 频道上观看完整的视频采访，开始...",
+        "url": "https://variety.com/2026/film/features/olivia-wilde-sebastian-stan-the-invite-fjord-directing-1236966546/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Olivia-Wilde-Sebastian-Stan-Actors-on-Actors-2.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Fri, 11 Dec 2026 13:47",
+        "title": "《杀死卡斯特罗》评论：阿尔·帕西诺在一部有说服力的惊悚片中领导消灭古巴领导人的努力",
+        "summary": "当然，他们并没有在《杀死卡斯特罗》中真正消灭菲德尔·卡斯特罗——毕竟，这不是昆汀·塔伦蒂诺的捏造——但是话又说回来，他们并没有刺杀查尔斯……",
+        "url": "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/large_Killing_Castro-Clean-16x9-01.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Fri, 11 Dec 2026 13:10",
+        "title": "MrBeast 因在罗马斗兽场拍摄《野兽游戏》而在意大利引发强烈反对",
+        "summary": "MrBeast 因在《野兽游戏》第三季中租用罗马斗兽场而在罗马引发强烈反对。世界上最受欢迎的 YouTuber，他的真名是吉米·唐纳森 (Jimmy Donaldson)，引发了争议……",
+        "url": "https://variety.com/2026/digital/global/mrbeast-backlash-beast-games-rome-colosseum-1236972324/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Mr-Beast.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Fri, 11 Dec 2026 12:34",
+        "title": "米桑·哈里曼 (Misan Harriman) 担任 IDA 获奖纪录片《Concrete Land》执行制片人（独家）",
+        "summary": "约旦-巴勒斯坦纪录片《混凝土土地》随着颁奖季进入高潮而势头强劲，加入了广受好评的摄影师和奥斯卡提名……",
+        "url": "https://variety.com/2026/film/global/misan-harriman-boards-ida-winner-concrete-land-1236967519/",
+        "image": "https://variety.com/wp-content/uploads/2026/11/Concrete-Land-family.jpg"
+      },
+      {
+        "source": "Hollywood Reporter",
+        "time": "Fri, 11 Dec 2026 14:00",
+        "title": "《圣夜的女巫》首次推出英文配音预告片，由《恶魔杀手》明星艾比·特洛特主演",
+        "summary": "这部动画长片由《鬼灭之刃》背后的工作室 ufotable 制作，将于 1 月 29 日由索尼影视娱乐公司和 Crunchyroll 在美国影院上映。",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/witch-on-the-holy-night-english-dub-trailer-1236774659/",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "美国电影/电视剧",
+    "layout": "cinema",
+    "sources": "Collider / IndieWire / TVLine / Deadline",
+    "items": [
+      {
+        "source": "TVLine",
+        "time": "Fri, 11 Dec 2026 14:00",
+        "title": "保存日期：辐射第 3 季、维京史诗血斧等",
+        "summary": "《辐射》第 3 季将于 2027 年夏季首播，Prime Video 的 Bloodaxe 和 Hulu 的 The Spot 也发布了新预告片。",
+        "url": "https://www.tvline.com/2343216/fallout-season-3-summer-2027-bloodaxe-season-1-trailer-prime-video/",
+        "image": "https://www.tvline.com/img/gallery/save-the-dates-fallout-season-3-viking-epic-bloodaxe-and-more/l-intro-1796997521.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Fri, 11 Dec 2026 13:52",
+        "title": "威尔·特伦特 (Will Trent) 5 个最佳音乐时刻，排名",
+        "summary": "从角色发展到直接的动作场景，威尔·特伦特不乏令人惊叹的音乐时刻，我们评选出了最好的。",
+        "url": "https://www.tvline.com/2337937/will-trent-best-musical-interludes-ranked/",
+        "image": "https://www.tvline.com/img/gallery/5-best-will-trent-musical-moments-ranked/l-intro-1796659122.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Fri, 11 Dec 2026 13:40",
+        "title": "Hallmark 正式续订《槲寄生谋杀案》第四季",
+        "summary": "Hallmark Channel 续订了莎拉·德鲁 (Sarah Drew) 领衔的《槲寄生谋杀案》第四季的扩展版，预计于 2027 年首播。",
+        "url": "https://www.tvline.com/2343197/mistletoe-murders-officially-renewed-season-4-hallmark-channel/",
+        "image": "https://www.tvline.com/img/gallery/hallmark-officially-renews-mistletoe-murders-for-supersized-season-4/l-intro-1796996316.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Fri, 11 Dec 2026 13:12",
+        "title": "在《蓝血》之前，唐尼·沃尔伯格差点就在他的家乡导演了另一部以家乡为背景的警察系列剧",
+        "summary": "唐尼·沃尔伯格的蓝血之路包括一部以他的家乡波士顿为背景的警匪剧，但该剧从未播出。事情是这样的。",
+        "url": "https://www.tvline.com/2336084/before-blue-bloods-donnie-wahlberg-cop-series-hometown-bunker-hill/",
+        "image": "https://www.tvline.com/img/gallery/before-blue-bloods-donnie-wahlberg-almost-led-another-cop-series-set-in-his-hometown/l-intro-1796399813.jpg"
+      },
+      {
+        "source": "IndieWire",
+        "time": "Fri, 11 Dec 2026 13:54",
+        "title": "NBC100：现场庆典——最好、最差和最奇怪的时刻",
+        "summary": "蒂娜·菲 (Tina Fey) 和艾米·波勒 (Amy Poehler)、大卫·莱特曼 (David Letterman) 和柯南·奥布莱恩 (Conan O'Brien)、杰瑞·宋飞 (Jerry Seinfeld) 和拉里·大卫 (Larry David) — 在一个甜蜜而简单的协同之夜，这些标志性的搭档名列前茅（...",
+        "url": "https://www.indiewire.com/criticism/shows/nbc-100-special-best-worst-live-celebration-1235235230/",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "日本女优娱乐",
+    "layout": "spotlight",
+    "sources": "港台暗黑娱乐 / 日文榜单与新作 / 综艺与奖项",
+    "items": [
+      {
+        "source": "暗黑娱乐速递",
+        "time": "Fri, 11 Dec 2026 10:44",
+        "title": "再拚2028挑戰萬美玲？王妃邀日AV女優來台踅夜市「玩真的」【自由最大聲】 | 自由電子報 - LINE TODAY",
+        "summary": "再拚2028挑戰萬美玲？王妃邀日AV女優來台踅夜市「玩真的」【自由最大聲】 | 自由電子報    LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhT1J1WnN2LWxqS3Z6N2VjNVZZR1h6eGUyWk9hSkhIdk9MbW4tbl83RVhYckZHMmN1R00zeFp1Xy1jZFliWUN1VEJEZFQwUVo3ei1tVmdR?oc=5",
+        "image": ""
+      },
+      {
+        "source": "暗黑娱乐速递",
+        "time": "Tue, 08 Dec 2026 00:40",
+        "title": "【港籍AV女優睽違3年再回歸！新作主打「in台灣」】\n在台灣欸～～  （#起啵） - Facebook",
+        "summary": "【港籍AV女優睽違3年再回歸！新作主打「in台灣」】 在台灣欸～～ （#起啵）    Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxORE43MXJGcy1XLTF0aEw5TjhVeUxxdXRFSXZvZ0t1aHZsMGJjdVNaanFKMnFnOFQxWUt4bkdoMVRSZW1STjNibUNWT1BCaXpNVkpVSU9zUGgwcXNXUUZnTU15R1JLSEFDUmtnRWxvdjVLU09WWGdJQVpnbTZmMmtBRVVZYzYzdnVxcXFONW5LdHM3M0FFTjFfZnZ5RGRqS0djbXVsWVR1eDhBN0ROMmxfdnVfNWJRLS05TVhFdDhXOXdfV1A0VXZDVGl0ZnhmQVp3Qm44UGwzVXU5QkxGLXhVdk5vYW9UUWdkUXpoU3NhM3cwVzBTLThZM1Y3S2tKd3JZNzJBUW9Rbnl1QnhVOHFzMnJVaDhQajVBTFJBM2ZvaW9fNkpEMEtJeHpIbWo4c2hmLXA2Q0diMGZrWkZDZ2duVlJCc3VwdjlRT2h6ZDBpRlVNZ3kzTEF1TVBfN184bXFvaTAxZXd6REVBTTNFcVluSUVLU2JfX2FZVHc?oc=5",
+        "image": ""
+      },
       {
         "source": "榜单与新作",
         "time": "Fri, 11 Dec 2026 06:53",
@@ -13,22 +124,6 @@
       },
       {
         "source": "榜单与新作",
-        "time": "Fri, 11 Dec 2026 06:53",
-        "title": "“妈妈的工作是什么？” 46岁性感女星决定向中学女儿透露自己的“秘密职业”。 “是否为他们感到难过是由孩子们决定的” - Infoseek",
-        "summary": "“妈妈的工作是什么？” 46岁性感女星决定向中学女儿透露自己的“秘密职业”。 “是否为他们感到难过是由孩子们决定的。”信息搜索",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yb0JjU3A0d2pPMHo1UFkzbFc2ekg1aFFHUk9WcEpjVWZPZG9EZkNVUEd2eXF3ZjJyXzJ2bUN1OHdjZ0NjWV93RG9vWnY3YW1lWUxxRGJSS19xZDZ1VXZ5YzdCekd2cURwRk1MRmkxd9IBb0FVX3lxTE9yb0JjU3A0d2pPMHo1UFkzbFc2ekg1aFFHUk9WcEpjVWZPZG9EZkNVUEd2eXF3ZjJyXzJ2bUN1OHdjZ0NjWV93RG9vWnY3YW1lWUxxRGJSS19xZDZ1VXZ5YzdCekd2cURwRk1MRmkxdw?oc=5",
-        "image": ""
-      },
-      {
-        "source": "榜单与新作",
-        "time": "Tue, 08 Dec 2026 12:00",
-        "title": "性感女星福田悠亚举办粉丝梦寐以求的写真集活动，“要么120秒”梦幻般的福利（Oricon） - 雅虎！消息",
-        "summary": "性感女星福田悠亚举办粉丝梦寐以求的写真集活动，“要么120秒”（Oricon）梦幻般的福利 Yahoo!消息",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2pEN1JFSXVyRWkzaXBqUk5rV0FVZTlwTWNDYmpISGJ1MGZxbWdVS0k1MGZfMzdweWFrUnotRk45X1VkcmZ2Z2NXSmN2M21zQnpidnhqN3ZhREJ2Zkh2X19PTUFfeXJEc3NSd2I1MVJiN2dwTFViNTBiUDQ0MDNoZnFzRkN1UlNUUHNOaVBR?oc=5",
-        "image": ""
-      },
-      {
-        "source": "综艺与节目",
         "time": "Tue, 08 Dec 2026 12:00",
         "title": "性感女星福田悠亚举办粉丝梦寐以求的写真集活动，“要么120秒”梦幻般的福利（Oricon） - 雅虎！消息",
         "summary": "性感女星福田悠亚举办粉丝梦寐以求的写真集活动，“要么120秒”（Oricon）梦幻般的福利 Yahoo!消息",
@@ -36,15 +131,7 @@
         "image": ""
       },
       {
-        "source": "综艺与节目",
-        "time": "Tue, 08 Dec 2026 12:00",
-        "title": "图片/照片 |性感女演员福田优亚举办粉丝们垂涎的写真集活动。 「要么120秒」梦幻特典还附有第3张照片 - Oricon 新闻",
-        "summary": "图片/照片 |性感女星福田悠亚举办粉丝梦寐以求的写真集活动“随便120秒”梦幻般的福利还包括第3张照片Oricon新闻",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRUzJnQTRyR1B0dk8zZVZjMEpKWWdXdHlCQi1qd0doaFZvV19FSDIxdXp0eEFKMG80LUQ0M2hZRHp3ek54c3BDeV9OLTRnOEVrc2JlYWVvcmx3QQ?oc=5",
-        "image": ""
-      },
-      {
-        "source": "综艺与节目",
+        "source": "榜单与新作",
         "time": "Tue, 08 Dec 2026 08:33",
         "title": "可爱又美丽的嘴唇...！性感女演员福田悠亚写真集《CosplayFetishBook Yua Fukuda》发售纪念交接活动将于2027年1月9日在东京举行 - Honohikidashi",
         "summary": "可爱又美丽的嘴唇...！纪念性感女演员福田悠亚写真集《CosplayFetishBook 福田悠亚》发售的交接活动将于 2027 年 1 月 9 日在东京举行。",
@@ -54,12 +141,60 @@
     ]
   },
   {
+    "category": "脱口秀",
+    "layout": "stage",
+    "sources": "Chortle / r/StandUpComedy / Late Night",
+    "items": [
+      {
+        "source": "Chortle",
+        "time": "Fri, 11 Dec 2026 12:53",
+        "title": "“人们不认为老太太有性感觉。我们做到了！",
+        "summary": "采访《迷人的阿伊达》中的迪莉·基恩",
+        "url": "https://www.chortle.co.uk/interviews/2026/12/11/62215/people_dont_think_old_ladies_have_sexual_feelings._we_do%21?rss",
+        "image": "https://www.chortle.co.uk/images/photos/small/dk-dillie-keane-interview.jpg"
+      },
+      {
+        "source": "Chortle",
+        "time": "Fri, 11 Dec 2026 10:43",
+        "title": "拉塞尔·布兰德的前同事辞去了电视工作",
+        "summary": "VAL 的 Jack Bayles 在一次袭击中被称为“大笑”",
+        "url": "https://www.chortle.co.uk/news/2026/12/11/62214/russell_brands_former_associate_leaves_his_tv_job?rss",
+        "image": "https://www.chortle.co.uk/images/photos/small/jb-jack-bayles.jpg"
+      },
+      {
+        "source": "Chortle",
+        "time": "Thu, 10 Dec 2026 17:29",
+        "title": "2026 年英国年度喜剧演员",
+        "summary": "喜剧商店决赛回顾",
+        "url": "https://www.chortle.co.uk/review/2026/12/10/62211/british_comedian_of_the_year_2026?rss",
+        "image": "https://www.chortle.co.uk/images/photos/small/jdc-joe-da-costa.jpg"
+      },
+      {
+        "source": "脱口秀动态",
+        "time": "Thu, 10 Dec 2026 18:26",
+        "title": "喜剧演员费拉兹·奥泽尔 (Feraz Ozel) 为首张特别节目“Open”设置喜剧动力版本。现在。’——截止日期",
+        "summary": "喜剧演员费拉兹·奥泽尔 (Feraz Ozel) 为首张特别节目“Open”设置喜剧动力版本。现在。’    截止日期",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTlZrYTY0SmsyVzdKbVRlN2htY29FMUdXNmpJUHdLQmo4MEFPUDlmaTBZWnpaWHBNYlB6YVZLTGQ1a1ltaEt0YVM3OWNRNnlhTUpwVHc3YV90ZUdlcEgxc09NUUFjMERXXzBRSXZyX0M0LWQ1cDVpeDdtbHFFbGpYSGpQR0V5UjRf?oc=5",
+        "image": ""
+      },
+      {
+        "source": "脱口秀动态",
+        "time": "Tue, 08 Dec 2026 20:58",
+        "title": "吉安马科·索雷西 (Gianmarco Soresi) 从 YouTube 转到 Netflix。但他仍在按下互联网的按钮 - 滚石杂志",
+        "summary": "吉安马科·索雷西 (Gianmarco Soresi) 从 YouTube 转到 Netflix。但他仍在推动互联网的按钮滚石",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmIxb2dkLTAzUzhPemtnZEFVYklkcU45T0hCYnI4bDBGWEE2TVVTZkllUHF4QjhlcHgyaFV0dDBEcFNhblE2Zmp1Y180RzY3UFRUTkJuUmxqZ0UtSEJNTjNFRlpMWUQwZTFxUDJabU9iQTExXzJnUmkyYnU0VkpsVHFybG5Icm1QV0VVV240cU9vMDNpazNxZjBkMERwYnh3UkwxZTNCVFFYUQ?oc=5",
+        "image": ""
+      }
+    ]
+  },
+  {
     "category": "国际重大新闻",
-    "sources": "BBC World / The Guardian",
+    "layout": "broadsheet",
+    "sources": "BBC World / The Guardian World / NPR",
     "items": [
       {
         "source": "BBC World",
-        "time": "Fri, 11 Dec 2026 13:33",
+        "time": "Fri, 11 Dec 2026 14:01",
         "title": "汽车炸弹在基辅市中心炸死三名乌克兰高级军事官员",
         "summary": "消息人士告诉英国广播公司，塞尔希·西尔琴科准将被杀，爆炸事件被定性为“恐怖行为”。",
         "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
@@ -82,88 +217,27 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png"
       },
       {
+        "source": "BBC World",
+        "time": "Fri, 11 Dec 2026 04:17",
+        "title": "热带气旋袭击马尔代夫并引发斯里兰卡洪水",
+        "summary": "马尔代夫在飓风“卡尼”到来之前宣布进入国家灾难状态。",
+        "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg"
+      },
+      {
         "source": "The Guardian",
         "time": "Fri, 11 Dec 2026 11:48",
         "title": "厄立特里亚谴责英国在移民回国发生冲突后实施签证禁令",
         "summary": "内政部拒绝接收被拒绝的寻求庇护者后，禁止来自厄立特里亚的所有游客。厄立特里亚谴责英国暂停向所有厄立特里亚国民发放签证的举动。",
         "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
         "image": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/435_0_4669_3734/master/4669.jpg?width=140&quality=85&auto=format&fit=max&s=0f5fd5c7cb529ec922d45f652e7d7890"
-      },
-      {
-        "source": "The Guardian",
-        "time": "Thu, 10 Dec 2026 17:42",
-        "title": "内政部史无前例地禁止所有厄立特里亚人访问英国",
-        "summary": "厄立特里亚政府拒绝接回罪犯并拒绝寻求庇护者后做出的决定告诉我们：您是否受到英国禁止厄立特里亚入境的影响？所有厄立特里亚人...",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-        "image": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/573_0_4667_3734/master/4667.jpg?width=140&quality=85&auto=format&fit=max&s=97eb576fbf01203e19c1f796450ce560"
-      },
-      {
-        "source": "The Guardian",
-        "time": "Thu, 10 Dec 2026 12:00",
-        "title": "英国部长表示，苏丹战争中将饥饿武器化是“对人类的侮辱”",
-        "summary": "非洲部长科斯蒂·麦克尼尔表示，报告显示饥饿已成为“对无辜平民实施的一种蓄意策略”。在苏丹，利用饥饿作为战争武器是“一种非洲...",
-        "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-        "image": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=140&quality=85&auto=format&fit=max&s=eb5b2dc7ac7b0ba93b99717e6fd5f0cb"
-      }
-    ]
-  },
-  {
-    "category": "国际娱乐新闻",
-    "sources": "Variety / Hollywood Reporter",
-    "items": [
-      {
-        "source": "Variety",
-        "time": "Fri, 11 Dec 2026 13:10",
-        "title": "MrBeast 因在罗马斗兽场拍摄《野兽游戏》而在意大利引发强烈反对",
-        "summary": "MrBeast 因在《野兽游戏》第三季中租用罗马斗兽场而在罗马引发强烈反对。世界上最受欢迎的 YouTuber，他的真名是吉米·唐纳森 (Jimmy Donaldson)，引发了争议……",
-        "url": "https://variety.com/2026/digital/global/mrbeast-backlash-beast-games-rome-colosseum-1236972324/",
-        "image": "https://variety.com/wp-content/uploads/2026/12/Mr-Beast.jpg"
-      },
-      {
-        "source": "Variety",
-        "time": "Fri, 11 Dec 2026 12:34",
-        "title": "米桑·哈里曼 (Misan Harriman) 担任 IDA 获奖纪录片《Concrete Land》执行制片人（独家）",
-        "summary": "约旦-巴勒斯坦纪录片《混凝土土地》随着颁奖季进入高潮而势头强劲，加入了广受好评的摄影师和奥斯卡提名……",
-        "url": "https://variety.com/2026/film/global/misan-harriman-boards-ida-winner-concrete-land-1236967519/",
-        "image": "https://variety.com/wp-content/uploads/2026/11/Concrete-Land-family.jpg"
-      },
-      {
-        "source": "Variety",
-        "time": "Fri, 11 Dec 2026 12:16",
-        "title": "《叛徒》英国确认第 5 季上映时间表、推出预告片和另外两部 BBC iPlayer 衍生剧",
-        "summary": "BBC 已确认《叛徒》第五季将于 1 月 1 日首播，并发布预告片并推出两个配套节目，这些节目将在 BBC iPlayer 上独家播出……",
-        "url": "https://variety.com/2026/tv/news/traitors-uk-season-5-schedule-trailer-spinoffs-1236972331/",
-        "image": "https://variety.com/wp-content/uploads/2026/12/The-Traitors-Season-5.jpg"
-      },
-      {
-        "source": "Hollywood Reporter",
-        "time": "Fri, 11 Dec 2026 13:15",
-        "title": "库尔德斯坦电影委员会寻找国际创作者来执导首部优质库尔德剧情片",
-        "summary": "创始人巴维·亚辛 (Bavi Yassin) 讨论了旗舰剧、编剧室和工作室高管 2027 年熟悉之旅的开发阶段计划。",
-        "url": "https://www.hollywoodreporter.com/tv/tv-news/kurdistan-series-initiative-launch-original-ip-global-market-1236771898/",
-        "image": ""
-      },
-      {
-        "source": "Hollywood Reporter",
-        "time": "Fri, 11 Dec 2026 11:30",
-        "title": "人工智能时代英国是否需要为商业广告提供税收抵免？",
-        "summary": "在伦敦举行的 Focus 2026 会议上，专家们讨论了电影和电视领域现有的制作激励措施、广告制作的全球竞争以及人工智能的崛起。",
-        "url": "https://www.hollywoodreporter.com/business/business-news/does-uk-advertising-need-commercials-tax-credit-in-ai-age-1236774704/",
-        "image": ""
-      },
-      {
-        "source": "Hollywood Reporter",
-        "time": "Fri, 11 Dec 2026 11:09",
-        "title": "欧洲动画制作人呼吁为卡通片、儿童内容提供流媒体配额",
-        "summary": "制片人希望在整个欧洲实行法国式的动画投资规则，并反对削减欧盟媒体资金的提议。",
-        "url": "https://www.hollywoodreporter.com/movies/movie-news/europe-animation-wants-streaming-quotas-for-cartoons-1236774728/",
-        "image": ""
       }
     ]
   },
   {
     "category": "科技与 AI",
-    "sources": "VentureBeat AI / MIT AI News",
+    "layout": "bento",
+    "sources": "VentureBeat AI / MIT AI News / MarkTechPost / BBC Tech",
     "items": [
       {
         "source": "MIT AI News",
@@ -188,12 +262,29 @@
         "summary": "工程师利用卫星观测结果显示，美国一个主要数据中心的氮氧化物排放量大幅增加。",
         "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
         "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t"
+      },
+      {
+        "source": "MIT AI News",
+        "time": "Wed, 09 Dec 2026 11:25",
+        "title": "人工智能传感器可以凭空判断某人何时服用抗抑郁药",
+        "summary": "麻省理工学院 CSAIL 的人工智能模型可以通过睡眠期间的呼吸检测抗抑郁药物使用的迹象，这可以帮助临床医生在症状复发之前发现治疗失误。",
+        "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+        "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_"
+      },
+      {
+        "source": "MarkTechPost",
+        "time": "Fri, 11 Dec 2026 12:02",
+        "title": "Zyphra 发布 ZAYA1.5-8B-Diffusion：具有 1.3B 活动参数和高达 2.1 倍解码速度的自推测 MoE Diffusion LLM",
+        "summary": "Zyphra 发布了 ZAYA1.5-8B-Diffusion，这是一个 Apache 2.0 MoE 扩散语言模型，总参数为 8.8B，活动参数为 1.3B。它在 1 次前向传递中起草并验证令牌，解码...",
+        "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+        "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-1-1-scaled.png"
       }
     ]
   },
   {
     "category": "哲学与思想",
-    "sources": "Aeon / Daily Nous",
+    "layout": "essay",
+    "sources": "Aeon / Daily Nous / The Philosophers' Magazine",
     "items": [
       {
         "source": "Aeon",
@@ -220,34 +311,27 @@
         "image": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=auto"
       },
       {
+        "source": "Aeon",
+        "time": "Wed, 09 Dec 2026 11:01",
+        "title": "“绿色阿拉伯”之谜",
+        "summary": "世界上的这个“空旷的地方”告诉我们，古代人类所寻求的不仅仅是合适的气候 - 作者：Aeon Video Watch on Aeon",
+        "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+        "image": "https://images.aeonmedia.co/images/406323d8-dcc0-4c48-b949-beac5d98b70a/the-mystery-of-green-arabia-landscape-1.jpg?width=1200&quality=75&format=auto"
+      },
+      {
         "source": "Daily Nous",
         "time": "Thu, 10 Dec 2026 12:36",
         "title": "妈妈从安特卫普到香港",
         "summary": "现任安特卫普大学哲学教授的本斯·纳奈（Bence Nanay）将调往香港大学哲学系。 [...] 帖子 Nanay 来自...",
         "url": "https://dailynous.com/2026/12/10/nanay-from-antwerp-to-hong-kong/",
         "image": "https://dailynous.com/wp-content/uploads/2026/12/Nanay-Bence-photo.png"
-      },
-      {
-        "source": "Daily Nous",
-        "time": "Wed, 09 Dec 2026 14:11",
-        "title": "哲学中“最有影响力的研究正在哪里完成”",
-        "summary": "公认的哲学研究是一个跟踪哲学领域“杰出已发表作品的五个公共标志”的网站，并根据这些 [...] 提供部门排名。",
-        "url": "https://dailynous.com/2026/12/09/where-the-most-impactful-research-is-getting-done-in-philosophy/",
-        "image": "https://dailynous.com/wp-content/uploads/2026/12/rrip-equal-weights-2026.png"
-      },
-      {
-        "source": "Daily Nous",
-        "time": "Tue, 08 Dec 2026 14:24",
-        "title": "APA 发出信函捍卫新学院的哲学，反对可能的削减",
-        "summary": "新学院的重组将导致该机构的文科和博士教育课程与现在“非常不同”，并且“都将[...]该职位...",
-        "url": "https://dailynous.com/2026/12/08/apa-issues-letter-defending-philosophy-at-the-new-school-against-possible-cuts/",
-        "image": "https://dailynous.com/wp-content/uploads/2026/12/The-New-School.png"
       }
     ]
   },
   {
     "category": "脑科学与生物前沿",
-    "sources": "Nature Neuroscience / Quanta Magazine",
+    "layout": "lab",
+    "sources": "Nature Neuroscience / Quanta Magazine / ScienceDaily",
     "items": [
       {
         "source": "Quanta Magazine",
@@ -272,11 +356,28 @@
         "summary": "雪蝇在杀死大多数其他生命的温度下仍然存活和活跃。为此，他们从整个动物界招募了防冻策略。帖子“他们应该是……”",
         "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
         "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp"
+      },
+      {
+        "source": "Quanta Magazine",
+        "time": "Wed, 02 Dec 2026 14:55",
+        "title": "数学家用反例证明世界是不公平的",
+        "summary": "数学家现在知道，广泛研究的公平和嫉妒基准并不总是能够实现。数学家通过反例表明这是一个不公平的世界...",
+        "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Default.webp"
+      },
+      {
+        "source": "ScienceDaily",
+        "time": "Fri, 11 Dec 2026 08:44",
+        "title": "大麻可能会在你没有意识到的情况下破坏你的睡眠",
+        "summary": "一项长达数十年的研究表明，吸食大麻可能对睡眠弊大于利，该研究将吸食大麻与睡眠碎片化和效率低下联系起来。令人惊讶的是，用户...",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+        "image": "https://www.sciencedaily.com/images/1920/asian-woman-sleeping-with-cannabis-cbd-oil.webp"
       }
     ]
   },
   {
     "category": "战争与地缘冲突",
+    "layout": "dispatch",
     "sources": "Bellingcat / Defense News",
     "items": [
       {
@@ -298,10 +399,18 @@
       {
         "source": "Bellingcat",
         "time": "Sat, 28 Nov 2026 15:04",
-        "title": "警方称，与基纳汉贩毒集团有联系的飞行员驾驶爱好飞机将可卡因从南美飞往澳大利亚",
+        "title": "警方称，与基纳汉贩毒集团有关联的飞行员驾驶爱好飞机将可卡因从南美飞往澳大利亚",
         "summary": "本文是与《星期日泰晤士报》合作的成果。您可以在这里找到他们相应的作品。一名飞行员在一次失败的贩毒行动中因飞机坠毁而丧生...",
         "url": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
         "image": "https://www.bellingcat.com/app/uploads/2026/11/Screenshot-2026-12-05-at-4.13.52-PM-1-e1796487485507.jpg"
+      },
+      {
+        "source": "Bellingcat",
+        "time": "Thu, 05 Nov 2026 09:46",
+        "title": "在线地图如何揭露伊朗针对的美国军事基地",
+        "summary": "在此注册，以便在 Bellingcat 最大的调查结果发布后立即通过电子邮件接收这些调查结果。成为会员并支持我们的工作。 9月，哥伦比亚广播公司新闻获得新...",
+        "url": "https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/",
+        "image": "https://www.bellingcat.com/app/uploads/2026/11/Buehring.jpg"
       },
       {
         "source": "Defense News",
@@ -310,22 +419,53 @@
         "summary": "总部位于布拉格的 CSG 已与爱沙尼亚政府合作，在波罗的海地区建造第一个 RDX 生产设施，施工工作将于明年春天开始。",
         "url": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
         "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-1241282088.jpg"
+      }
+    ]
+  },
+  {
+    "category": "国内新闻事件",
+    "layout": "china",
+    "sources": "BBC 中文 / 德国之声中文 / 纽约时报中文网 / 联合早报检索",
+    "items": [
+      {
+        "source": "BBC 中文",
+        "time": "Fri, 11 Dec 2026 09:01",
+        "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
+        "summary": "案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。",
+        "url": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3b5/live/ba42c130-f528-11f1-8db4-1dd05332343c.jpg"
       },
       {
-        "source": "Defense News",
-        "time": "Fri, 11 Dec 2026 10:22",
-        "title": "莱茵金属公司为德国复兴的陆军防空部门推出导弹车",
-        "summary": "莱茵金属公司推出了一款基于 Boxer 的防空导弹车模型，旨在保护移动中的德国陆军部队，目标是在 2029 年 5 月之前生产出测试车……",
-        "url": "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/",
-        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2308137227.jpg"
+        "source": "BBC 中文",
+        "time": "Fri, 11 Dec 2026 13:34",
+        "title": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
+        "summary": "這名處於此次資料外洩事件核心的安全研究員表示，他揭露了六個國家出入境與移民管理系統中的漏洞，這些漏洞讓他能夠存取數百萬本護照和簽證資料。",
+        "url": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg"
       },
       {
-        "source": "Defense News",
-        "time": "Fri, 11 Dec 2026 00:01",
-        "title": "BAE 赢得为期 10 年、价值 38.5 亿英镑的合同，以维持英国台风机队",
-        "summary": "BAE Systems 赢得了一份为期十年的合同，为英国皇家空军的欧洲台风战斗机机队提供保障，该协议价值 38.5 亿英镑（50 亿美元）。",
-        "url": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
-        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2262491103.jpg"
+        "source": "BBC 中文",
+        "time": "Fri, 11 Dec 2026 13:53",
+        "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+        "summary": "據與會人士表示，紐約市長曼達尼承認自己對中國籍廚師梁傑財遭毆打致死一案的回應過慢。",
+        "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7e7/live/69927200-f52b-11f1-a177-cdd300155b36.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Fri, 11 Dec 2026 10:07",
+        "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+        "summary": "人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」",
+        "url": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg"
+      },
+      {
+        "source": "德国之声中文",
+        "time": "2026-12-11T13:53:00Z",
+        "title": "即将登场的G20有哪些看点？",
+        "summary": "",
+        "url": "https://www.dw.com/zh/即将登场的g20有哪些看点？/a-80200789?maca=chi-rss-chi-all-1127-xml-atom",
+        "image": ""
       }
     ]
   }
