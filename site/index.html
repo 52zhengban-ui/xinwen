@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>晨读简报 · Daily Briefing Archive</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --surface-alt: #f1efe9;
+      --text: #18181b;
+      --text-muted: #52525b;
+      --border: #e4e2dc;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --tag-bg: #f4f4f5;
+      --shadow: 0 2px 10px rgba(24, 24, 27, 0.05);
+    }
+    [data-theme="dark"] {
+      --bg: #111214;
+      --surface: #1a1c20;
+      --surface-alt: #23262b;
+      --text: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --border: #2e3238;
+      --accent: #60a5fa;
+      --accent-soft: rgba(96, 165, 250, 0.12);
+      --tag-bg: #27272a;
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      transition: background 0.2s, color 0.2s;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--surface) 90%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .date-select, .btn {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 13px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .cat-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .cat-pill {
+      white-space: nowrap;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .cat-pill.active {
+      background: var(--text);
+      color: var(--surface);
+      border-color: var(--text);
+      font-weight: 600;
+    }
+    .section-block {
+      margin-bottom: 34px;
+    }
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--text);
+    }
+    .section-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+    }
+    .section-sources {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+    .card-media {
+      position: relative;
+      width: 100%;
+      height: 176px;
+      background: var(--surface-alt);
+      overflow: hidden;
+    }
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .media-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: linear-gradient(135deg, var(--surface-alt), var(--border));
+      padding: 16px;
+      text-align: center;
+    }
+    .source-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(17, 24, 39, 0.78);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+    }
+    .card-body {
+      padding: 15px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .card-title {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+    .card-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card-title a:hover {
+      color: var(--accent);
+    }
+    .card-summary {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      flex: 1;
+    }
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+    }
+    .origin-link {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .origin-link:hover { text-decoration: underline; }
+    .archive-note {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>每日多维简报站</h1>
+        <span>08:00 CST 自动更新 · 可回溯原文</span>
+      </div>
+      <div class="controls">
+        <label for="dateSelect" style="font-size:13px;color:var(--text-muted);">回溯期次：</label>
+        <select id="dateSelect" class="date-select">
+          <option value="2026-12-11">2026-12-11（今日）</option>
+          <option value="2026-12-10">2026-12-10（昨日存档）</option>
+        </select>
+        <button id="themeBtn" class="btn" type="button">切换深色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="archive-note">
+      <span>当前展示：<strong id="currentDateLabel">2026年12月11日</strong> · 每条新闻均保留原始信源与直达链接，点击卡片标题或右下角即可核查原文。</span>
+      <span id="itemCountLabel"></span>
+    </div>
+
+    <div class="cat-bar" id="catBar"></div>
+    <div id="content"></div>
+  </main>
+
+  <script>
+    const ARCHIVE_DATA = {
+      "2026-12-11": [
+        {
+          category: "国际重大新闻",
+          sources: "BBC World / The Guardian",
+          items: [
+            {
+              source: "WUSF / NPR",
+              time: "2026-12-11 04:41 EST",
+              title: "美股科技板块回调，资金从进攻型 AI 转向网络安全防御",
+              summary: "周四道指与纳斯达克跌幅均超 3%，机构投资者正将部分仓位从高估值 AI 概念股撤出，转向网络安全工具等防御性板块。",
+              url: "https://www.wusf.org/2026-12-11/stocks-tumble-as-investors-shift-away-from-ai",
+              image: "https://npr.brightspotcdn.com/dims4/default/2a6dfcb/2147483647/strip/true/crop/3000x2000+0+0/resize/880x587!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F5a%2F680e7e5840568776842ac51b9429%2Fhe-ocr-ai-contract-1.jpg"
+            },
+            {
+              source: "Global Finance",
+              time: "2026-12-11",
+              title: "科技公司 IPO 推迟带动二级市场股权转让交易升温",
+              summary: "受 AI 监管不确定性与资本市场波动影响，Databricks 等企业推迟上市计划，Stripe、Revolut 等独角兽通过二级市场股份转让提供流动性。",
+              url: "https://gfmag.com/news/secondary-share-sales-tech-ipo-delays/",
+              image: "https://gfmag.com/wp-content/uploads/2026/12/shutterstock_2309752637-scaled.jpg"
+            }
+          ]
+        },
+        {
+          category: "科技与 AI",
+          sources: "SecurityWeek / VentureBeat AI / MIT AI News",
+          items: [
+            {
+              source: "SecurityWeek",
+              time: "2026-12-11 03:56 ET",
+              title: "微软发布 IIS 零日漏洞 CVE-2026-105519 紧急带外补丁",
+              summary: "针对正在被积极利用的高危路径解析漏洞（CVSS 8.1），微软在常规月度更新外紧急发布修复补丁，影响使用 ASP.NET Forms 认证的服务器。",
+              url: "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+              image: "https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp"
+            },
+            {
+              source: "Emergent / CoinDesk",
+              time: "2026-12-11 05:50 GMT",
+              title: "受 AI 科技股抛售情绪拖累，比特币亚洲盘跌近 5% 至 46,700 美元",
+              summary: "亚洲交易时段加密资产与科技股同步承压，交易员正密切观察欧美开盘后的流动性变化与科技股企稳信号。",
+              url: "https://emergent.sh/news/bitcoin-falls-nearly-5-46-700-ai-tech-stock",
+              image: "https://static.emergent.sh/news/articles/bitcoin-falls-nearly-5-46-700-ai-tech-stock-9f9c05670d.webp"
+            }
+          ]
+        },
+        {
+          category: "日本 AV 行业",
+          sources: "Tokyo Reporter / 日本业界 RSS",
+          items: [
+            {
+              source: "Tokyo Reporter",
+              time: "RSS 实时拉取示例",
+              title: "日本成人娱乐与夜生活产业动态（部署后由 Tokyo Reporter & 日文业界 RSS 每日自动拉取）",
+              summary: "部署到 GitHub Actions 后，将每日定时拉取 Tokyo Reporter 及指定日文业界 RSS 的最新标题、配图与原文链接，直接在此卡片区呈现。",
+              url: "https://www.tokyoreporter.com/feed/",
+              image: ""
+            }
+          ]
+        },
+        {
+          category: "国际娱乐新闻",
+          sources: "Variety / Hollywood Reporter / Deadline",
+          items: [
+            {
+              source: "Variety",
+              time: "RSS 实时拉取示例",
+              title: "全球影视、流媒体与颁奖季最新产业动态（Variety / THR / Deadline）",
+              summary: "Variety 与 The Hollywood Reporter 的官方 RSS 均自带高清剧照与人物配图，部署后将每日自动抓取最新 5 条要闻并附带原文直达链接。",
+              url: "https://variety.com/feed/",
+              image: ""
+            }
+          ]
+        },
+        {
+          category: "哲学与思想",
+          sources: "Aeon / Daily Nous / The Philosophers' Magazine",
+          items: [
+            {
+              source: "Aeon Magazine",
+              time: "RSS 实时拉取示例",
+              title: "哲学、意识与文化深度长文及学界动态（Aeon / Daily Nous）",
+              summary: "Aeon 与 Daily Nous 提供稳定的 RSS 订阅，涵盖当代分析哲学、伦理学、政治哲学与学界最新争论，Aeon 文章均配有高质量艺术插画。",
+              url: "https://aeon.co/feed.rss",
+              image: ""
+            }
+          ]
+        },
+        {
+          category: "脑科学与生物前沿",
+          sources: "Nature Neuroscience / Quanta / Scientific American",
+          items: [
+            {
+              source: "Nature Neuroscience",
+              time: "RSS 实时拉取示例",
+              title: "神经科学、基因编辑与生命科学前沿突破",
+              summary: "聚合 Nature Neuroscience、Quanta Magazine 与 Scientific American 最新研究报道，拉取实验配图或期刊封面图并附原文 DOI/网页链接。",
+              url: "https://www.nature.com/neuro.rss",
+              image: ""
+            }
+          ]
+        },
+        {
+          category: "战争与地缘冲突",
+          sources: "Defense News / Bellingcat / BBC World",
+          items: [
+            {
+              source: "Defense News / Bellingcat",
+              time: "RSS 实时拉取示例",
+              title: "全球冲突追踪、防务装备与开源情报分析（OSINT）",
+              summary: "聚合 Defense News 与开源调查机构 Bellingcat 的最新战局分析、卫星/现场核查报告及军事动态，保留完整信源链接以便溯源。",
+              url: "https://www.bellingcat.com/feed/",
+              image: ""
+            }
+          ]
+        }
+      ],
+      "2026-12-10": [
+        {
+          category: "国际重大新闻",
+          sources: "BBC World / Global Finance",
+          items: [
+            {
+              source: "KPMG Press",
+              time: "2026-12-10",
+              title: "KPMG 2026 财年全球营收达 421 亿美元，AI 智能体平台成增长亮点",
+              summary: "毕马威公布 FY26 全球营收同比增长 4.3%，其中税务与法律服务增长 7.9%，并已将 Claude 嵌入 Digital Gateway 平台。",
+              url: "https://kpmg.com/xx/en/media/press-releases/2026/12/kpmg-delivers-rise-in-global-revenue.html",
+              image: ""
+            }
+          ]
+        }
+      ]
+    };
+
+    let activeDate = "2026-12-11";
+    let activeCat = "全部";
+
+    const dateSelect = document.getElementById("dateSelect");
+    const catBar = document.getElementById("catBar");
+    const content = document.getElementById("content");
+    const currentDateLabel = document.getElementById("currentDateLabel");
+    const itemCountLabel = document.getElementById("itemCountLabel");
+    const themeBtn = document.getElementById("themeBtn");
+
+    function render() {
+      const sections = ARCHIVE_DATA[activeDate] || [];
+      currentDateLabel.textContent = activeDate;
+
+      const cats = ["全部", ...sections.map(s => s.category)];
+      if (!cats.includes(activeCat)) activeCat = "全部";
+
+      catBar.innerHTML = cats.map(c =>
+        `<button class="cat-pill ${c === activeCat ? "active" : ""}" onclick="setCat('${c}')">${c}</button>`
+      ).join("");
+
+      const filtered = activeCat === "全部" ? sections : sections.filter(s => s.category === activeCat);
+      let total = 0;
+
+      content.innerHTML = filtered.map(sec => {
+        total += sec.items.length;
+        const cards = sec.items.map(item => `
+          <article class="card">
+            <div class="card-media">
+              ${item.image
+                ? `<img src="${item.image}" alt="" loading="lazy" onerror="this.outerHTML='<div class=\\'media-fallback\\'>${item.source}</div>'" />`
+                : `<div class="media-fallback">${item.source} · 原文配图占位</div>`}
+              <span class="source-badge">${item.source}</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">${item.time}</div>
+              <h3 class="card-title"><a href="${item.url}" target="_blank" rel="noopener noreferrer">${item.title}</a></h3>
+              <p class="card-summary">${item.summary}</p>
+              <div class="card-footer">
+                <span style="color:var(--text-muted);">${sec.category}</span>
+                <a class="origin-link" href="${item.url}" target="_blank" rel="noopener noreferrer">查看原文 ↗</a>
+              </div>
+            </div>
+          </article>
+        `).join("");
+
+        return `
+          <section class="section-block">
+            <div class="section-header">
+              <h2 class="section-title">${sec.category}</h2>
+              <span class="section-sources">信源：${sec.sources}</span>
+            </div>
+            <div class="grid">${cards}</div>
+          </section>
+        `;
+      }).join("");
+
+      itemCountLabel.textContent = `共 ${total} 条精选`;
+    }
+
+    window.setCat = (cat) => {
+      activeCat = cat;
+      render();
+
+    async function initLiveArchive() {
+      try {
+        const mRes = await fetch("data/manifest.json");
+        if (!mRes.ok) return;
+        const dates = await mRes.json();
+        if (!Array.isArray(dates) || dates.length === 0) return;
+        dateSelect.innerHTML = dates.map((d, i) =>
+          `<option value="${d}">${d}${i === 0 ? "（最新）" : ""}</option>`
+        ).join("");
+        for (const d of dates.slice(0, 14)) {
+          const r = await fetch(`data/${d}.json`);
+          if (r.ok) ARCHIVE_DATA[d] = await r.json();
+        }
+        activeDate = dates[0];
+        render();
+      } catch (_) {}
+    }
+    dateSelect.addEventListener("change", async (e) => {
+      const d = e.target.value;
+      if (!ARCHIVE_DATA[d]) {
+        try {
+          const r = await fetch(`data/${d}.json`);
+          if (r.ok) ARCHIVE_DATA[d] = await r.json();
+        } catch (_) {}
+      }
+      activeDate = d;
+      activeCat = "全部";
+      render();
+    });
+    initLiveArchive();
+
+    };
+
+    dateSelect.addEventListener("change", (e) => {
+      activeDate = e.target.value;
+      activeCat = "全部";
+      render();
+
+    async function initLiveArchive() {
+      try {
+        const mRes = await fetch("data/manifest.json");
+        if (!mRes.ok) return;
+        const dates = await mRes.json();
+        if (!Array.isArray(dates) || dates.length === 0) return;
+        dateSelect.innerHTML = dates.map((d, i) =>
+          `<option value="${d}">${d}${i === 0 ? "（最新）" : ""}</option>`
+        ).join("");
+        for (const d of dates.slice(0, 14)) {
+          const r = await fetch(`data/${d}.json`);
+          if (r.ok) ARCHIVE_DATA[d] = await r.json();
+        }
+        activeDate = dates[0];
+        render();
+      } catch (_) {}
+    }
+    dateSelect.addEventListener("change", async (e) => {
+      const d = e.target.value;
+      if (!ARCHIVE_DATA[d]) {
+        try {
+          const r = await fetch(`data/${d}.json`);
+          if (r.ok) ARCHIVE_DATA[d] = await r.json();
+        } catch (_) {}
+      }
+      activeDate = d;
+      activeCat = "全部";
+      render();
+    });
+    initLiveArchive();
+
+    });
+
+    themeBtn.addEventListener("click", () => {
+      const root = document.documentElement;
+      const isDark = root.getAttribute("data-theme") === "dark";
+      root.setAttribute("data-theme", isDark ? "light" : "dark");
+      themeBtn.textContent = isDark ? "切换深色" : "切换浅色";
+    });
+
+    render();
+
+    async function initLiveArchive() {
+      try {
+        const mRes = await fetch("data/manifest.json");
+        if (!mRes.ok) return;
+        const dates = await mRes.json();
+        if (!Array.isArray(dates) || dates.length === 0) return;
+        dateSelect.innerHTML = dates.map((d, i) =>
+          `<option value="${d}">${d}${i === 0 ? "（最新）" : ""}</option>`
+        ).join("");
+        for (const d of dates.slice(0, 14)) {
+          const r = await fetch(`data/${d}.json`);
+          if (r.ok) ARCHIVE_DATA[d] = await r.json();
+        }
+        activeDate = dates[0];
+        render();
+      } catch (_) {}
+    }
+    dateSelect.addEventListener("change", async (e) => {
+      const d = e.target.value;
+      if (!ARCHIVE_DATA[d]) {
+        try {
+          const r = await fetch(`data/${d}.json`);
+          if (r.ok) ARCHIVE_DATA[d] = await r.json();
+        } catch (_) {}
+      }
+      activeDate = d;
+      activeCat = "全部";
+      render();
+    });
+    initLiveArchive();
+
+  </script>
+</body>
+</html>
