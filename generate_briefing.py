@@ -3,6 +3,7 @@ import json
 import os
 import re
 import smtplib
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -12,11 +13,11 @@ from pathlib import Path
 
 FEEDS = [
     {
-        "category": "日本 AV 行业",
-        "sources": "Tokyo Reporter / 日本业界动态",
+        "category": "日本女优娱乐",
+        "sources": "榜单排名 / 新作动态 / 综艺节目 / 奖项",
         "urls": [
-            ("Tokyo Reporter", "https://www.tokyoreporter.com/feed/"),
-            ("Google News JP", "https://news.google.com/rss/search?q=FANZA+OR+%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%BC%E5%A5%B3%E5%84%AA&hl=ja&gl=JP&ceid=JP:ja"),
+            ("榜单与新作", "https://news.google.com/rss/search?q=(%22FANZA%22+OR+%22%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%BC%E5%A5%B3%E5%84%AA%22)+(%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0+OR+%E3%82%A2%E3%83%AF%E3%83%BC%E3%83%89+OR+%E5%8F%97%E8%B3%9E+OR+%E6%96%B0%E4%BD%9C+OR+%E3%83%87%E3%83%93%E3%83%A5%E3%83%BC)&hl=ja&gl=JP&ceid=JP:ja"),
+            ("综艺与节目", "https://news.google.com/rss/search?q=(%22%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%BC%E5%A5%B3%E5%84%AA%22+OR+%22%E5%85%83%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%BC%E5%A5%B3%E5%84%AA%22)+(%E3%83%90%E3%83%A9%E3%82%A8%E3%83%86%E3%82%A3+OR+%E7%95%AA%E7%B5%84+OR+%E5%87%BA%E6%BC%94+OR+YouTube+OR+%E5%86%99%E7%9C%9F%E9%9B%86)&hl=ja&gl=JP&ceid=JP:ja"),
         ],
     },
     {
@@ -29,7 +30,7 @@ FEEDS = [
     },
     {
         "category": "国际娱乐新闻",
-        "sources": "Variety / Hollywood Reporter / Deadline",
+        "sources": "Variety / Hollywood Reporter",
         "urls": [
             ("Variety", "https://variety.com/feed/"),
             ("Hollywood Reporter", "https://www.hollywoodreporter.com/feed/"),
@@ -37,7 +38,7 @@ FEEDS = [
     },
     {
         "category": "科技与 AI",
-        "sources": "VentureBeat AI / MIT AI News / MarkTechPost",
+        "sources": "VentureBeat AI / MIT AI News",
         "urls": [
             ("VentureBeat AI", "https://venturebeat.com/category/ai/feed/"),
             ("MIT AI News", "https://news.mit.edu/rss/topic/artificial-intelligence2"),
@@ -53,7 +54,7 @@ FEEDS = [
     },
     {
         "category": "脑科学与生物前沿",
-        "sources": "Nature Neuroscience / Quanta Magazine / Scientific American",
+        "sources": "Nature Neuroscience / Quanta Magazine",
         "urls": [
             ("Nature Neuroscience", "https://www.nature.com/neuro.rss"),
             ("Quanta Magazine", "https://www.quantamagazine.org/feed/"),
@@ -61,7 +62,7 @@ FEEDS = [
     },
     {
         "category": "战争与地缘冲突",
-        "sources": "Defense News / Bellingcat",
+        "sources": "Bellingcat / Defense News",
         "urls": [
             ("Bellingcat", "https://www.bellingcat.com/feed/"),
             ("Defense News", "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml"),
@@ -76,6 +77,59 @@ def clean_html(raw: str, max_len: int = 180) -> str:
     text = re.sub(r"<[^>]+>", " ", raw or "")
     text = html.unescape(re.sub(r"\s+", " ", text)).strip()
     return text[:max_len] + ("..." if len(text) > max_len else "")
+
+
+def translate_free(text: str) -> str:
+    if not text:
+        return text
+    try:
+        q = urllib.parse.quote(text)
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q={q}"
+        req = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        return "".join(seg[0] for seg in data[0] if seg and seg[0])
+    except Exception:
+        return text
+
+
+def translate_sections_to_zh(sections: list) -> list:
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if gemini_key:
+        try:
+            payload_items = []
+            for s_idx, sec in enumerate(sections):
+                for i_idx, item in enumerate(sec["items"]):
+                    payload_items.append({"s": s_idx, "i": i_idx, "title": item["title"], "summary": item["summary"]})
+            prompt = (
+                "请将以下 JSON 数组中的每条新闻 title 和 summary 翻译为自然、准确的简体中文"
+                "（保留专有名词、番号/作品代号或人名，summary 控制在 80 字以内），"
+                "严格返回同结构的 JSON 数组，不要加任何多余说明：\n"
+                + json.dumps(payload_items, ensure_ascii=False)
+            )
+            req_body = json.dumps({
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"responseMimeType": "application/json"},
+            }).encode("utf-8")
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={gemini_key}"
+            req = urllib.request.Request(url, data=req_body, headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                res = json.loads(resp.read().decode("utf-8"))
+            txt = res["candidates"][0]["content"]["parts"][0]["text"]
+            translated = json.loads(txt)
+            for row in translated:
+                item = sections[row["s"]]["items"][row["i"]]
+                item["title"] = row.get("title", item["title"])
+                item["summary"] = row.get("summary", item["summary"])
+            return sections
+        except Exception as e:
+            print(f"[WARN] Gemini translation failed, falling back: {e}")
+
+    for sec in sections:
+        for item in sec["items"]:
+            item["title"] = translate_free(item["title"])
+            item["summary"] = translate_free(item["summary"])
+    return sections
 
 
 def extract_image(item_el, raw_html: str, link: str) -> str:
@@ -144,6 +198,8 @@ def main():
             "items": items,
         })
 
+    sections = translate_sections_to_zh(sections)
+
     data_dir = Path("site/data")
     data_dir.mkdir(parents=True, exist_ok=True)
     (data_dir / f"{today_str}.json").write_text(json.dumps(sections, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -165,7 +221,7 @@ def main():
         body = f"""
         <div style="font-family:sans-serif;max-width:640px;margin:0 auto;line-height:1.6;">
           <h2>每日多维简报 · {today_str}</h2>
-          <p>{f'<a href="{site_url}">点击打开完整图文简报站（支持往期回溯）↗</a>' if site_url else '今日简报已生成'}</p>
+          <p>{f'<a href="{site_url}">点击打开完整中文图文简报站（支持往期回溯）↗</a>' if site_url else '今日简报已生成'}</p>
           <ul>{top_lines}</ul>
         </div>
         """
