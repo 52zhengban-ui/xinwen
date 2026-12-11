@@ -1,3 +1,4 @@
+import difflib
 import html
 import json
 import os
@@ -13,64 +14,155 @@ from pathlib import Path
 
 FEEDS = [
     {
-        "category": "日本女优娱乐",
-        "sources": "榜单排名 / 新作动态 / 综艺节目 / 奖项",
+        "category": "国际娱乐新闻",
+        "layout": "hero",
+        "sources": "Variety / Hollywood Reporter / The A.V. Club",
         "urls": [
+            ("Variety", "https://variety.com/feed/"),
+            ("Hollywood Reporter", "https://www.hollywoodreporter.com/feed/"),
+            ("The A.V. Club", "https://www.avclub.com/rss"),
+        ],
+    },
+    {
+        "category": "美国电影/电视剧",
+        "layout": "cinema",
+        "sources": "Collider / IndieWire / TVLine / Deadline",
+        "urls": [
+            ("TVLine", "https://tvline.com/feed/"),
+            ("IndieWire", "https://www.indiewire.com/feed/"),
+            ("Collider", "https://collider.com/feed/"),
+            ("Deadline", "https://deadline.com/feed/"),
+        ],
+    },
+    {
+        "category": "日本女优娱乐",
+        "layout": "spotlight",
+        "sources": "港台暗黑娱乐 / 日文榜单与新作 / 综艺与奖项",
+        "urls": [
+            ("暗黑娱乐速递", "https://news.google.com/rss/search?q=%22AV%E5%A5%B3%E5%84%AA%22+OR+%22%E6%9A%97%E9%BB%91%E7%95%8C%22+OR+%22%E7%95%AA%E8%99%9F%22&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"),
             ("榜单与新作", "https://news.google.com/rss/search?q=(%22FANZA%22+OR+%22%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%BC%E5%A5%B3%E5%84%AA%22)+(%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0+OR+%E3%82%A2%E3%83%AF%E3%83%BC%E3%83%89+OR+%E5%8F%97%E8%B3%9E+OR+%E6%96%B0%E4%BD%9C+OR+%E3%83%87%E3%83%93%E3%83%A5%E3%83%BC)&hl=ja&gl=JP&ceid=JP:ja"),
             ("综艺与节目", "https://news.google.com/rss/search?q=(%22%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%BC%E5%A5%B3%E5%84%AA%22+OR+%22%E5%85%83%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%BC%E5%A5%B3%E5%84%AA%22)+(%E3%83%90%E3%83%A9%E3%82%A8%E3%83%86%E3%82%A3+OR+%E7%95%AA%E7%B5%84+OR+%E5%87%BA%E6%BC%94+OR+YouTube+OR+%E5%86%99%E7%9C%9F%E9%9B%86)&hl=ja&gl=JP&ceid=JP:ja"),
         ],
     },
     {
-        "category": "国际重大新闻",
-        "sources": "BBC World / The Guardian",
+        "category": "脱口秀",
+        "layout": "stage",
+        "sources": "Chortle / r/StandUpComedy / Late Night",
         "urls": [
-            ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
-            ("The Guardian", "https://www.theguardian.com/world/rss"),
+            ("Chortle", "http://www.chortle.co.uk/rss/"),
+            ("StandUpComedy", "https://www.reddit.com/r/StandUpComedy/hot/.rss"),
+            ("脱口秀动态", "https://news.google.com/rss/search?q=(%22stand-up+comedy%22+OR+%22Netflix+comedy+special%22+OR+%22Late+Night%22)+comedian&hl=en-US&gl=US&ceid=US:en"),
         ],
     },
     {
-        "category": "国际娱乐新闻",
-        "sources": "Variety / Hollywood Reporter",
+        "category": "国际重大新闻",
+        "layout": "broadsheet",
+        "sources": "BBC World / The Guardian World / NPR",
         "urls": [
-            ("Variety", "https://variety.com/feed/"),
-            ("Hollywood Reporter", "https://www.hollywoodreporter.com/feed/"),
+            ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+            ("The Guardian", "https://www.theguardian.com/world/rss"),
+            ("NPR News", "https://feeds.npr.org/1004/rss.xml"),
         ],
     },
     {
         "category": "科技与 AI",
-        "sources": "VentureBeat AI / MIT AI News",
+        "layout": "bento",
+        "sources": "VentureBeat AI / MIT AI News / MarkTechPost / BBC Tech",
         "urls": [
             ("VentureBeat AI", "https://venturebeat.com/category/ai/feed/"),
             ("MIT AI News", "https://news.mit.edu/rss/topic/artificial-intelligence2"),
+            ("MarkTechPost", "https://www.marktechpost.com/feed/"),
+            ("BBC Tech", "https://feeds.bbci.co.uk/news/technology/rss.xml"),
         ],
     },
     {
         "category": "哲学与思想",
-        "sources": "Aeon / Daily Nous",
+        "layout": "essay",
+        "sources": "Aeon / Daily Nous / The Philosophers' Magazine",
         "urls": [
             ("Aeon", "https://aeon.co/feed.rss"),
             ("Daily Nous", "https://dailynous.com/feed/"),
+            ("Philosophers' Mag", "https://philosophersmag.com/feed"),
         ],
     },
     {
         "category": "脑科学与生物前沿",
-        "sources": "Nature Neuroscience / Quanta Magazine",
+        "layout": "lab",
+        "sources": "Nature Neuroscience / Quanta Magazine / ScienceDaily",
         "urls": [
             ("Nature Neuroscience", "https://www.nature.com/neuro.rss"),
             ("Quanta Magazine", "https://www.quantamagazine.org/feed/"),
+            ("ScienceDaily", "https://www.sciencedaily.com/rss/top/health.xml"),
         ],
     },
     {
         "category": "战争与地缘冲突",
+        "layout": "dispatch",
         "sources": "Bellingcat / Defense News",
         "urls": [
             ("Bellingcat", "https://www.bellingcat.com/feed/"),
             ("Defense News", "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml"),
         ],
     },
+    {
+        "category": "国内新闻事件",
+        "layout": "china",
+        "sources": "BBC 中文 / 德国之声中文 / 纽约时报中文网 / 联合早报检索",
+        "urls": [
+            ("BBC 中文", "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"),
+            ("德国之声中文", "https://rss.dw.com/atom/rss-chi-all"),
+            ("纽约时报中文", "https://cn.nytimes.com/rss/"),
+            ("海外中文中国", "https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD+(site:zaobao.com.sg+OR+site:bbc.com+OR+site:dw.com)&hl=zh-CN&gl=SG&ceid=SG:zh-Hans"),
+        ],
+    },
 ]
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; DailyBriefingBot/1.0)"}
+
+
+def normalize_url(url: str) -> str:
+    try:
+        p = urllib.parse.urlparse(url)
+        return f"{p.netloc.lower()}{p.path.rstrip('/')}"
+    except Exception:
+        return url.strip().lower()
+
+
+def normalize_title(title: str) -> str:
+    t = re.sub(r"[^\w\u4e00-\u9fff\u3040-\u30ff]+", " ", (title or "").lower()).strip()
+    return re.sub(r"\s+", " ", t)
+
+
+def is_similar_title(t1: str, t2: str) -> bool:
+    if not t1 or not t2:
+        return False
+    if t1 == t2:
+        return True
+    return difflib.SequenceMatcher(None, t1, t2).ratio() >= 0.62
+
+
+def load_recent_history(data_dir: Path, today_str: str, days: int = 3):
+    seen_urls = set()
+    seen_titles = []
+    if not data_dir.exists():
+        return seen_urls, seen_titles
+    for p in sorted(data_dir.glob("*.json"), reverse=True):
+        if p.stem in ("manifest", today_str):
+            continue
+        if len(seen_titles) > 400:
+            break
+        try:
+            secs = json.loads(p.read_text(encoding="utf-8"))
+            for sec in secs:
+                for it in sec.get("items", []):
+                    seen_urls.add(normalize_url(it.get("url", "")))
+                    seen_titles.append(normalize_title(it.get("title", "")))
+        except Exception:
+            pass
+        days -= 1
+        if days <= 0:
+            break
+    return seen_urls, seen_titles
 
 
 def clean_html(raw: str, max_len: int = 180) -> str:
@@ -79,8 +171,15 @@ def clean_html(raw: str, max_len: int = 180) -> str:
     return text[:max_len] + ("..." if len(text) > max_len else "")
 
 
-def translate_free(text: str) -> str:
+def is_mostly_chinese(text: str) -> bool:
     if not text:
+        return True
+    zh_chars = len(re.findall(r"[\u4e00-\u9fff]", text))
+    return zh_chars / max(len(text), 1) > 0.35
+
+
+def translate_free(text: str) -> str:
+    if not text or is_mostly_chinese(text):
         return text
     try:
         q = urllib.parse.quote(text)
@@ -100,28 +199,29 @@ def translate_sections_to_zh(sections: list) -> list:
             payload_items = []
             for s_idx, sec in enumerate(sections):
                 for i_idx, item in enumerate(sec["items"]):
-                    payload_items.append({"s": s_idx, "i": i_idx, "title": item["title"], "summary": item["summary"]})
-            prompt = (
-                "请将以下 JSON 数组中的每条新闻 title 和 summary 翻译为自然、准确的简体中文"
-                "（保留专有名词、番号/作品代号或人名，summary 控制在 80 字以内），"
-                "严格返回同结构的 JSON 数组，不要加任何多余说明：\n"
-                + json.dumps(payload_items, ensure_ascii=False)
-            )
-            req_body = json.dumps({
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"responseMimeType": "application/json"},
-            }).encode("utf-8")
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={gemini_key}"
-            req = urllib.request.Request(url, data=req_body, headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=45) as resp:
-                res = json.loads(resp.read().decode("utf-8"))
-            txt = res["candidates"][0]["content"]["parts"][0]["text"]
-            translated = json.loads(txt)
-            for row in translated:
-                item = sections[row["s"]]["items"][row["i"]]
-                item["title"] = row.get("title", item["title"])
-                item["summary"] = row.get("summary", item["summary"])
-            return sections
+                    if not (is_mostly_chinese(item["title"]) and is_mostly_chinese(item["summary"])):
+                        payload_items.append({"s": s_idx, "i": i_idx, "title": item["title"], "summary": item["summary"]})
+            if payload_items:
+                prompt = (
+                    "请将以下 JSON 数组中的每条新闻 title 和 summary 翻译为自然、准确的简体中文"
+                    "（保留专有名词、番号/作品代号或人名，summary 控制在 80 字以内），"
+                    "严格返回同结构的 JSON 数组，不要加任何多余说明：\n"
+                    + json.dumps(payload_items, ensure_ascii=False)
+                )
+                req_body = json.dumps({
+                    "contents": [{"parts": [{"text": prompt}]}],
+                    "generationConfig": {"responseMimeType": "application/json"},
+                }).encode("utf-8")
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={gemini_key}"
+                req = urllib.request.Request(url, data=req_body, headers={"Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    res = json.loads(resp.read().decode("utf-8"))
+                txt = res["candidates"][0]["content"]["parts"][0]["text"]
+                for row in json.loads(txt):
+                    item = sections[row["s"]]["items"][row["i"]]
+                    item["title"] = row.get("title", item["title"])
+                    item["summary"] = row.get("summary", item["summary"])
+                return sections
         except Exception as e:
             print(f"[WARN] Gemini translation failed, falling back: {e}")
 
@@ -154,7 +254,7 @@ def extract_image(item_el, raw_html: str, link: str) -> str:
     return ""
 
 
-def fetch_feed(source_name: str, url: str, limit: int = 3):
+def fetch_feed(source_name: str, url: str, limit: int = 4):
     results = []
     try:
         req = urllib.request.Request(url, headers=HEADERS)
@@ -187,21 +287,40 @@ def fetch_feed(source_name: str, url: str, limit: int = 3):
 def main():
     tz = timezone(timedelta(hours=8))
     today_str = datetime.now(tz).strftime("%Y-%m-%d")
+    data_dir = Path("site/data")
+    data_dir.mkdir(parents=True, exist_ok=True)
+
+    seen_urls, seen_titles = load_recent_history(data_dir, today_str, days=3)
+
     sections = []
     for group in FEEDS:
-        items = []
+        raw_items = []
         for s_name, s_url in group["urls"]:
-            items.extend(fetch_feed(s_name, s_url, limit=3))
+            raw_items.extend(fetch_feed(s_name, s_url, limit=4))
+
+        deduped = []
+        for item in raw_items:
+            u_norm = normalize_url(item["url"])
+            t_norm = normalize_title(item["title"])
+            if u_norm in seen_urls:
+                continue
+            if any(is_similar_title(t_norm, old_t) for old_t in seen_titles):
+                continue
+            seen_urls.add(u_norm)
+            seen_titles.append(t_norm)
+            deduped.append(item)
+            if len(deduped) >= 5:
+                break
+
         sections.append({
             "category": group["category"],
+            "layout": group["layout"],
             "sources": group["sources"],
-            "items": items,
+            "items": deduped,
         })
 
     sections = translate_sections_to_zh(sections)
 
-    data_dir = Path("site/data")
-    data_dir.mkdir(parents=True, exist_ok=True)
     (data_dir / f"{today_str}.json").write_text(json.dumps(sections, ensure_ascii=False, indent=2), encoding="utf-8")
 
     manifest_path = data_dir / "manifest.json"
@@ -221,14 +340,14 @@ def main():
         body = f"""
         <div style="font-family:sans-serif;max-width:640px;margin:0 auto;line-height:1.6;">
           <h2>每日多维简报 · {today_str}</h2>
-          <p>{f'<a href="{site_url}">点击打开完整中文图文简报站（支持往期回溯）↗</a>' if site_url else '今日简报已生成'}</p>
+          <p>{f'<a href="{site_url}">点击打开完整中文图文简报站（10大板块 · 支持往期回溯）↗</a>' if site_url else '今日简报已生成'}</p>
           <ul>{top_lines}</ul>
         </div>
         """
         msg = MIMEText(body, "html", "utf-8")
         msg["From"] = gmail_addr
         msg["To"] = "52zhengban@gmail.com"
-        msg["Subject"] = Header(f"每日简报 {today_str} · 7大板块已更新", "utf-8")
+        msg["Subject"] = Header(f"每日简报 {today_str} · 10大板块已更新", "utf-8")
         with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
             s.login(gmail_addr, gmail_pass)
             s.sendmail(gmail_addr, ["52zhengban@gmail.com"], msg.as_string())
