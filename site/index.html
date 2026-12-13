@@ -3,191 +3,423 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>晨读简报 · Editorial Daily Briefing</title>
+  <title>晨读简报 · Kinetic Editorial Briefing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f6f4ef;
-      --surface: #ffffff;
-      --surface-alt: #efece4;
-      --text: #161618;
-      --text-muted: #575760;
-      --border: #e2dfd7;
-      --accent: #1d4ed8;
-      --rose: #be185d;
-      --amber: #b45309;
-      --teal: #0f766e;
-      --crimson: #b91c1c;
-      --indigo: #4338ca;
-      --shadow: 0 4px 18px rgba(22, 22, 24, 0.05);
+      --bg: #f4f6fb;
+      --surface: rgba(255, 255, 255, 0.86);
+      --surface-solid: #ffffff;
+      --surface-alt: rgba(241, 245, 249, 0.9);
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: rgba(148, 163, 184, 0.25);
+      --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 18px 40px -12px rgba(15, 23, 42, 0.14);
+
+      /* Vibrant Section Accents */
+      --c-hero-1: #7c3aed; --c-hero-2: #ec4899;
+      --c-cinema-1: #06b6d4; --c-cinema-2: #3b82f6;
+      --c-spot-1: #f43f5e; --c-spot-2: #d946ef;
+      --c-stage-1: #f59e0b; --c-stage-2: #ef4444;
+      --c-broad-1: #2563eb; --c-broad-2: #0ea5e9;
+      --c-bento-1: #10b981; --c-bento-2: #06b6d4;
+      --c-essay-1: #d97706; --c-essay-2: #9333ea;
+      --c-lab-1: #0d9488; --c-lab-2: #34d399;
+      --c-disp-1: #dc2626; --c-disp-2: #f97316;
+      --c-china-1: #4f46e5; --c-china-2: #06b6d4;
     }
+
     [data-theme="dark"] {
-      --bg: #0f1012;
-      --surface: #17191d;
-      --surface-alt: #202329;
-      --text: #f3f4f6;
-      --text-muted: #9ca3af;
-      --border: #2b2f36;
-      --accent: #60a5fa;
-      --rose: #f472b6;
-      --amber: #fbbf24;
-      --teal: #2dd4bf;
-      --crimson: #f87171;
-      --indigo: #818cf8;
-      --shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      --bg: #070913;
+      --surface: rgba(17, 22, 38, 0.82);
+      --surface-solid: #111626;
+      --surface-alt: rgba(30, 41, 59, 0.72);
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.16);
+      --shadow-sm: 0 6px 24px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 22px 48px -12px rgba(0, 0, 0, 0.65);
     }
+
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      transition: background 0.2s, color 0.2s;
+      overflow-x: hidden;
+      transition: background 0.35s ease, color 0.35s ease;
     }
     .serif { font-family: "Noto Serif SC", Georgia, "Times New Roman", serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
 
-    /* Masthead & Sticky Nav */
+    /* Ambient Drifting Aurora Background */
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .aurora-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(95px);
+      opacity: 0.24;
+      animation: floatOrb 18s ease-in-out infinite alternate;
+    }
+    [data-theme="dark"] .aurora-orb { opacity: 0.22; filter: blur(115px); }
+    .orb-1 {
+      width: 520px; height: 520px;
+      top: -140px; left: -100px;
+      background: radial-gradient(circle, #8b5cf6, #ec4899);
+    }
+    .orb-2 {
+      width: 480px; height: 480px;
+      top: 28%; right: -140px;
+      background: radial-gradient(circle, #06b6d4, #3b82f6);
+      animation-delay: -6s;
+    }
+    .orb-3 {
+      width: 460px; height: 460px;
+      bottom: -140px; left: 24%;
+      background: radial-gradient(circle, #f59e0b, #10b981);
+      animation-delay: -11s;
+    }
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(36px, 28px) scale(1.08); }
+      100% { transform: translate(-28px, 48px) scale(0.95); }
+    }
+
+    /* Top Reading Progress Bar */
+    .progress-track {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 3.5px;
+      z-index: 100;
+      background: transparent;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 100%;
+      transform-origin: left;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, #7c3aed, #ec4899, #f59e0b, #10b981, #06b6d4);
+    }
+
+    /* Masthead */
     .masthead {
-      background: var(--surface);
+      position: relative;
+      padding: 26px 22px 20px;
+      background: linear-gradient(135deg, rgba(124, 58, 237, 0.08), rgba(236, 72, 153, 0.06), rgba(6, 182, 212, 0.08));
       border-bottom: 1px solid var(--border);
-      padding: 22px 20px 14px;
+      backdrop-filter: blur(16px);
     }
     .masthead-inner {
-      max-width: 1220px;
+      max-width: 1280px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 18px;
+    }
+    .brand-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(124, 58, 237, 0.14), rgba(236, 72, 153, 0.14));
+      color: var(--c-hero-1);
+      margin-bottom: 8px;
+    }
+    [data-theme="dark"] .brand-kicker { color: #c4b5fd; }
+    .live-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+      animation: pulseDot 2s infinite;
+    }
+    @keyframes pulseDot {
+      0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.65); }
+      70% { box-shadow: 0 0 0 9px rgba(16, 185, 129, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
     }
     .brand-title {
       margin: 0;
-      font-size: 28px;
-      font-weight: 800;
+      font-size: clamp(26px, 3.6vw, 36px);
+      font-weight: 900;
       letter-spacing: -0.03em;
+      background: linear-gradient(120deg, #4f46e5, #db2777 48%, #ea580c 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    [data-theme="dark"] .brand-title {
+      background: linear-gradient(120deg, #a78bfa, #f472b6 50%, #38bdf8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
     }
     .brand-sub {
-      margin: 4px 0 0;
-      font-size: 13px;
+      margin: 5px 0 0;
+      font-size: 13.5px;
       color: var(--text-muted);
     }
+
     .controls {
       display: flex;
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
     }
-    .date-select, .btn {
-      background: var(--surface-alt);
+    .search-box, .date-select, .btn {
+      background: var(--surface-solid);
       color: var(--text);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 7px 12px;
+      border-radius: 12px;
+      padding: 9px 14px;
       font-size: 13px;
-      cursor: pointer;
       font-family: inherit;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s ease;
     }
-    .btn:hover, .date-select:hover { border-color: var(--accent); }
+    .search-box { width: 200px; outline: none; }
+    .search-box:focus, .date-select:hover, .btn:hover {
+      border-color: #8b5cf6;
+      box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.16);
+    }
+    .btn { cursor: pointer; font-weight: 600; }
+    .btn-gradient {
+      background: linear-gradient(135deg, #6366f1, #ec4899);
+      color: #fff;
+      border: none;
+    }
+    .btn-gradient:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(236, 72, 153, 0.28);
+    }
 
+    /* Breaking News Kinetic Marquee */
+    .ticker-bar {
+      background: linear-gradient(90deg, #1e1b4b, #4c1d95 50%, #831843);
+      color: #fff;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      height: 38px;
+      font-size: 12.5px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .ticker-label {
+      flex-shrink: 0;
+      padding: 0 14px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      background: linear-gradient(90deg, #ec4899, #f59e0b);
+      color: #fff;
+      z-index: 2;
+    }
+    .ticker-viewport {
+      flex: 1;
+      overflow: hidden;
+      position: relative;
+    }
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerScroll 48s linear infinite;
+    }
+    .ticker-bar:hover .ticker-track { animation-play-state: paused; }
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 24px;
+      white-space: nowrap;
+      color: rgba(255,255,255,0.92);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .ticker-item:hover { color: #fde047; }
+    .ticker-cat {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 4px;
+      background: rgba(255,255,255,0.16);
+      color: #67e8f9;
+    }
+
+    /* Sticky Category Nav */
     .sticky-nav {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: color-mix(in srgb, var(--surface) 92%, transparent);
-      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--surface-solid) 80%, transparent);
+      backdrop-filter: blur(20px) saturate(180%);
       border-bottom: 1px solid var(--border);
     }
     .cat-bar {
-      max-width: 1220px;
+      max-width: 1280px;
       margin: 0 auto;
-      padding: 10px 20px;
+      padding: 11px 22px;
       display: flex;
-      gap: 8px;
+      gap: 9px;
       overflow-x: auto;
       scrollbar-width: none;
     }
     .cat-bar::-webkit-scrollbar { display: none; }
     .cat-pill {
       white-space: nowrap;
-      padding: 5px 13px;
+      padding: 7px 14px;
       border-radius: 999px;
       font-size: 12.5px;
+      font-weight: 600;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text-muted);
       cursor: pointer;
-      transition: all 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .cat-pill:hover {
+      transform: translateY(-2px);
+      color: var(--text);
+      border-color: var(--pill-c, #6366f1);
     }
     .cat-pill.active {
-      background: var(--text);
-      color: var(--surface);
-      border-color: var(--text);
-      font-weight: 600;
+      background: linear-gradient(135deg, var(--pill-c1, #6366f1), var(--pill-c2, #ec4899));
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 6px 18px -4px color-mix(in srgb, var(--pill-c1, #6366f1) 55%, transparent);
     }
+    .pill-count {
+      font-size: 10.5px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.2);
+    }
+    .cat-pill.active .pill-count { background: rgba(255,255,255,0.24); color: #fff; }
 
+    /* Container & Banner */
     .container {
-      max-width: 1220px;
+      max-width: 1280px;
       margin: 0 auto;
-      padding: 24px 20px 60px;
+      padding: 26px 22px 80px;
     }
     .archive-banner {
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 8px;
-      font-size: 12.5px;
+      gap: 10px;
+      font-size: 13px;
       color: var(--text-muted);
-      margin-bottom: 26px;
-      padding-bottom: 12px;
-      border-bottom: 1px dashed var(--border);
+      margin-bottom: 30px;
+      padding: 12px 18px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-sm);
     }
 
-    /* Section Header Variants */
-    .section-block { margin-bottom: 46px; }
+    /* Section Header & Scroll Reveal */
+    .section-block {
+      margin-bottom: 54px;
+      scroll-margin-top: 70px;
+    }
     .section-head {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
-      padding-bottom: 8px;
-      border-bottom: 2px solid var(--text);
+      gap: 10px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--border);
+      position: relative;
+    }
+    .section-head::after {
+      content: "";
+      position: absolute;
+      left: 0; bottom: -2px;
+      width: 110px; height: 3px;
+      border-radius: 3px;
+      background: linear-gradient(90deg, var(--sec-c1, #6366f1), var(--sec-c2, #ec4899));
     }
     .section-title {
       margin: 0;
-      font-size: 19px;
+      font-size: 21px;
       font-weight: 800;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
+    }
+    .sec-icon {
+      width: 34px; height: 34px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--sec-c1, #6366f1), var(--sec-c2, #ec4899));
+      box-shadow: 0 6px 14px -3px color-mix(in srgb, var(--sec-c1, #6366f1) 45%, transparent);
     }
     .section-sources {
       font-size: 12px;
       color: var(--text-muted);
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
     }
 
-    /* Common Card Bits */
-    a.origin-link {
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 12.5px;
-      text-decoration: none;
+    /* Kinetic Card Base */
+    .k-card {
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.34s ease,
+                  border-color 0.3s ease;
     }
-    a.origin-link:hover { text-decoration: underline; }
-    .badge {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 5px;
-      background: var(--surface-alt);
-      color: var(--text);
+    .k-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg), 0 0 0 1px color-mix(in srgb, var(--sec-c1, #6366f1) 40%, transparent);
     }
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
     .img-wrap {
       position: relative;
       overflow: hidden;
@@ -198,185 +430,279 @@
       height: 100%;
       object-fit: cover;
       display: block;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
     }
+    .k-card:hover .img-wrap img { transform: scale(1.06); }
     .img-fallback {
       width: 100%;
       height: 100%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-muted);
-      background: linear-gradient(135deg, var(--surface-alt), var(--border));
-      padding: 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #fff;
+      background: linear-gradient(135deg, var(--sec-c1, #6366f1), var(--sec-c2, #ec4899));
+      padding: 14px;
       text-align: center;
+      position: relative;
+    }
+    .img-fallback::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.28), transparent 60%);
     }
 
-    /* 1. HERO ASYMMETRIC LAYOUT (国际娱乐) */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: color-mix(in srgb, var(--sec-c1, #6366f1) 12%, var(--surface-alt));
+      color: var(--sec-c1, #6366f1);
+    }
+    [data-theme="dark"] .badge {
+      background: color-mix(in srgb, var(--sec-c1, #6366f1) 22%, transparent);
+      color: #e2e8f0;
+    }
+    .badge-hot {
+      background: linear-gradient(90deg, #f43f5e, #d946ef) !important;
+      color: #fff !important;
+    }
+    a.card-title-link {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    a.card-title-link:hover { color: var(--sec-c1, #6366f1); }
+    a.origin-link {
+      color: var(--sec-c1, #6366f1);
+      font-weight: 700;
+      font-size: 12.5px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: transform 0.2s;
+    }
+    a.origin-link:hover { transform: translateX(3px); }
+    .summary-p { margin: 0 0 12px; font-size: 13.5px; color: var(--text-muted); flex: 1; }
+    .meta-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--text-muted); }
+
+    /* 1. HERO ASYMMETRIC MAGAZINE (国际娱乐) */
     .layout-hero {
       display: grid;
       grid-template-columns: 1.45fr 1fr;
-      gap: 18px;
+      gap: 20px;
     }
-    @media (max-width: 860px) { .layout-hero { grid-template-columns: 1fr; } }
+    @media (max-width: 880px) { .layout-hero { grid-template-columns: 1fr; } }
     .hero-main {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 18px;
       overflow: hidden;
-      box-shadow: var(--shadow);
+      box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
+      backdrop-filter: blur(12px);
     }
-    .hero-main .img-wrap { height: 270px; }
-    .hero-main-body { padding: 18px 20px; flex: 1; display: flex; flex-direction: column; }
-    .hero-main h3 { margin: 8px 0; font-size: 21px; line-height: 1.35; }
-    .hero-side { display: flex; flex-direction: column; gap: 12px; }
+    .hero-main .img-wrap { height: 290px; }
+    .hero-main-body { padding: 20px 22px; flex: 1; display: flex; flex-direction: column; }
+    .hero-main h3 { margin: 10px 0; font-size: 22px; line-height: 1.35; }
+    .hero-side { display: flex; flex-direction: column; gap: 14px; }
     .hero-mini {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 14px;
       padding: 12px;
       display: grid;
-      grid-template-columns: 112px 1fr;
-      gap: 12px;
+      grid-template-columns: 118px 1fr;
+      gap: 14px;
       align-items: center;
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-sm);
     }
-    .hero-mini .img-wrap { height: 84px; border-radius: 8px; }
-    .hero-mini h4 { margin: 4px 0; font-size: 14.5px; line-height: 1.4; }
+    .hero-mini .img-wrap { height: 88px; border-radius: 10px; }
+    .hero-mini h4 { margin: 5px 0; font-size: 14.5px; line-height: 1.4; }
 
-    /* 2. CINEMA DARK GALLERY (美国电影/电视剧) */
+    /* 2. NEON CINEMA GALLERY (美国电影/电视剧) */
     .cinema-wrap {
-      background: #121318;
-      color: #f4f4f5;
-      padding: 20px;
-      border-radius: 16px;
+      background: linear-gradient(145deg, #0b0f1e, #1a103c 55%, #0f172a);
+      color: #f8fafc;
+      padding: 24px;
+      border-radius: 22px;
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      box-shadow: 0 22px 50px -15px rgba(6, 182, 212, 0.25);
+      position: relative;
+      overflow: hidden;
     }
-    .cinema-wrap .section-head { border-bottom-color: #3f3f46; }
-    .cinema-wrap .section-sources { color: #a1a1aa; }
+    .cinema-wrap::before {
+      content: "";
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 260px; height: 260px;
+      background: radial-gradient(circle, rgba(34, 211, 238, 0.22), transparent 70%);
+      pointer-events: none;
+    }
     .layout-cinema {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 18px;
+      position: relative;
     }
     .cinema-card {
-      background: #1c1e26;
-      border: 1px solid #2e313d;
-      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      border-radius: 14px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
     }
-    .cinema-card .img-wrap { height: 170px; }
-    .cinema-card-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
-    .cinema-card h4 { margin: 6px 0; font-size: 15.5px; line-height: 1.4; color: #fff; }
-    .cinema-card p { margin: 0 0 12px; font-size: 13px; color: #a1a1aa; flex: 1; }
-    .cinema-card a.origin-link { color: #93c5fd; }
+    .cinema-card .img-wrap { height: 175px; }
+    .cinema-card-body { padding: 15px; flex: 1; display: flex; flex-direction: column; }
+    .cinema-card h4 { margin: 7px 0; font-size: 15.5px; line-height: 1.4; color: #fff; }
+    .cinema-card p { margin: 0 0 12px; font-size: 13px; color: #cbd5e1; flex: 1; }
+    .cinema-card a.origin-link { color: #38bdf8; }
 
-    /* 3. SPOTLIGHT ROSE RAIL (日本女优娱乐) */
+    /* 3. SPOTLIGHT ROSE & MAGENTA (日本女优娱乐) */
     .layout-spotlight {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 18px;
     }
     .spot-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-top: 3px solid var(--rose);
-      border-radius: 12px;
+      border-radius: 16px;
       overflow: hidden;
-      box-shadow: var(--shadow);
+      box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
+      position: relative;
     }
-    .spot-card .img-wrap { height: 180px; }
-    .spot-body { padding: 14px 16px; flex: 1; display: flex; flex-direction: column; }
-    .spot-tag { color: var(--rose); font-size: 11.5px; font-weight: 700; }
+    .spot-card::before {
+      content: "";
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(90deg, #f43f5e, #d946ef, #fb7185);
+    }
+    .spot-card .img-wrap { height: 188px; }
+    .spot-body { padding: 15px 17px; flex: 1; display: flex; flex-direction: column; }
 
-    /* 4. COMEDY CLUB STRIP (脱口秀) */
+    /* 4. COMEDY CLUB STAGE (脱口秀) */
     .layout-stage {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
       gap: 16px;
     }
     .stage-card {
-      background: var(--surface);
+      background: linear-gradient(135deg, var(--surface), color-mix(in srgb, #f59e0b 6%, var(--surface)));
       border: 1px solid var(--border);
-      border-left: 5px solid var(--amber);
-      border-radius: 12px;
+      border-left: 5px solid #f59e0b;
+      border-radius: 15px;
       padding: 16px;
       display: grid;
-      grid-template-columns: 120px 1fr;
-      gap: 14px;
+      grid-template-columns: 122px 1fr;
+      gap: 15px;
       align-items: start;
+      box-shadow: var(--shadow-sm);
     }
-    .stage-card .img-wrap { height: 100px; border-radius: 8px; }
+    .stage-card .img-wrap { height: 104px; border-radius: 10px; }
 
-    /* 5. BROADSHEET WIRE (国际重大新闻) */
+    /* 5. MODERN BROADSHEET (国际重大新闻) */
     .layout-broadsheet {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 18px;
+      gap: 18px 24px;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
+      border-radius: 18px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      backdrop-filter: blur(12px);
     }
-    @media (max-width: 820px) { .layout-broadsheet { grid-template-columns: 1fr; } }
+    @media (max-width: 840px) { .layout-broadsheet { grid-template-columns: 1fr; } }
     .wire-item {
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid transparent;
       display: grid;
-      grid-template-columns: 110px 1fr;
+      grid-template-columns: 112px 1fr;
       gap: 14px;
       align-items: start;
+      transition: all 0.25s ease;
     }
-    .wire-item:last-child { border-bottom: none; }
-    .wire-item .img-wrap { height: 78px; border-radius: 6px; }
+    .wire-item:hover {
+      background: var(--surface-alt);
+      border-color: var(--border);
+      transform: translateX(4px);
+    }
+    .wire-item .img-wrap { height: 82px; border-radius: 8px; }
+    .wire-num {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--c-broad-1);
+      margin-right: 6px;
+    }
 
-    /* 6. TECH BENTO (科技与 AI) */
+    /* 6. TECH BENTO GRID (科技与 AI) */
     .layout-bento {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 16px;
     }
+    @media (max-width: 960px) { .layout-bento { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 620px) { .layout-bento { grid-template-columns: 1fr; } }
     .bento-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px;
+      border-radius: 18px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
       gap: 10px;
+      box-shadow: var(--shadow-sm);
+      backdrop-filter: blur(12px);
     }
-    .bento-card .img-wrap { height: 160px; border-radius: 10px; }
+    .bento-card.featured {
+      grid-column: span 2;
+      background: linear-gradient(135deg, color-mix(in srgb, #10b981 9%, var(--surface)), color-mix(in srgb, #06b6d4 9%, var(--surface)));
+    }
+    @media (max-width: 620px) { .bento-card.featured { grid-column: span 1; } }
+    .bento-card .img-wrap { height: 165px; border-radius: 12px; }
+    .bento-card.featured .img-wrap { height: 215px; }
 
-    /* 7. LITERARY ESSAY (哲学与思想) */
+    /* 7. LITERARY SALON (哲学与思想) */
     .essay-wrap {
-      background: var(--surface-alt);
+      background: linear-gradient(135deg, rgba(217, 119, 6, 0.08), rgba(147, 51, 234, 0.08));
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 22px;
+      border-radius: 22px;
+      padding: 24px;
     }
     .layout-essay {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
       gap: 18px;
     }
     .essay-card {
       background: var(--surface);
-      border-radius: 12px;
-      padding: 18px;
+      border-radius: 16px;
+      padding: 20px;
       border: 1px solid var(--border);
       display: flex;
       flex-direction: column;
       gap: 10px;
+      position: relative;
+      box-shadow: var(--shadow-sm);
     }
-    .essay-card .img-wrap { height: 170px; border-radius: 8px; }
+    .essay-card .img-wrap { height: 168px; border-radius: 10px; }
     .essay-card h4 { font-family: "Noto Serif SC", Georgia, serif; font-size: 17.5px; margin: 0; line-height: 1.45; }
 
-    /* 8. LAB BRIEF (脑科学与生物前沿) */
+    /* 8. BIO-LAB BRIEF (脑科学与生物前沿) */
     .layout-lab {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
@@ -385,32 +711,34 @@
     .lab-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-top: 3px solid var(--teal);
-      border-radius: 12px;
-      padding: 14px;
+      border-top: 3px solid #0d9488;
+      border-radius: 14px;
+      padding: 15px;
       display: grid;
-      grid-template-columns: 116px 1fr;
+      grid-template-columns: 118px 1fr;
       gap: 14px;
+      box-shadow: var(--shadow-sm);
     }
-    .lab-card .img-wrap { height: 106px; border-radius: 8px; }
+    .lab-card .img-wrap { height: 108px; border-radius: 10px; }
 
-    /* 9. OSINT DISPATCH (战争与地缘冲突) */
+    /* 9. OSINT RADAR DISPATCH (战争与地缘冲突) */
     .layout-dispatch {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(315px, 1fr));
       gap: 16px;
     }
     .dispatch-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--crimson);
-      border-radius: 10px;
+      border-left: 5px solid #dc2626;
+      border-radius: 14px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
+      box-shadow: var(--shadow-sm);
     }
     .dispatch-card .img-wrap { height: 155px; }
-    .dispatch-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
+    .dispatch-body { padding: 15px; flex: 1; display: flex; flex-direction: column; }
 
     /* 10. OVERSEAS CHINA DESK (国内新闻事件·海外源) */
     .layout-china {
@@ -421,37 +749,81 @@
     .china-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-top: 3px solid var(--indigo);
-      border-radius: 12px;
+      border-radius: 16px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
+      box-shadow: var(--shadow-sm);
     }
-    .china-card .img-wrap { height: 164px; }
-    .china-body { padding: 14px 16px; flex: 1; display: flex; flex-direction: column; }
+    .china-card::before {
+      content: "";
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(90deg, #4f46e5, #06b6d4);
+    }
+    .china-card .img-wrap { height: 165px; }
+    .china-body { padding: 15px 17px; flex: 1; display: flex; flex-direction: column; }
 
-    .card-title-link { color: inherit; text-decoration: none; }
-    .card-title-link:hover { color: var(--accent); }
-    .summary-p { margin: 0 0 12px; font-size: 13.5px; color: var(--text-muted); flex: 1; }
-    .meta-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--text-muted); }
+    /* Floating Back To Top Button */
+    .back-top {
+      position: fixed;
+      right: 22px;
+      bottom: 24px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: none;
+      background: linear-gradient(135deg, #6366f1, #ec4899);
+      color: #fff;
+      font-size: 18px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(99, 102, 241, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(14px);
+      transition: all 0.25s ease;
+      z-index: 60;
+    }
+    .back-top.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    .back-top:hover { transform: translateY(-3px) scale(1.06); }
   </style>
 </head>
 <body>
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  <div class="aurora-bg">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+  </div>
+
   <header class="masthead">
     <div class="masthead-inner">
       <div>
+        <div class="brand-kicker"><span class="live-dot"></span> LIVE · 每日北京时间 08:00 自动更新</div>
         <h1 class="brand-title serif">每日多维简报 · Daily Briefing</h1>
-        <p class="brand-sub">北京时间 08:00 自动更新 · 全中文导读 · 10 大板块差异化排版 · 历史期次可回溯</p>
+        <p class="brand-sub">全中文导读 · 10 大色彩主题差异化排版 · 历史期次可回溯 · 三层智能去重</p>
       </div>
       <div class="controls">
-        <label for="dateSelect" style="font-size:13px;color:var(--text-muted);">回溯日期：</label>
-        <select id="dateSelect" class="date-select">
-          <option value="2026-12-11">2026-12-11（今日预览）</option>
+        <input id="searchInput" class="search-box" type="search" placeholder="🔍 搜索今日新闻/演员/番号..." />
+        <select id="dateSelect" class="date-select" aria-label="回溯日期">
+          <option value="2026-12-13">2026-12-13（绚丽版预览）</option>
         </select>
-        <button id="themeBtn" class="btn" type="button">深色模式</button>
+        <button id="themeBtn" class="btn btn-gradient" type="button">✨ 切换深色</button>
       </div>
     </div>
   </header>
+
+  <div class="ticker-bar" aria-label="今日快讯滚动">
+    <div class="ticker-label">⚡ 今日快讯</div>
+    <div class="ticker-viewport">
+      <div class="ticker-track" id="tickerTrack"></div>
+    </div>
+  </div>
 
   <nav class="sticky-nav">
     <div class="cat-bar" id="catBar"></div>
@@ -459,25 +831,40 @@
 
   <main class="container">
     <div class="archive-banner">
-      <span>当前期次：<strong id="currentDateLabel">2026-12-11</strong> · 全站已启用 URL + 跨源标题 + 3 日历史三层去重</span>
+      <span>当前期次：<strong id="currentDateLabel">2026-12-13</strong> · 全站已启用 URL + 跨源标题 + 3 日历史三层去重</span>
       <span id="itemCountLabel"></span>
     </div>
     <div id="content"></div>
   </main>
 
+  <button id="backTop" class="back-top" type="button" title="回到顶部">↑</button>
+
   <script>
+    const THEME_MAP = {
+      hero:       { icon: "🎬", c1: "#7c3aed", c2: "#ec4899" },
+      cinema:     { icon: "🍿", c1: "#06b6d4", c2: "#3b82f6" },
+      spotlight:  { icon: "🌸", c1: "#f43f5e", c2: "#d946ef" },
+      stage:      { icon: "🎤", c1: "#f59e0b", c2: "#ef4444" },
+      broadsheet: { icon: "🌍", c1: "#2563eb", c2: "#0ea5e9" },
+      bento:      { icon: "🤖", c1: "#10b981", c2: "#06b6d4" },
+      essay:      { icon: "📚", c1: "#d97706", c2: "#9333ea" },
+      lab:        { icon: "🧬", c1: "#0d9488", c2: "#34d399" },
+      dispatch:   { icon: "🛰️", c1: "#dc2626", c2: "#f97316" },
+      china:      { icon: "🧭", c1: "#4f46e5", c2: "#06b6d4" }
+    };
+
     const ARCHIVE_DATA = {
-      "2026-12-11": [
+      "2026-12-13": [
         {
           category: "国际娱乐新闻",
           layout: "hero",
-          sources: "Variety / Hollywood Reporter / The A.V. Club",
+          sources: "Variety / Hollywood Reporter / The A.V. Club / TMZ",
           items: [
             {
               source: "Variety",
-              time: "今日精选",
-              title: "全球流媒体与好莱坞颁奖季最新行业观察（设计预览示例）",
-              summary: "国际娱乐板块采用杂志式非对称头版布局：左侧突出今日核心头条大图，右侧紧凑排列流媒体与流行文化速递，所有标题与摘要在云端自动译为中文。",
+              time: "今日焦点",
+              title: "全球流媒体与好莱坞颁奖季最新行业观察（绚丽杂志头版）",
+              summary: "国际娱乐板块采用杂志式非对称头版：左侧高饱和紫粉渐变视觉聚焦核心头条，右侧为紧凑动态卡片，悬停时呈现柔光浮起效果。",
               url: "https://variety.com/feed/",
               image: ""
             },
@@ -485,7 +872,7 @@
               source: "Hollywood Reporter",
               time: "今日精选",
               title: "各大娱乐公司 AI 版权协议与制作流程新动向",
-              summary: "右侧栏采用横排缩略图卡片，兼顾视觉层次与信息密度，点击可直接核对英文原文。",
+              summary: "右侧栏横排缩略图卡片，兼顾视觉层次与信息密度，点击可直接核对英文原文。",
               url: "https://www.hollywoodreporter.com/feed/",
               image: ""
             },
@@ -507,8 +894,8 @@
             {
               source: "TVLine",
               time: "美剧速递",
-              title: "深色影院画廊布局：美剧续订、砍剧与新季开播动态",
-              summary: "专为影视板块设计的深色影院卡片，突出剧照与海报视觉，快速扫览 HBO、Netflix、Apple TV+ 最新动态。",
+              title: "霓虹影院画廊：美剧续订、砍剧与新季开播动态",
+              summary: "深邃星空蓝紫渐变影院容器搭配青色霓虹边线，突出剧照与海报视觉。",
               url: "https://tvline.com/feed/",
               image: ""
             },
@@ -533,22 +920,30 @@
         {
           category: "日本女优娱乐",
           layout: "spotlight",
-          sources: "港台暗黑娱乐 / 日文榜单与新作 / 综艺与奖项",
+          sources: "JavBus / JavTrailers / 1Pondo / 港台暗黑娱乐 / 日文榜单与综艺",
           items: [
             {
+              source: "JavBus · 有码新作",
+              time: "2026-12-13",
+              title: "[新作发售] SONE-482 河北彩伽 最新作品正式发售",
+              summary: "【番号】SONE-482｜【女优】河北彩伽｜【发售日】2026-12-13｜高光玫瑰粉渐变顶部条与炫彩标签，一眼区分新作番号与八卦资讯。",
+              url: "https://www.javbus.com/",
+              image: ""
+            },
+            {
               source: "モデルプレス (Modelpress)",
-              time: "2026-12-08",
+              time: "2026-12-12",
               title: "三上悠亚新干线站台最新穿搭照曝光，引退转型艺人后人气持续攀升",
-              summary: "该板块采用玫瑰红顶边专题卡片，聚合女优新作发售、周/月榜单排名、奖项及综艺节目动态。",
+              summary: "保留原有丰富的港台暗黑八卦资讯、FANZA 周/月榜单与女优综艺动态。",
               url: "https://mdpr.jp/news/detail/4890719",
               image: "https://img-mdpr.freetls.fastly.net/article/VchU/nm/VchU9BFgo-Fjl-LbfObnX9eFIOk5kWw_ATLQwfee3zQ.jpg?width=750&disable=upscale&format=auto&quality=80"
             },
             {
-              source: "榜单与新作",
-              time: "定期追踪",
-              title: "FANZA 周榜/月榜动向、新人出道与大型奖项评选速览",
-              summary: "结合海外可访问的中文娱乐媒体与日文榜单汇总源，并支持后续按需接入 JavTrailers / r18.dev 元数据。",
-              url: "https://news.google.com/",
+              source: "1Pondo · 无码新作",
+              time: "2026-12-12",
+              title: "[无码新作] 121226_001 一本道每日最新配信作品",
+              summary: "每日自动同步有码、无码新作番号与封面，并与前 3 日历史期次智能去重。",
+              url: "https://www.1pondo.tv/",
               image: ""
             }
           ]
@@ -561,7 +956,7 @@
             {
               source: "Chortle",
               time: "喜剧现场",
-              title: "聚光灯左边框卡片：欧美单口喜剧专场上线与巡演情报",
+              title: "聚光灯橙金舞台卡片：欧美单口喜剧专场上线与巡演情报",
               summary: "追踪 Netflix 喜剧特辑、知名单口演员巡演动态以及英美喜剧节最新评论。",
               url: "http://www.chortle.co.uk/rss/",
               image: ""
@@ -570,7 +965,7 @@
               source: "Late Night & Stand-up",
               time: "深夜秀",
               title: "SNL 与美式深夜脱口秀本周高光片段与嘉宾阵容",
-              summary: "横排图文卡片，轻松区分于严肃新闻板块。",
+              summary: "暖色调舞台左边框设计，轻松区分于严肃新闻板块。",
               url: "https://www.reddit.com/r/StandUpComedy/",
               image: ""
             }
@@ -579,13 +974,13 @@
         {
           category: "国际重大新闻",
           layout: "broadsheet",
-          sources: "BBC World / The Guardian World / NPR",
+          sources: "BBC World / The Guardian World / NPR / NYT World",
           items: [
             {
               source: "WUSF / NPR",
               time: "2026-12-11",
               title: "美股科技板块回调，机构资金从进攻型 AI 转向网络安全防御",
-              summary: "大报通讯社双栏排版：周四道指与纳斯达克跌幅均超 3%，资金流向出现明显切换。",
+              summary: "现代大报双栏排版：带编号索引与平滑右移交互，快速扫览全球政经动态。",
               url: "https://www.wusf.org/2026-12-11/stocks-tumble-as-investors-shift-away-from-ai",
               image: "https://npr.brightspotcdn.com/dims4/default/2a6dfcb/2147483647/strip/true/crop/3000x2000+0+0/resize/880x587!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F5a%2F680e7e5840568776842ac51b9429%2Fhe-ocr-ai-contract-1.jpg"
             },
@@ -602,13 +997,13 @@
         {
           category: "科技与 AI",
           layout: "bento",
-          sources: "SecurityWeek / VentureBeat AI / MIT AI News",
+          sources: "VentureBeat AI / MIT AI / MarkTechPost / Google Research",
           items: [
             {
               source: "SecurityWeek",
               time: "2026-12-11",
               title: "微软发布 IIS 零日漏洞 CVE-2026-105519 紧急带外补丁",
-              summary: "高危路径解析漏洞（CVSS 8.1）正在被积极利用，微软发布常规月度更新之外的紧急修复。",
+              summary: "Bento 便当盒主卡片横跨两栏，搭配翡翠绿至青色渐变微光，突出当日科技与 AI 重点。",
               url: "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
               image: "https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp"
             },
@@ -616,7 +1011,7 @@
               source: "Emergent / CoinDesk",
               time: "2026-12-11",
               title: "受 AI 科技股抛售情绪拖累，比特币亚洲盘跌近 5%",
-              summary: "加密资产随科技股承压，跌至约 46,700 美元附近，市场静待欧美盘流动性信号。",
+              summary: "加密资产随科技股承压，跌至约 46,700 美元附近。",
               url: "https://emergent.sh/news/bitcoin-falls-nearly-5-46-700-ai-tech-stock",
               image: "https://static.emergent.sh/news/articles/bitcoin-falls-nearly-5-46-700-ai-tech-stock-9f9c05670d.webp"
             }
@@ -630,8 +1025,8 @@
             {
               source: "Aeon Magazine",
               time: "深度随笔",
-              title: "人文杂志风长文区：意识、伦理与当代技术哲学探讨",
-              summary: "采用衬线标题与暖纸底色，营造适合沉浸阅读的文艺专栏气质，点击直接跳转 Aeon 或 Daily Nous 原文。",
+              title: "人文沙龙风长文区：意识、伦理与当代技术哲学探讨",
+              summary: "暖琥珀至紫罗兰渐变沙龙底色，衬线标题营造适合沉浸阅读的文艺专栏气质。",
               url: "https://aeon.co/feed.rss",
               image: ""
             }
@@ -646,7 +1041,7 @@
               source: "Nature Neuroscience",
               time: "前沿期刊",
               title: "实验室简报布局：神经解码、脑机接口与基因科学新进展",
-              summary: "青绿色科研顶边卡片，汇集 Nature、Quanta 与 ScienceDaily 每日突破性研究。",
+              summary: "生机青绿科研顶边卡片，汇集 Nature、Quanta 与 ScienceDaily 每日突破性研究。",
               url: "https://www.nature.com/neuro.rss",
               image: ""
             }
@@ -661,7 +1056,7 @@
               source: "Bellingcat",
               time: "开源情报",
               title: "战局电报布局：冲突区域开源核查与防务动态追踪",
-              summary: "深红色左边框情报卡片，区分于一般新闻，聚焦 Bellingcat 开源调查与 Defense News 防务报道。",
+              summary: "炽红左边框情报卡片，聚焦 Bellingcat 开源调查与 Defense News 防务报道。",
               url: "https://www.bellingcat.com/feed/",
               image: ""
             }
@@ -670,13 +1065,13 @@
         {
           category: "国内新闻事件",
           layout: "china",
-          sources: "BBC 中文 / 德国之声中文 / 纽约时报中文网",
+          sources: "BBC 中文 / 德国之声中文 / 纽约时报中文网 / 联合早报",
           items: [
             {
               source: "BBC 中文",
               time: "海外直连源",
               title: "海外独立中文信源板块：中国宏观经济、社会热点与政策观察",
-              summary: "全部抓取自海外服务器可直接访问的中文权威媒体（BBC 中文、DW 中文、NYT 中文等），避免国内站点屏蔽与删稿。",
+              summary: "全部抓取自海外服务器可直接访问的中文权威媒体，避免国内站点屏蔽与删稿。",
               url: "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",
               image: ""
             }
@@ -685,8 +1080,9 @@
       ]
     };
 
-    let activeDate = "2026-12-11";
+    let activeDate = Object.keys(ARCHIVE_DATA)[0];
     let activeCat = "全部";
+    let searchQuery = "";
 
     const dateSelect = document.getElementById("dateSelect");
     const catBar = document.getElementById("catBar");
@@ -694,17 +1090,45 @@
     const currentDateLabel = document.getElementById("currentDateLabel");
     const itemCountLabel = document.getElementById("itemCountLabel");
     const themeBtn = document.getElementById("themeBtn");
+    const tickerTrack = document.getElementById("tickerTrack");
+    const searchInput = document.getElementById("searchInput");
+    const progressFill = document.getElementById("progressFill");
+    const backTop = document.getElementById("backTop");
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, m => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
 
     function imgTag(item) {
       if (item.image) {
-        return `<img src="${item.image}" alt="" loading="lazy" onerror="this.outerHTML='<div class=\\'img-fallback\\'>${item.source}</div>'" />`;
+        return `<img src="${esc(item.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=\\'img-fallback\\'>${esc(item.source)}</div>'" />`;
       }
-      return `<div class="img-fallback">${item.source}</div>`;
+      return `<div class="img-fallback">${esc(item.source)}</div>`;
+    }
+
+    function renderBadge(item) {
+      const isHot = /\[新作发售\]|\[无码新作\]|\[素人新作\]/.test(item.title || "");
+      return `<span class="badge ${isHot ? "badge-hot" : ""}">${esc(item.source)}</span>`;
+    }
+
+    function renderTicker(sections) {
+      const flat = [];
+      sections.forEach(s => (s.items || []).slice(0, 2).forEach(it => flat.push({ cat: s.category, ...it })));
+      if (!flat.length) {
+        tickerTrack.innerHTML = `<span class="ticker-item">暂无快讯</span>`;
+        return;
+      }
+      const html = flat.map(it =>
+        `<a class="ticker-item" href="${esc(it.url)}" target="_blank" rel="noopener"><span class="ticker-cat">${esc(it.cat)}</span><span>${esc(it.title)}</span></a>`
+      ).join("");
+      tickerTrack.innerHTML = html + html;
     }
 
     function renderSectionBody(sec) {
       const items = sec.items || [];
-      if (!items.length) return `<p class="summary-p">今日暂无抓到更新，或已由去重规则过滤。</p>`;
+      if (!items.length) return `<p class="summary-p">暂无匹配条目。</p>`;
       const layout = sec.layout || "bento";
 
       if (layout === "hero") {
@@ -712,23 +1136,23 @@
         const rest = items.slice(1);
         return `
           <div class="layout-hero">
-            <article class="hero-main">
+            <article class="hero-main k-card reveal">
               <div class="img-wrap">${imgTag(lead)}</div>
               <div class="hero-main-body">
-                <div class="meta-row"><span class="badge">${lead.source}</span><span class="mono">${lead.time}</span></div>
-                <h3><a class="card-title-link" href="${lead.url}" target="_blank" rel="noopener">${lead.title}</a></h3>
-                <p class="summary-p">${lead.summary}</p>
-                <div class="meta-row"><span>头条聚焦</span><a class="origin-link" href="${lead.url}" target="_blank" rel="noopener">查看原文 ↗</a></div>
+                <div class="meta-row">${renderBadge(lead)}<span class="mono">${esc(lead.time)}</span></div>
+                <h3><a class="card-title-link" href="${esc(lead.url)}" target="_blank" rel="noopener">${esc(lead.title)}</a></h3>
+                <p class="summary-p">${esc(lead.summary)}</p>
+                <div class="meta-row"><span>头版焦点</span><a class="origin-link" href="${esc(lead.url)}" target="_blank" rel="noopener">查看原文 ↗</a></div>
               </div>
             </article>
             <div class="hero-side">
-              ${rest.map(it => `
-                <article class="hero-mini">
+              ${rest.map((it, i) => `
+                <article class="hero-mini k-card reveal" style="transition-delay:${Math.min(i * 60, 240)}ms">
                   <div class="img-wrap">${imgTag(it)}</div>
                   <div>
-                    <div class="meta-row"><span class="badge">${it.source}</span><span>${it.time}</span></div>
-                    <h4><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
-                    <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+                    <div class="meta-row">${renderBadge(it)}<span>${esc(it.time)}</span></div>
+                    <h4><a class="card-title-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+                    <a class="origin-link" href="${esc(it.url)}" target="_blank" rel="noopener">查看原文 ↗</a>
                   </div>
                 </article>
               `).join("")}
@@ -740,14 +1164,14 @@
         return `
           <div class="cinema-wrap">
             <div class="layout-cinema">
-              ${items.map(it => `
-                <article class="cinema-card">
+              ${items.map((it, i) => `
+                <article class="cinema-card k-card reveal" style="transition-delay:${Math.min(i * 55, 280)}ms">
                   <div class="img-wrap">${imgTag(it)}</div>
                   <div class="cinema-card-body">
-                    <div class="meta-row" style="color:#a1a1aa;"><span>${it.source}</span><span>${it.time}</span></div>
-                    <h4><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
-                    <p>${it.summary}</p>
-                    <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+                    <div class="meta-row" style="color:#94a3b8;"><span>${esc(it.source)}</span><span class="mono">${esc(it.time)}</span></div>
+                    <h4><a class="card-title-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+                    <p>${esc(it.summary)}</p>
+                    <a class="origin-link" href="${esc(it.url)}" target="_blank" rel="noopener">查看原文 ↗</a>
                   </div>
                 </article>
               `).join("")}
@@ -758,14 +1182,14 @@
       if (layout === "spotlight") {
         return `
           <div class="layout-spotlight">
-            ${items.map(it => `
-              <article class="spot-card">
+            ${items.map((it, i) => `
+              <article class="spot-card k-card reveal" style="transition-delay:${Math.min(i * 50, 280)}ms">
                 <div class="img-wrap">${imgTag(it)}</div>
                 <div class="spot-body">
-                  <div class="meta-row"><span class="spot-tag">${it.source}</span><span>${it.time}</span></div>
-                  <h4 style="margin:6px 0 8px;font-size:15.5px;line-height:1.45;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
-                  <p class="summary-p">${it.summary}</p>
-                  <div class="meta-row"><span>女优娱乐</span><a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a></div>
+                  <div class="meta-row">${renderBadge(it)}<span class="mono">${esc(it.time)}</span></div>
+                  <h4 style="margin:8px 0;font-size:15.5px;line-height:1.45;"><a class="card-title-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+                  <p class="summary-p">${esc(it.summary)}</p>
+                  <div class="meta-row"><span>女优动态</span><a class="origin-link" href="${esc(it.url)}" target="_blank" rel="noopener">查看详情 ↗</a></div>
                 </div>
               </article>
             `).join("")}
@@ -775,14 +1199,14 @@
       if (layout === "stage") {
         return `
           <div class="layout-stage">
-            ${items.map(it => `
-              <article class="stage-card">
+            ${items.map((it, i) => `
+              <article class="stage-card k-card reveal" style="transition-delay:${Math.min(i * 55, 250)}ms">
                 <div class="img-wrap">${imgTag(it)}</div>
                 <div>
-                  <div class="meta-row"><span class="badge">${it.source}</span><span>${it.time}</span></div>
-                  <h4 style="margin:6px 0;font-size:15.5px;line-height:1.4;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
-                  <p class="summary-p" style="margin-bottom:8px;">${it.summary}</p>
-                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+                  <div class="meta-row">${renderBadge(it)}<span>${esc(it.time)}</span></div>
+                  <h4 style="margin:6px 0;font-size:15.5px;line-height:1.4;"><a class="card-title-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+                  <p class="summary-p" style="margin-bottom:8px;">${esc(it.summary)}</p>
+                  <a class="origin-link" href="${esc(it.url)}" target="_blank" rel="noopener">查看原文 ↗</a>
                 </div>
               </article>
             `).join("")}
@@ -792,14 +1216,14 @@
       if (layout === "broadsheet") {
         return `
           <div class="layout-broadsheet">
-            ${items.map(it => `
-              <article class="wire-item">
+            ${items.map((it, i) => `
+              <article class="wire-item reveal" style="transition-delay:${Math.min(i * 45, 240)}ms">
                 <div class="img-wrap">${imgTag(it)}</div>
                 <div>
-                  <div class="meta-row"><span class="badge">${it.source}</span><span class="mono">${it.time}</span></div>
-                  <h4 style="margin:4px 0 6px;font-size:15.5px;line-height:1.4;" class="serif"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
-                  <p class="summary-p" style="margin-bottom:6px;">${it.summary}</p>
-                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+                  <div class="meta-row"><span><span class="wire-num">${String(i + 1).padStart(2, "0")}</span>${renderBadge(it)}</span><span class="mono">${esc(it.time)}</span></div>
+                  <h4 style="margin:6px 0;font-size:15.5px;line-height:1.42;" class="serif"><a class="card-title-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+                  <p class="summary-p" style="margin-bottom:6px;">${esc(it.summary)}</p>
+                  <a class="origin-link" href="${esc(it.url)}" target="_blank" rel="noopener">查看原文 ↗</a>
                 </div>
               </article>
             `).join("")}
@@ -810,13 +1234,13 @@
         return `
           <div class="essay-wrap">
             <div class="layout-essay">
-              ${items.map(it => `
-                <article class="essay-card">
+              ${items.map((it, i) => `
+                <article class="essay-card k-card reveal" style="transition-delay:${Math.min(i * 55, 240)}ms">
                   <div class="img-wrap">${imgTag(it)}</div>
-                  <div class="meta-row"><span class="badge">${it.source}</span><span>${it.time}</span></div>
-                  <h4><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
-                  <p class="summary-p">${it.summary}</p>
-                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">阅读全文 ↗</a>
+                  <div class="meta-row">${renderBadge(it)}<span>${esc(it.time)}</span></div>
+                  <h4><a class="card-title-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+                  <p class="summary-p">${esc(it.summary)}</p>
+                  <a class="origin-link" href="${esc(it.url)}" target="_blank" rel="noopener">阅读全文 ↗</a>
                 </article>
               `).join("")}
             </div>
@@ -826,14 +1250,14 @@
       if (layout === "lab") {
         return `
           <div class="layout-lab">
-            ${items.map(it => `
-              <article class="lab-card">
+            ${items.map((it, i) => `
+              <article class="lab-card k-card reveal" style="transition-delay:${Math.min(i * 50, 240)}ms">
                 <div class="img-wrap">${imgTag(it)}</div>
                 <div>
-                  <div class="meta-row"><span class="badge">${it.source}</span><span class="mono">${it.time}</span></div>
-                  <h4 style="margin:6px 0;font-size:15px;line-height:1.4;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
-                  <p class="summary-p" style="margin-bottom:6px;">${it.summary}</p>
-                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看研究原文 ↗</a>
+                  <div class="meta-row">${renderBadge(it)}<span class="mono">${esc(it.time)}</span></div>
+                  <h4 style="margin:6px 0;font-size:15px;line-height:1.4;"><a class="card-title-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+                  <p class="summary-p" style="margin-bottom:6px;">${esc(it.summary)}</p>
+                  <a class="origin-link" href="${esc(it.url)}" target="_blank" rel="noopener">查看研究原文 ↗</a>
                 </div>
               </article>
             `).join("")}
@@ -843,14 +1267,14 @@
       if (layout === "dispatch") {
         return `
           <div class="layout-dispatch">
-            ${items.map(it => `
-              <article class="dispatch-card">
+            ${items.map((it, i) => `
+              <article class="dispatch-card k-card reveal" style="transition-delay:${Math.min(i * 50, 240)}ms">
                 <div class="img-wrap">${imgTag(it)}</div>
                 <div class="dispatch-body">
-                  <div class="meta-row"><span class="badge" style="color:var(--crimson);">${it.source}</span><span class="mono">${it.time}</span></div>
-                  <h4 style="margin:6px 0;font-size:15.5px;line-height:1.4;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
-                  <p class="summary-p">${it.summary}</p>
-                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">核查情报源 ↗</a>
+                  <div class="meta-row">${renderBadge(it)}<span class="mono">${esc(it.time)}</span></div>
+                  <h4 style="margin:7px 0;font-size:15.5px;line-height:1.4;"><a class="card-title-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+                  <p class="summary-p">${esc(it.summary)}</p>
+                  <a class="origin-link" href="${esc(it.url)}" target="_blank" rel="noopener">核查情报源 ↗</a>
                 </div>
               </article>
             `).join("")}
@@ -860,14 +1284,14 @@
       if (layout === "china") {
         return `
           <div class="layout-china">
-            ${items.map(it => `
-              <article class="china-card">
+            ${items.map((it, i) => `
+              <article class="china-card k-card reveal" style="transition-delay:${Math.min(i * 50, 240)}ms">
                 <div class="img-wrap">${imgTag(it)}</div>
                 <div class="china-body">
-                  <div class="meta-row"><span class="badge">${it.source}</span><span>${it.time}</span></div>
-                  <h4 style="margin:6px 0;font-size:15.5px;line-height:1.45;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
-                  <p class="summary-p">${it.summary}</p>
-                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+                  <div class="meta-row">${renderBadge(it)}<span>${esc(it.time)}</span></div>
+                  <h4 style="margin:7px 0;font-size:15.5px;line-height:1.45;"><a class="card-title-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+                  <p class="summary-p">${esc(it.summary)}</p>
+                  <a class="origin-link" href="${esc(it.url)}" target="_blank" rel="noopener">查看原文 ↗</a>
                 </div>
               </article>
             `).join("")}
@@ -876,56 +1300,109 @@
 
       return `
         <div class="layout-bento">
-          ${items.map(it => `
-            <article class="bento-card">
+          ${items.map((it, i) => `
+            <article class="bento-card k-card reveal ${i === 0 ? "featured" : ""}" style="transition-delay:${Math.min(i * 50, 240)}ms">
               <div class="img-wrap">${imgTag(it)}</div>
-              <div class="meta-row"><span class="badge">${it.source}</span><span class="mono">${it.time}</span></div>
-              <h4 style="margin:0;font-size:15.5px;line-height:1.4;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
-              <p class="summary-p">${it.summary}</p>
-              <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+              <div class="meta-row">${renderBadge(it)}<span class="mono">${esc(it.time)}</span></div>
+              <h4 style="margin:0;font-size:${i === 0 ? "18px" : "15.5px"};line-height:1.4;"><a class="card-title-link" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+              <p class="summary-p">${esc(it.summary)}</p>
+              <a class="origin-link" href="${esc(it.url)}" target="_blank" rel="noopener">查看原文 ↗</a>
             </article>
           `).join("")}
         </div>`;
     }
 
+    function observeReveals() {
+      const els = document.querySelectorAll(".reveal");
+      if (!("IntersectionObserver" in window)) {
+        els.forEach(el => el.classList.add("visible"));
+        return;
+      }
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add("visible");
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: "0px 0px -20px 0px" });
+      els.forEach(el => io.observe(el));
+    }
+
     function render() {
       const sections = ARCHIVE_DATA[activeDate] || [];
       currentDateLabel.textContent = activeDate;
+      renderTicker(sections);
 
-      const cats = ["全部", ...sections.map(s => s.category)];
-      if (!cats.includes(activeCat)) activeCat = "全部";
+      const q = searchQuery.trim().toLowerCase();
+      const totalAll = sections.reduce((acc, s) => acc + (s.items || []).length, 0);
+      const pills = [{ name: "全部", count: totalAll, icon: "✨", c1: "#6366f1", c2: "#ec4899" }]
+        .concat(sections.map(s => {
+          const t = THEME_MAP[s.layout] || THEME_MAP.bento;
+          return { name: s.category, count: (s.items || []).length, icon: t.icon, c1: t.c1, c2: t.c2 };
+        }));
 
-      catBar.innerHTML = cats.map(c =>
-        `<button class="cat-pill ${c === activeCat ? "active" : ""}" onclick="setCat('${c}')">${c}</button>`
-      ).join("");
+      if (!pills.some(p => p.name === activeCat)) activeCat = "全部";
+      catBar.innerHTML = pills.map(p => `
+        <button class="cat-pill ${p.name === activeCat ? "active" : ""}"
+                style="--pill-c:${p.c1};--pill-c1:${p.c1};--pill-c2:${p.c2};"
+                onclick="setCat('${esc(p.name)}')">
+          <span>${p.icon}</span>
+          <span>${esc(p.name)}</span>
+          <span class="pill-count">${p.count}</span>
+        </button>
+      `).join("");
 
-      const filtered = activeCat === "全部" ? sections : sections.filter(s => s.category === activeCat);
-      let total = 0;
+      const byCat = activeCat === "全部" ? sections : sections.filter(s => s.category === activeCat);
+      let shownCount = 0;
 
-      content.innerHTML = filtered.map((sec, idx) => {
-        total += (sec.items || []).length;
+      content.innerHTML = byCat.map((sec, idx) => {
+        const t = THEME_MAP[sec.layout] || THEME_MAP.bento;
+        const filteredItems = q
+          ? (sec.items || []).filter(it =>
+              `${it.title} ${it.summary} ${it.source}`.toLowerCase().includes(q)
+            )
+          : (sec.items || []);
+        if (q && !filteredItems.length) return "";
+        shownCount += filteredItems.length;
         return `
-          <section class="section-block" id="sec-${idx}">
+          <section class="section-block" id="sec-${idx}" style="--sec-c1:${t.c1};--sec-c2:${t.c2};">
             <div class="section-head">
-              <h2 class="section-title">${sec.category}</h2>
-              <span class="section-sources">信源：${sec.sources}</span>
+              <h2 class="section-title"><span class="sec-icon">${t.icon}</span>${esc(sec.category)}</h2>
+              <span class="section-sources">信源：${esc(sec.sources)}</span>
             </div>
-            ${renderSectionBody(sec)}
+            ${renderSectionBody({ ...sec, items: filteredItems })}
           </section>
         `;
-      }).join("");
+      }).join("") || `<p class="summary-p" style="text-align:center;padding:40px 0;">未找到匹配 “${esc(searchQuery)}” 的内容。</p>`;
 
-      itemCountLabel.textContent = `共 ${total} 条（已去重）`;
+      itemCountLabel.textContent = `共 ${shownCount} 条（已去重）`;
+      observeReveals();
     }
 
     window.setCat = (cat) => { activeCat = cat; render(); };
+
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      render();
+    });
 
     themeBtn.addEventListener("click", () => {
       const root = document.documentElement;
       const isDark = root.getAttribute("data-theme") === "dark";
       root.setAttribute("data-theme", isDark ? "light" : "dark");
-      themeBtn.textContent = isDark ? "深色模式" : "浅色模式";
+      themeBtn.textContent = isDark ? "✨ 切换深色" : "☀️ 切换浅色";
     });
+
+    window.addEventListener("scroll", () => {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - doc.clientHeight;
+      const pct = max > 0 ? Math.min(1, window.scrollY / max) : 0;
+      progressFill.style.transform = `scaleX(${pct})`;
+      backTop.classList.toggle("show", window.scrollY > 360);
+    }, { passive: true });
+
+    backTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
     async function initLiveArchive() {
       try {
