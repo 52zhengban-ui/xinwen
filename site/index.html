@@ -3,33 +3,40 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>晨读简报 · Daily Briefing Archive</title>
+  <title>晨读简报 · Editorial Daily Briefing</title>
   <style>
     :root {
-      --bg: #f8f7f4;
+      --bg: #f6f4ef;
       --surface: #ffffff;
-      --surface-alt: #f1efe9;
-      --text: #18181b;
-      --text-muted: #52525b;
-      --border: #e4e2dc;
+      --surface-alt: #efece4;
+      --text: #161618;
+      --text-muted: #575760;
+      --border: #e2dfd7;
       --accent: #1d4ed8;
-      --accent-soft: #eff6ff;
-      --tag-bg: #f4f4f5;
-      --shadow: 0 2px 10px rgba(24, 24, 27, 0.05);
+      --rose: #be185d;
+      --amber: #b45309;
+      --teal: #0f766e;
+      --crimson: #b91c1c;
+      --indigo: #4338ca;
+      --shadow: 0 4px 18px rgba(22, 22, 24, 0.05);
     }
     [data-theme="dark"] {
-      --bg: #111214;
-      --surface: #1a1c20;
-      --surface-alt: #23262b;
-      --text: #f4f4f5;
-      --text-muted: #a1a1aa;
-      --border: #2e3238;
+      --bg: #0f1012;
+      --surface: #17191d;
+      --surface-alt: #202329;
+      --text: #f3f4f6;
+      --text-muted: #9ca3af;
+      --border: #2b2f36;
       --accent: #60a5fa;
-      --accent-soft: rgba(96, 165, 250, 0.12);
-      --tag-bg: #27272a;
-      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+      --rose: #f472b6;
+      --amber: #fbbf24;
+      --teal: #2dd4bf;
+      --crimson: #f87171;
+      --indigo: #818cf8;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
@@ -38,37 +45,33 @@
       line-height: 1.6;
       transition: background 0.2s, color 0.2s;
     }
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: color-mix(in srgb, var(--surface) 90%, transparent);
-      backdrop-filter: blur(12px);
+    .serif { font-family: "Noto Serif SC", Georgia, "Times New Roman", serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    /* Masthead & Sticky Nav */
+    .masthead {
+      background: var(--surface);
       border-bottom: 1px solid var(--border);
+      padding: 22px 20px 14px;
     }
-    .topbar-inner {
-      max-width: 1180px;
+    .masthead-inner {
+      max-width: 1220px;
       margin: 0 auto;
-      padding: 14px 20px;
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 14px;
     }
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-    }
-    .brand h1 {
+    .brand-title {
       margin: 0;
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
     }
-    .brand span {
-      font-size: 12px;
+    .brand-sub {
+      margin: 4px 0 0;
+      font-size: 13px;
       color: var(--text-muted);
     }
     .controls {
@@ -87,25 +90,31 @@
       cursor: pointer;
       font-family: inherit;
     }
-    .btn:hover { border-color: var(--accent); }
-    .container {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 20px;
+    .btn:hover, .date-select:hover { border-color: var(--accent); }
+
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
     }
     .cat-bar {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 10px 20px;
       display: flex;
       gap: 8px;
       overflow-x: auto;
-      padding-bottom: 14px;
-      margin-bottom: 20px;
-      border-bottom: 1px solid var(--border);
+      scrollbar-width: none;
     }
+    .cat-bar::-webkit-scrollbar { display: none; }
     .cat-pill {
       white-space: nowrap;
-      padding: 6px 14px;
+      padding: 5px 13px;
       border-radius: 999px;
-      font-size: 13px;
+      font-size: 12.5px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text-muted);
@@ -118,168 +127,341 @@
       border-color: var(--text);
       font-weight: 600;
     }
-    .section-block {
-      margin-bottom: 34px;
+
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
     }
-    .section-header {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      margin-bottom: 14px;
-      padding-bottom: 6px;
-      border-bottom: 2px solid var(--text);
-    }
-    .section-title {
-      margin: 0;
-      font-size: 17px;
-      font-weight: 700;
-    }
-    .section-sources {
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.15s, border-color 0.15s;
-    }
-    .card:hover {
-      transform: translateY(-2px);
-      border-color: var(--accent);
-    }
-    .card-media {
-      position: relative;
-      width: 100%;
-      height: 176px;
-      background: var(--surface-alt);
-      overflow: hidden;
-    }
-    .card-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .media-fallback {
-      width: 100%;
-      height: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text-muted);
-      background: linear-gradient(135deg, var(--surface-alt), var(--border));
-      padding: 16px;
-      text-align: center;
-    }
-    .source-badge {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: rgba(17, 24, 39, 0.78);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 600;
-      padding: 3px 9px;
-      border-radius: 6px;
-      backdrop-filter: blur(4px);
-    }
-    .card-body {
-      padding: 15px 16px 16px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-    .card-meta {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-bottom: 6px;
-    }
-    .card-title {
-      margin: 0 0 8px;
-      font-size: 16px;
-      font-weight: 700;
-      line-height: 1.4;
-    }
-    .card-title a {
-      color: inherit;
-      text-decoration: none;
-    }
-    .card-title a:hover {
-      color: var(--accent);
-    }
-    .card-summary {
-      margin: 0 0 14px;
-      font-size: 13.5px;
-      color: var(--text-muted);
-      flex: 1;
-    }
-    .card-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 10px;
-      border-top: 1px solid var(--border);
-      font-size: 12.5px;
-    }
-    .origin-link {
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: none;
-    }
-    .origin-link:hover { text-decoration: underline; }
-    .archive-note {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px 16px;
-      margin-bottom: 20px;
+    .archive-banner {
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 8px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 26px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--border);
     }
+
+    /* Section Header Variants */
+    .section-block { margin-bottom: 46px; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--text);
+    }
+    .section-title {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-sources {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Common Card Bits */
+    a.origin-link {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 12.5px;
+      text-decoration: none;
+    }
+    a.origin-link:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 5px;
+      background: var(--surface-alt);
+      color: var(--text);
+    }
+    .img-wrap {
+      position: relative;
+      overflow: hidden;
+      background: var(--surface-alt);
+    }
+    .img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .img-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: linear-gradient(135deg, var(--surface-alt), var(--border));
+      padding: 12px;
+      text-align: center;
+    }
+
+    /* 1. HERO ASYMMETRIC LAYOUT (国际娱乐) */
+    .layout-hero {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 860px) { .layout-hero { grid-template-columns: 1fr; } }
+    .hero-main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .hero-main .img-wrap { height: 270px; }
+    .hero-main-body { padding: 18px 20px; flex: 1; display: flex; flex-direction: column; }
+    .hero-main h3 { margin: 8px 0; font-size: 21px; line-height: 1.35; }
+    .hero-side { display: flex; flex-direction: column; gap: 12px; }
+    .hero-mini {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      gap: 12px;
+      align-items: center;
+    }
+    .hero-mini .img-wrap { height: 84px; border-radius: 8px; }
+    .hero-mini h4 { margin: 4px 0; font-size: 14.5px; line-height: 1.4; }
+
+    /* 2. CINEMA DARK GALLERY (美国电影/电视剧) */
+    .cinema-wrap {
+      background: #121318;
+      color: #f4f4f5;
+      padding: 20px;
+      border-radius: 16px;
+    }
+    .cinema-wrap .section-head { border-bottom-color: #3f3f46; }
+    .cinema-wrap .section-sources { color: #a1a1aa; }
+    .layout-cinema {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .cinema-card {
+      background: #1c1e26;
+      border: 1px solid #2e313d;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .cinema-card .img-wrap { height: 170px; }
+    .cinema-card-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
+    .cinema-card h4 { margin: 6px 0; font-size: 15.5px; line-height: 1.4; color: #fff; }
+    .cinema-card p { margin: 0 0 12px; font-size: 13px; color: #a1a1aa; flex: 1; }
+    .cinema-card a.origin-link { color: #93c5fd; }
+
+    /* 3. SPOTLIGHT ROSE RAIL (日本女优娱乐) */
+    .layout-spotlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .spot-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--rose);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .spot-card .img-wrap { height: 180px; }
+    .spot-body { padding: 14px 16px; flex: 1; display: flex; flex-direction: column; }
+    .spot-tag { color: var(--rose); font-size: 11.5px; font-weight: 700; }
+
+    /* 4. COMEDY CLUB STRIP (脱口秀) */
+    .layout-stage {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 16px;
+    }
+    .stage-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--amber);
+      border-radius: 12px;
+      padding: 16px;
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+    .stage-card .img-wrap { height: 100px; border-radius: 8px; }
+
+    /* 5. BROADSHEET WIRE (国际重大新闻) */
+    .layout-broadsheet {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    @media (max-width: 820px) { .layout-broadsheet { grid-template-columns: 1fr; } }
+    .wire-item {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+    .wire-item:last-child { border-bottom: none; }
+    .wire-item .img-wrap { height: 78px; border-radius: 6px; }
+
+    /* 6. TECH BENTO (科技与 AI) */
+    .layout-bento {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .bento-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .bento-card .img-wrap { height: 160px; border-radius: 10px; }
+
+    /* 7. LITERARY ESSAY (哲学与思想) */
+    .essay-wrap {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    .layout-essay {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 18px;
+    }
+    .essay-card {
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .essay-card .img-wrap { height: 170px; border-radius: 8px; }
+    .essay-card h4 { font-family: "Noto Serif SC", Georgia, serif; font-size: 17.5px; margin: 0; line-height: 1.45; }
+
+    /* 8. LAB BRIEF (脑科学与生物前沿) */
+    .layout-lab {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 16px;
+    }
+    .lab-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--teal);
+      border-radius: 12px;
+      padding: 14px;
+      display: grid;
+      grid-template-columns: 116px 1fr;
+      gap: 14px;
+    }
+    .lab-card .img-wrap { height: 106px; border-radius: 8px; }
+
+    /* 9. OSINT DISPATCH (战争与地缘冲突) */
+    .layout-dispatch {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    .dispatch-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--crimson);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .dispatch-card .img-wrap { height: 155px; }
+    .dispatch-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
+
+    /* 10. OVERSEAS CHINA DESK (国内新闻事件·海外源) */
+    .layout-china {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .china-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--indigo);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .china-card .img-wrap { height: 164px; }
+    .china-body { padding: 14px 16px; flex: 1; display: flex; flex-direction: column; }
+
+    .card-title-link { color: inherit; text-decoration: none; }
+    .card-title-link:hover { color: var(--accent); }
+    .summary-p { margin: 0 0 12px; font-size: 13.5px; color: var(--text-muted); flex: 1; }
+    .meta-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--text-muted); }
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <h1>每日多维简报站</h1>
-        <span>08:00 CST 自动更新 · 可回溯原文</span>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div>
+        <h1 class="brand-title serif">每日多维简报 · Daily Briefing</h1>
+        <p class="brand-sub">北京时间 08:00 自动更新 · 全中文导读 · 10 大板块差异化排版 · 历史期次可回溯</p>
       </div>
       <div class="controls">
-        <label for="dateSelect" style="font-size:13px;color:var(--text-muted);">回溯期次：</label>
+        <label for="dateSelect" style="font-size:13px;color:var(--text-muted);">回溯日期：</label>
         <select id="dateSelect" class="date-select">
-          <option value="2026-12-11">2026-12-11（今日）</option>
-          <option value="2026-12-10">2026-12-10（昨日存档）</option>
+          <option value="2026-12-11">2026-12-11（今日预览）</option>
         </select>
-        <button id="themeBtn" class="btn" type="button">切换深色</button>
+        <button id="themeBtn" class="btn" type="button">深色模式</button>
       </div>
     </div>
   </header>
 
+  <nav class="sticky-nav">
+    <div class="cat-bar" id="catBar"></div>
+  </nav>
+
   <main class="container">
-    <div class="archive-note">
-      <span>当前展示：<strong id="currentDateLabel">2026年12月11日</strong> · 每条新闻均保留原始信源与直达链接，点击卡片标题或右下角即可核查原文。</span>
+    <div class="archive-banner">
+      <span>当前期次：<strong id="currentDateLabel">2026-12-11</strong> · 全站已启用 URL + 跨源标题 + 3 日历史三层去重</span>
       <span id="itemCountLabel"></span>
     </div>
-
-    <div class="cat-bar" id="catBar"></div>
     <div id="content"></div>
   </main>
 
@@ -287,14 +469,123 @@
     const ARCHIVE_DATA = {
       "2026-12-11": [
         {
+          category: "国际娱乐新闻",
+          layout: "hero",
+          sources: "Variety / Hollywood Reporter / The A.V. Club",
+          items: [
+            {
+              source: "Variety",
+              time: "今日精选",
+              title: "全球流媒体与好莱坞颁奖季最新行业观察（设计预览示例）",
+              summary: "国际娱乐板块采用杂志式非对称头版布局：左侧突出今日核心头条大图，右侧紧凑排列流媒体与流行文化速递，所有标题与摘要在云端自动译为中文。",
+              url: "https://variety.com/feed/",
+              image: ""
+            },
+            {
+              source: "Hollywood Reporter",
+              time: "今日精选",
+              title: "各大娱乐公司 AI 版权协议与制作流程新动向",
+              summary: "右侧栏采用横排缩略图卡片，兼顾视觉层次与信息密度，点击可直接核对英文原文。",
+              url: "https://www.hollywoodreporter.com/feed/",
+              image: ""
+            },
+            {
+              source: "The A.V. Club",
+              time: "今日精选",
+              title: "流行文化与年度热门音乐、剧集口碑综述",
+              summary: "支持与美剧/电影板块跨源去重，避免同一条娱乐新闻在两个板块重复出现。",
+              url: "https://www.avclub.com/rss",
+              image: ""
+            }
+          ]
+        },
+        {
+          category: "美国电影/电视剧",
+          layout: "cinema",
+          sources: "Collider / IndieWire / TVLine / Deadline",
+          items: [
+            {
+              source: "TVLine",
+              time: "美剧速递",
+              title: "深色影院画廊布局：美剧续订、砍剧与新季开播动态",
+              summary: "专为影视板块设计的深色影院卡片，突出剧照与海报视觉，快速扫览 HBO、Netflix、Apple TV+ 最新动态。",
+              url: "https://tvline.com/feed/",
+              image: ""
+            },
+            {
+              source: "IndieWire",
+              time: "电影深度",
+              title: "北美院线新片预告、电影节口碑与独立电影佳作",
+              summary: "保留完整出处标签与发布时间，点击即可跳回原媒体阅读影评与片单。",
+              url: "https://www.indiewire.com/feed/",
+              image: ""
+            },
+            {
+              source: "Collider",
+              time: "片单追踪",
+              title: "好莱坞大片档期调整与热门剧集幕后访谈",
+              summary: "多源互补聚合，自动提取文章封面图。",
+              url: "https://collider.com/feed/",
+              image: ""
+            }
+          ]
+        },
+        {
+          category: "日本女优娱乐",
+          layout: "spotlight",
+          sources: "港台暗黑娱乐 / 日文榜单与新作 / 综艺与奖项",
+          items: [
+            {
+              source: "モデルプレス (Modelpress)",
+              time: "2026-12-08",
+              title: "三上悠亚新干线站台最新穿搭照曝光，引退转型艺人后人气持续攀升",
+              summary: "该板块采用玫瑰红顶边专题卡片，聚合女优新作发售、周/月榜单排名、奖项及综艺节目动态。",
+              url: "https://mdpr.jp/news/detail/4890719",
+              image: "https://img-mdpr.freetls.fastly.net/article/VchU/nm/VchU9BFgo-Fjl-LbfObnX9eFIOk5kWw_ATLQwfee3zQ.jpg?width=750&disable=upscale&format=auto&quality=80"
+            },
+            {
+              source: "榜单与新作",
+              time: "定期追踪",
+              title: "FANZA 周榜/月榜动向、新人出道与大型奖项评选速览",
+              summary: "结合海外可访问的中文娱乐媒体与日文榜单汇总源，并支持后续按需接入 JavTrailers / r18.dev 元数据。",
+              url: "https://news.google.com/",
+              image: ""
+            }
+          ]
+        },
+        {
+          category: "脱口秀",
+          layout: "stage",
+          sources: "Chortle / r/StandUpComedy / Late Night",
+          items: [
+            {
+              source: "Chortle",
+              time: "喜剧现场",
+              title: "聚光灯左边框卡片：欧美单口喜剧专场上线与巡演情报",
+              summary: "追踪 Netflix 喜剧特辑、知名单口演员巡演动态以及英美喜剧节最新评论。",
+              url: "http://www.chortle.co.uk/rss/",
+              image: ""
+            },
+            {
+              source: "Late Night & Stand-up",
+              time: "深夜秀",
+              title: "SNL 与美式深夜脱口秀本周高光片段与嘉宾阵容",
+              summary: "横排图文卡片，轻松区分于严肃新闻板块。",
+              url: "https://www.reddit.com/r/StandUpComedy/",
+              image: ""
+            }
+          ]
+        },
+        {
           category: "国际重大新闻",
-          sources: "BBC World / The Guardian",
+          layout: "broadsheet",
+          sources: "BBC World / The Guardian World / NPR",
           items: [
             {
               source: "WUSF / NPR",
-              time: "2026-12-11 04:41 EST",
-              title: "美股科技板块回调，资金从进攻型 AI 转向网络安全防御",
-              summary: "周四道指与纳斯达克跌幅均超 3%，机构投资者正将部分仓位从高估值 AI 概念股撤出，转向网络安全工具等防御性板块。",
+              time: "2026-12-11",
+              title: "美股科技板块回调，机构资金从进攻型 AI 转向网络安全防御",
+              summary: "大报通讯社双栏排版：周四道指与纳斯达克跌幅均超 3%，资金流向出现明显切换。",
               url: "https://www.wusf.org/2026-12-11/stocks-tumble-as-investors-shift-away-from-ai",
               image: "https://npr.brightspotcdn.com/dims4/default/2a6dfcb/2147483647/strip/true/crop/3000x2000+0+0/resize/880x587!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F5a%2F680e7e5840568776842ac51b9429%2Fhe-ocr-ai-contract-1.jpg"
             },
@@ -302,7 +593,7 @@
               source: "Global Finance",
               time: "2026-12-11",
               title: "科技公司 IPO 推迟带动二级市场股权转让交易升温",
-              summary: "受 AI 监管不确定性与资本市场波动影响，Databricks 等企业推迟上市计划，Stripe、Revolut 等独角兽通过二级市场股份转让提供流动性。",
+              summary: "受市场波动与监管不确定性影响，Databricks 等企业推迟上市计划，二级市场流动性交易增加。",
               url: "https://gfmag.com/news/secondary-share-sales-tech-ipo-delays/",
               image: "https://gfmag.com/wp-content/uploads/2026/12/shutterstock_2309752637-scaled.jpg"
             }
@@ -310,63 +601,37 @@
         },
         {
           category: "科技与 AI",
+          layout: "bento",
           sources: "SecurityWeek / VentureBeat AI / MIT AI News",
           items: [
             {
               source: "SecurityWeek",
-              time: "2026-12-11 03:56 ET",
+              time: "2026-12-11",
               title: "微软发布 IIS 零日漏洞 CVE-2026-105519 紧急带外补丁",
-              summary: "针对正在被积极利用的高危路径解析漏洞（CVSS 8.1），微软在常规月度更新外紧急发布修复补丁，影响使用 ASP.NET Forms 认证的服务器。",
+              summary: "高危路径解析漏洞（CVSS 8.1）正在被积极利用，微软发布常规月度更新之外的紧急修复。",
               url: "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
               image: "https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp"
             },
             {
               source: "Emergent / CoinDesk",
-              time: "2026-12-11 05:50 GMT",
-              title: "受 AI 科技股抛售情绪拖累，比特币亚洲盘跌近 5% 至 46,700 美元",
-              summary: "亚洲交易时段加密资产与科技股同步承压，交易员正密切观察欧美开盘后的流动性变化与科技股企稳信号。",
+              time: "2026-12-11",
+              title: "受 AI 科技股抛售情绪拖累，比特币亚洲盘跌近 5%",
+              summary: "加密资产随科技股承压，跌至约 46,700 美元附近，市场静待欧美盘流动性信号。",
               url: "https://emergent.sh/news/bitcoin-falls-nearly-5-46-700-ai-tech-stock",
               image: "https://static.emergent.sh/news/articles/bitcoin-falls-nearly-5-46-700-ai-tech-stock-9f9c05670d.webp"
             }
           ]
         },
         {
-          category: "日本 AV 行业",
-          sources: "Tokyo Reporter / 日本业界 RSS",
-          items: [
-            {
-              source: "Tokyo Reporter",
-              time: "RSS 实时拉取示例",
-              title: "日本成人娱乐与夜生活产业动态（部署后由 Tokyo Reporter & 日文业界 RSS 每日自动拉取）",
-              summary: "部署到 GitHub Actions 后，将每日定时拉取 Tokyo Reporter 及指定日文业界 RSS 的最新标题、配图与原文链接，直接在此卡片区呈现。",
-              url: "https://www.tokyoreporter.com/feed/",
-              image: ""
-            }
-          ]
-        },
-        {
-          category: "国际娱乐新闻",
-          sources: "Variety / Hollywood Reporter / Deadline",
-          items: [
-            {
-              source: "Variety",
-              time: "RSS 实时拉取示例",
-              title: "全球影视、流媒体与颁奖季最新产业动态（Variety / THR / Deadline）",
-              summary: "Variety 与 The Hollywood Reporter 的官方 RSS 均自带高清剧照与人物配图，部署后将每日自动抓取最新 5 条要闻并附带原文直达链接。",
-              url: "https://variety.com/feed/",
-              image: ""
-            }
-          ]
-        },
-        {
           category: "哲学与思想",
+          layout: "essay",
           sources: "Aeon / Daily Nous / The Philosophers' Magazine",
           items: [
             {
               source: "Aeon Magazine",
-              time: "RSS 实时拉取示例",
-              title: "哲学、意识与文化深度长文及学界动态（Aeon / Daily Nous）",
-              summary: "Aeon 与 Daily Nous 提供稳定的 RSS 订阅，涵盖当代分析哲学、伦理学、政治哲学与学界最新争论，Aeon 文章均配有高质量艺术插画。",
+              time: "深度随笔",
+              title: "人文杂志风长文区：意识、伦理与当代技术哲学探讨",
+              summary: "采用衬线标题与暖纸底色，营造适合沉浸阅读的文艺专栏气质，点击直接跳转 Aeon 或 Daily Nous 原文。",
               url: "https://aeon.co/feed.rss",
               image: ""
             }
@@ -374,13 +639,14 @@
         },
         {
           category: "脑科学与生物前沿",
-          sources: "Nature Neuroscience / Quanta / Scientific American",
+          layout: "lab",
+          sources: "Nature Neuroscience / Quanta / ScienceDaily",
           items: [
             {
               source: "Nature Neuroscience",
-              time: "RSS 实时拉取示例",
-              title: "神经科学、基因编辑与生命科学前沿突破",
-              summary: "聚合 Nature Neuroscience、Quanta Magazine 与 Scientific American 最新研究报道，拉取实验配图或期刊封面图并附原文 DOI/网页链接。",
+              time: "前沿期刊",
+              title: "实验室简报布局：神经解码、脑机接口与基因科学新进展",
+              summary: "青绿色科研顶边卡片，汇集 Nature、Quanta 与 ScienceDaily 每日突破性研究。",
               url: "https://www.nature.com/neuro.rss",
               image: ""
             }
@@ -388,30 +654,30 @@
         },
         {
           category: "战争与地缘冲突",
-          sources: "Defense News / Bellingcat / BBC World",
+          layout: "dispatch",
+          sources: "Bellingcat / Defense News",
           items: [
             {
-              source: "Defense News / Bellingcat",
-              time: "RSS 实时拉取示例",
-              title: "全球冲突追踪、防务装备与开源情报分析（OSINT）",
-              summary: "聚合 Defense News 与开源调查机构 Bellingcat 的最新战局分析、卫星/现场核查报告及军事动态，保留完整信源链接以便溯源。",
+              source: "Bellingcat",
+              time: "开源情报",
+              title: "战局电报布局：冲突区域开源核查与防务动态追踪",
+              summary: "深红色左边框情报卡片，区分于一般新闻，聚焦 Bellingcat 开源调查与 Defense News 防务报道。",
               url: "https://www.bellingcat.com/feed/",
               image: ""
             }
           ]
-        }
-      ],
-      "2026-12-10": [
+        },
         {
-          category: "国际重大新闻",
-          sources: "BBC World / Global Finance",
+          category: "国内新闻事件",
+          layout: "china",
+          sources: "BBC 中文 / 德国之声中文 / 纽约时报中文网",
           items: [
             {
-              source: "KPMG Press",
-              time: "2026-12-10",
-              title: "KPMG 2026 财年全球营收达 421 亿美元，AI 智能体平台成增长亮点",
-              summary: "毕马威公布 FY26 全球营收同比增长 4.3%，其中税务与法律服务增长 7.9%，并已将 Claude 嵌入 Digital Gateway 平台。",
-              url: "https://kpmg.com/xx/en/media/press-releases/2026/12/kpmg-delivers-rise-in-global-revenue.html",
+              source: "BBC 中文",
+              time: "海外直连源",
+              title: "海外独立中文信源板块：中国宏观经济、社会热点与政策观察",
+              summary: "全部抓取自海外服务器可直接访问的中文权威媒体（BBC 中文、DW 中文、NYT 中文等），避免国内站点屏蔽与删稿。",
+              url: "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",
               image: ""
             }
           ]
@@ -429,6 +695,199 @@
     const itemCountLabel = document.getElementById("itemCountLabel");
     const themeBtn = document.getElementById("themeBtn");
 
+    function imgTag(item) {
+      if (item.image) {
+        return `<img src="${item.image}" alt="" loading="lazy" onerror="this.outerHTML='<div class=\\'img-fallback\\'>${item.source}</div>'" />`;
+      }
+      return `<div class="img-fallback">${item.source}</div>`;
+    }
+
+    function renderSectionBody(sec) {
+      const items = sec.items || [];
+      if (!items.length) return `<p class="summary-p">今日暂无抓到更新，或已由去重规则过滤。</p>`;
+      const layout = sec.layout || "bento";
+
+      if (layout === "hero") {
+        const lead = items[0];
+        const rest = items.slice(1);
+        return `
+          <div class="layout-hero">
+            <article class="hero-main">
+              <div class="img-wrap">${imgTag(lead)}</div>
+              <div class="hero-main-body">
+                <div class="meta-row"><span class="badge">${lead.source}</span><span class="mono">${lead.time}</span></div>
+                <h3><a class="card-title-link" href="${lead.url}" target="_blank" rel="noopener">${lead.title}</a></h3>
+                <p class="summary-p">${lead.summary}</p>
+                <div class="meta-row"><span>头条聚焦</span><a class="origin-link" href="${lead.url}" target="_blank" rel="noopener">查看原文 ↗</a></div>
+              </div>
+            </article>
+            <div class="hero-side">
+              ${rest.map(it => `
+                <article class="hero-mini">
+                  <div class="img-wrap">${imgTag(it)}</div>
+                  <div>
+                    <div class="meta-row"><span class="badge">${it.source}</span><span>${it.time}</span></div>
+                    <h4><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
+                    <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+                  </div>
+                </article>
+              `).join("")}
+            </div>
+          </div>`;
+      }
+
+      if (layout === "cinema") {
+        return `
+          <div class="cinema-wrap">
+            <div class="layout-cinema">
+              ${items.map(it => `
+                <article class="cinema-card">
+                  <div class="img-wrap">${imgTag(it)}</div>
+                  <div class="cinema-card-body">
+                    <div class="meta-row" style="color:#a1a1aa;"><span>${it.source}</span><span>${it.time}</span></div>
+                    <h4><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
+                    <p>${it.summary}</p>
+                    <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+                  </div>
+                </article>
+              `).join("")}
+            </div>
+          </div>`;
+      }
+
+      if (layout === "spotlight") {
+        return `
+          <div class="layout-spotlight">
+            ${items.map(it => `
+              <article class="spot-card">
+                <div class="img-wrap">${imgTag(it)}</div>
+                <div class="spot-body">
+                  <div class="meta-row"><span class="spot-tag">${it.source}</span><span>${it.time}</span></div>
+                  <h4 style="margin:6px 0 8px;font-size:15.5px;line-height:1.45;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
+                  <p class="summary-p">${it.summary}</p>
+                  <div class="meta-row"><span>女优娱乐</span><a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a></div>
+                </div>
+              </article>
+            `).join("")}
+          </div>`;
+      }
+
+      if (layout === "stage") {
+        return `
+          <div class="layout-stage">
+            ${items.map(it => `
+              <article class="stage-card">
+                <div class="img-wrap">${imgTag(it)}</div>
+                <div>
+                  <div class="meta-row"><span class="badge">${it.source}</span><span>${it.time}</span></div>
+                  <h4 style="margin:6px 0;font-size:15.5px;line-height:1.4;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
+                  <p class="summary-p" style="margin-bottom:8px;">${it.summary}</p>
+                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+                </div>
+              </article>
+            `).join("")}
+          </div>`;
+      }
+
+      if (layout === "broadsheet") {
+        return `
+          <div class="layout-broadsheet">
+            ${items.map(it => `
+              <article class="wire-item">
+                <div class="img-wrap">${imgTag(it)}</div>
+                <div>
+                  <div class="meta-row"><span class="badge">${it.source}</span><span class="mono">${it.time}</span></div>
+                  <h4 style="margin:4px 0 6px;font-size:15.5px;line-height:1.4;" class="serif"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
+                  <p class="summary-p" style="margin-bottom:6px;">${it.summary}</p>
+                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+                </div>
+              </article>
+            `).join("")}
+          </div>`;
+      }
+
+      if (layout === "essay") {
+        return `
+          <div class="essay-wrap">
+            <div class="layout-essay">
+              ${items.map(it => `
+                <article class="essay-card">
+                  <div class="img-wrap">${imgTag(it)}</div>
+                  <div class="meta-row"><span class="badge">${it.source}</span><span>${it.time}</span></div>
+                  <h4><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
+                  <p class="summary-p">${it.summary}</p>
+                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">阅读全文 ↗</a>
+                </article>
+              `).join("")}
+            </div>
+          </div>`;
+      }
+
+      if (layout === "lab") {
+        return `
+          <div class="layout-lab">
+            ${items.map(it => `
+              <article class="lab-card">
+                <div class="img-wrap">${imgTag(it)}</div>
+                <div>
+                  <div class="meta-row"><span class="badge">${it.source}</span><span class="mono">${it.time}</span></div>
+                  <h4 style="margin:6px 0;font-size:15px;line-height:1.4;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
+                  <p class="summary-p" style="margin-bottom:6px;">${it.summary}</p>
+                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看研究原文 ↗</a>
+                </div>
+              </article>
+            `).join("")}
+          </div>`;
+      }
+
+      if (layout === "dispatch") {
+        return `
+          <div class="layout-dispatch">
+            ${items.map(it => `
+              <article class="dispatch-card">
+                <div class="img-wrap">${imgTag(it)}</div>
+                <div class="dispatch-body">
+                  <div class="meta-row"><span class="badge" style="color:var(--crimson);">${it.source}</span><span class="mono">${it.time}</span></div>
+                  <h4 style="margin:6px 0;font-size:15.5px;line-height:1.4;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
+                  <p class="summary-p">${it.summary}</p>
+                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">核查情报源 ↗</a>
+                </div>
+              </article>
+            `).join("")}
+          </div>`;
+      }
+
+      if (layout === "china") {
+        return `
+          <div class="layout-china">
+            ${items.map(it => `
+              <article class="china-card">
+                <div class="img-wrap">${imgTag(it)}</div>
+                <div class="china-body">
+                  <div class="meta-row"><span class="badge">${it.source}</span><span>${it.time}</span></div>
+                  <h4 style="margin:6px 0;font-size:15.5px;line-height:1.45;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
+                  <p class="summary-p">${it.summary}</p>
+                  <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+                </div>
+              </article>
+            `).join("")}
+          </div>`;
+      }
+
+      return `
+        <div class="layout-bento">
+          ${items.map(it => `
+            <article class="bento-card">
+              <div class="img-wrap">${imgTag(it)}</div>
+              <div class="meta-row"><span class="badge">${it.source}</span><span class="mono">${it.time}</span></div>
+              <h4 style="margin:0;font-size:15.5px;line-height:1.4;"><a class="card-title-link" href="${it.url}" target="_blank" rel="noopener">${it.title}</a></h4>
+              <p class="summary-p">${it.summary}</p>
+              <a class="origin-link" href="${it.url}" target="_blank" rel="noopener">查看原文 ↗</a>
+            </article>
+          `).join("")}
+        </div>`;
+    }
+
     function render() {
       const sections = ARCHIVE_DATA[activeDate] || [];
       currentDateLabel.textContent = activeDate;
@@ -443,148 +902,54 @@
       const filtered = activeCat === "全部" ? sections : sections.filter(s => s.category === activeCat);
       let total = 0;
 
-      content.innerHTML = filtered.map(sec => {
-        total += sec.items.length;
-        const cards = sec.items.map(item => `
-          <article class="card">
-            <div class="card-media">
-              ${item.image
-                ? `<img src="${item.image}" alt="" loading="lazy" onerror="this.outerHTML='<div class=\\'media-fallback\\'>${item.source}</div>'" />`
-                : `<div class="media-fallback">${item.source} · 原文配图占位</div>`}
-              <span class="source-badge">${item.source}</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta">${item.time}</div>
-              <h3 class="card-title"><a href="${item.url}" target="_blank" rel="noopener noreferrer">${item.title}</a></h3>
-              <p class="card-summary">${item.summary}</p>
-              <div class="card-footer">
-                <span style="color:var(--text-muted);">${sec.category}</span>
-                <a class="origin-link" href="${item.url}" target="_blank" rel="noopener noreferrer">查看原文 ↗</a>
-              </div>
-            </div>
-          </article>
-        `).join("");
-
+      content.innerHTML = filtered.map((sec, idx) => {
+        total += (sec.items || []).length;
         return `
-          <section class="section-block">
-            <div class="section-header">
+          <section class="section-block" id="sec-${idx}">
+            <div class="section-head">
               <h2 class="section-title">${sec.category}</h2>
               <span class="section-sources">信源：${sec.sources}</span>
             </div>
-            <div class="grid">${cards}</div>
+            ${renderSectionBody(sec)}
           </section>
         `;
       }).join("");
 
-      itemCountLabel.textContent = `共 ${total} 条精选`;
+      itemCountLabel.textContent = `共 ${total} 条（已去重）`;
     }
 
-    window.setCat = (cat) => {
-      activeCat = cat;
-      render();
-
-    async function initLiveArchive() {
-      try {
-        const mRes = await fetch("data/manifest.json");
-        if (!mRes.ok) return;
-        const dates = await mRes.json();
-        if (!Array.isArray(dates) || dates.length === 0) return;
-        dateSelect.innerHTML = dates.map((d, i) =>
-          `<option value="${d}">${d}${i === 0 ? "（最新）" : ""}</option>`
-        ).join("");
-        for (const d of dates.slice(0, 14)) {
-          const r = await fetch(`data/${d}.json`);
-          if (r.ok) ARCHIVE_DATA[d] = await r.json();
-        }
-        activeDate = dates[0];
-        render();
-      } catch (_) {}
-    }
-    dateSelect.addEventListener("change", async (e) => {
-      const d = e.target.value;
-      if (!ARCHIVE_DATA[d]) {
-        try {
-          const r = await fetch(`data/${d}.json`);
-          if (r.ok) ARCHIVE_DATA[d] = await r.json();
-        } catch (_) {}
-      }
-      activeDate = d;
-      activeCat = "全部";
-      render();
-    });
-    initLiveArchive();
-
-    };
-
-    dateSelect.addEventListener("change", (e) => {
-      activeDate = e.target.value;
-      activeCat = "全部";
-      render();
-
-    async function initLiveArchive() {
-      try {
-        const mRes = await fetch("data/manifest.json");
-        if (!mRes.ok) return;
-        const dates = await mRes.json();
-        if (!Array.isArray(dates) || dates.length === 0) return;
-        dateSelect.innerHTML = dates.map((d, i) =>
-          `<option value="${d}">${d}${i === 0 ? "（最新）" : ""}</option>`
-        ).join("");
-        for (const d of dates.slice(0, 14)) {
-          const r = await fetch(`data/${d}.json`);
-          if (r.ok) ARCHIVE_DATA[d] = await r.json();
-        }
-        activeDate = dates[0];
-        render();
-      } catch (_) {}
-    }
-    dateSelect.addEventListener("change", async (e) => {
-      const d = e.target.value;
-      if (!ARCHIVE_DATA[d]) {
-        try {
-          const r = await fetch(`data/${d}.json`);
-          if (r.ok) ARCHIVE_DATA[d] = await r.json();
-        } catch (_) {}
-      }
-      activeDate = d;
-      activeCat = "全部";
-      render();
-    });
-    initLiveArchive();
-
-    });
+    window.setCat = (cat) => { activeCat = cat; render(); };
 
     themeBtn.addEventListener("click", () => {
       const root = document.documentElement;
       const isDark = root.getAttribute("data-theme") === "dark";
       root.setAttribute("data-theme", isDark ? "light" : "dark");
-      themeBtn.textContent = isDark ? "切换深色" : "切换浅色";
+      themeBtn.textContent = isDark ? "深色模式" : "浅色模式";
     });
-
-    render();
 
     async function initLiveArchive() {
       try {
-        const mRes = await fetch("data/manifest.json");
+        const mRes = await fetch("data/manifest.json?t=" + Date.now());
         if (!mRes.ok) return;
         const dates = await mRes.json();
-        if (!Array.isArray(dates) || dates.length === 0) return;
+        if (!Array.isArray(dates) || !dates.length) return;
         dateSelect.innerHTML = dates.map((d, i) =>
           `<option value="${d}">${d}${i === 0 ? "（最新）" : ""}</option>`
         ).join("");
         for (const d of dates.slice(0, 14)) {
-          const r = await fetch(`data/${d}.json`);
+          const r = await fetch(`data/${d}.json?t=${Date.now()}`);
           if (r.ok) ARCHIVE_DATA[d] = await r.json();
         }
         activeDate = dates[0];
         render();
       } catch (_) {}
     }
+
     dateSelect.addEventListener("change", async (e) => {
       const d = e.target.value;
       if (!ARCHIVE_DATA[d]) {
         try {
-          const r = await fetch(`data/${d}.json`);
+          const r = await fetch(`data/${d}.json?t=${Date.now()}`);
           if (r.ok) ARCHIVE_DATA[d] = await r.json();
         } catch (_) {}
       }
@@ -592,8 +957,9 @@
       activeCat = "全部";
       render();
     });
-    initLiveArchive();
 
+    render();
+    initLiveArchive();
   </script>
 </body>
 </html>
