@@ -16,28 +16,35 @@ FEEDS = [
     {
         "category": "国际娱乐新闻",
         "layout": "hero",
-        "sources": "Variety / Hollywood Reporter / The A.V. Club",
+        "max_items": 8,
+        "sources": "Variety / Hollywood Reporter / The A.V. Club / TMZ / Open Culture",
         "urls": [
             ("Variety", "https://variety.com/feed/"),
             ("Hollywood Reporter", "https://www.hollywoodreporter.com/feed/"),
             ("The A.V. Club", "https://www.avclub.com/rss"),
+            ("TMZ", "https://www.tmz.com/rss.xml"),
+            ("Open Culture", "https://www.openculture.com/feed"),
         ],
     },
     {
         "category": "美国电影/电视剧",
         "layout": "cinema",
-        "sources": "Collider / IndieWire / TVLine / Deadline",
+        "max_items": 8,
+        "sources": "TVLine / IndieWire / Collider / Deadline / Bleeding Cool TV",
         "urls": [
             ("TVLine", "https://tvline.com/feed/"),
             ("IndieWire", "https://www.indiewire.com/feed/"),
             ("Collider", "https://collider.com/feed/"),
             ("Deadline", "https://deadline.com/feed/"),
+            ("Bleeding Cool TV", "https://www.bleedingcool.com/tv/feed/"),
         ],
     },
     {
         "category": "日本女优娱乐",
         "layout": "spotlight",
-        "sources": "港台暗黑娱乐 / 日文榜单与新作 / 综艺与奖项",
+        "max_items": 10,
+        "is_av_section": True,
+        "sources": "新片番号(AVBase/JavBus/JavTrailers/1Pondo) + 港台暗黑娱乐 + 日文榜单综艺",
         "urls": [
             ("暗黑娱乐速递", "https://news.google.com/rss/search?q=%22AV%E5%A5%B3%E5%84%AA%22+OR+%22%E6%9A%97%E9%BB%91%E7%95%8C%22+OR+%22%E7%95%AA%E8%99%9F%22&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"),
             ("榜单与新作", "https://news.google.com/rss/search?q=(%22FANZA%22+OR+%22%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%BC%E5%A5%B3%E5%84%AA%22)+(%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0+OR+%E3%82%A2%E3%83%AF%E3%83%BC%E3%83%89+OR+%E5%8F%97%E8%B3%9E+OR+%E6%96%B0%E4%BD%9C+OR+%E3%83%87%E3%83%93%E3%83%A5%E3%83%BC)&hl=ja&gl=JP&ceid=JP:ja"),
@@ -47,37 +54,46 @@ FEEDS = [
     {
         "category": "脱口秀",
         "layout": "stage",
-        "sources": "Chortle / r/StandUpComedy / Late Night",
+        "max_items": 8,
+        "sources": "Chortle / r/StandUpComedy / 欧美脱口秀 / 华语喜剧动态",
         "urls": [
             ("Chortle", "http://www.chortle.co.uk/rss/"),
             ("StandUpComedy", "https://www.reddit.com/r/StandUpComedy/hot/.rss"),
-            ("脱口秀动态", "https://news.google.com/rss/search?q=(%22stand-up+comedy%22+OR+%22Netflix+comedy+special%22+OR+%22Late+Night%22)+comedian&hl=en-US&gl=US&ceid=US:en"),
+            ("欧美脱口秀", "https://news.google.com/rss/search?q=(%22stand-up+comedy%22+OR+%22Netflix+comedy+special%22+OR+%22Late+Night%22)+comedian&hl=en-US&gl=US&ceid=US:en"),
+            ("单口喜剧", "https://news.google.com/rss/search?q=%E8%84%B1%E5%8F%A3%E7%A7%80+OR+%E5%8D%95%E5%8F%A3%E5%96%9C%E5%89%A7&hl=zh-CN&gl=SG&ceid=SG:zh-Hans"),
         ],
     },
     {
         "category": "国际重大新闻",
         "layout": "broadsheet",
-        "sources": "BBC World / The Guardian World / NPR",
+        "max_items": 8,
+        "sources": "BBC World / The Guardian / NPR / Al Jazeera / NYT World",
         "urls": [
             ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
             ("The Guardian", "https://www.theguardian.com/world/rss"),
             ("NPR News", "https://feeds.npr.org/1004/rss.xml"),
+            ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
+            ("NYT World", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"),
         ],
     },
     {
         "category": "科技与 AI",
         "layout": "bento",
-        "sources": "VentureBeat AI / MIT AI News / MarkTechPost / BBC Tech",
+        "max_items": 8,
+        "sources": "VentureBeat AI / MIT AI News / MarkTechPost / Google Research / IEEE / BBC Tech",
         "urls": [
             ("VentureBeat AI", "https://venturebeat.com/category/ai/feed/"),
             ("MIT AI News", "https://news.mit.edu/rss/topic/artificial-intelligence2"),
             ("MarkTechPost", "https://www.marktechpost.com/feed/"),
+            ("Google Research", "https://research.google/blog/rss/"),
+            ("IEEE Spectrum", "https://spectrum.ieee.org/feeds/feed.rss"),
             ("BBC Tech", "https://feeds.bbci.co.uk/news/technology/rss.xml"),
         ],
     },
     {
         "category": "哲学与思想",
         "layout": "essay",
+        "max_items": 8,
         "sources": "Aeon / Daily Nous / The Philosophers' Magazine",
         "urls": [
             ("Aeon", "https://aeon.co/feed.rss"),
@@ -88,25 +104,31 @@ FEEDS = [
     {
         "category": "脑科学与生物前沿",
         "layout": "lab",
-        "sources": "Nature Neuroscience / Quanta Magazine / ScienceDaily",
+        "max_items": 8,
+        "sources": "Nature Neuroscience / Quanta / ScienceDaily / Scientific American",
         "urls": [
             ("Nature Neuroscience", "https://www.nature.com/neuro.rss"),
             ("Quanta Magazine", "https://www.quantamagazine.org/feed/"),
             ("ScienceDaily", "https://www.sciencedaily.com/rss/top/health.xml"),
+            ("ScienceDaily All", "https://www.sciencedaily.com/rss/all.xml"),
+            ("Scientific American", "https://www.scientificamerican.com/platform/syndication/rss/"),
         ],
     },
     {
         "category": "战争与地缘冲突",
         "layout": "dispatch",
-        "sources": "Bellingcat / Defense News",
+        "max_items": 8,
+        "sources": "Bellingcat / Defense News / 国际冲突追踪",
         "urls": [
             ("Bellingcat", "https://www.bellingcat.com/feed/"),
             ("Defense News", "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml"),
+            ("冲突防务动态", "https://news.google.com/rss/search?q=(war+OR+conflict+OR+military+OR+ceasefire)+when:2d&hl=en-US&gl=US&ceid=US:en"),
         ],
     },
     {
         "category": "国内新闻事件",
         "layout": "china",
+        "max_items": 8,
         "sources": "BBC 中文 / 德国之声中文 / 纽约时报中文网 / 联合早报检索",
         "urls": [
             ("BBC 中文", "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"),
@@ -117,7 +139,10 @@ FEEDS = [
     },
 ]
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; DailyBriefingBot/1.0)"}
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept-Language": "ja,zh-CN;q=0.9,en;q=0.8",
+}
 
 
 def normalize_url(url: str) -> str:
@@ -149,7 +174,7 @@ def load_recent_history(data_dir: Path, today_str: str, days: int = 3):
     for p in sorted(data_dir.glob("*.json"), reverse=True):
         if p.stem in ("manifest", today_str):
             continue
-        if len(seen_titles) > 400:
+        if len(seen_titles) > 600:
             break
         try:
             secs = json.loads(p.read_text(encoding="utf-8"))
@@ -203,8 +228,8 @@ def translate_sections_to_zh(sections: list) -> list:
                         payload_items.append({"s": s_idx, "i": i_idx, "title": item["title"], "summary": item["summary"]})
             if payload_items:
                 prompt = (
-                    "请将以下 JSON 数组中的每条新闻 title 和 summary 翻译为自然、准确的简体中文"
-                    "（保留专有名词、番号/作品代号或人名，summary 控制在 80 字以内），"
+                    "请将以下 JSON 数组中的每条内容 title 和 summary 翻译为自然、准确的简体中文"
+                    "（严格保留番号如 SSIS-123、FC2-PPV 等代号和女优/人名，summary 控制在 80 字以内），"
                     "严格返回同结构的 JSON 数组，不要加任何多余说明：\n"
                     + json.dumps(payload_items, ensure_ascii=False)
                 )
@@ -214,7 +239,7 @@ def translate_sections_to_zh(sections: list) -> list:
                 }).encode("utf-8")
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={gemini_key}"
                 req = urllib.request.Request(url, data=req_body, headers={"Content-Type": "application/json"})
-                with urllib.request.urlopen(req, timeout=60) as resp:
+                with urllib.request.urlopen(req, timeout=75) as resp:
                     res = json.loads(resp.read().decode("utf-8"))
                 txt = res["candidates"][0]["content"]["parts"][0]["text"]
                 for row in json.loads(txt):
@@ -230,6 +255,102 @@ def translate_sections_to_zh(sections: list) -> list:
             item["title"] = translate_free(item["title"])
             item["summary"] = translate_free(item["summary"])
     return sections
+
+
+def enrich_from_r18dev(code: str) -> dict:
+    clean_code = re.sub(r"[^A-Za-z0-9]", "", code or "").lower()
+    if not clean_code:
+        return {}
+    try:
+        url = f"https://r18.dev/videos/vod/movies/detail/-/dvd_id={clean_code}/json"
+        req = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        actresses = [a.get("name_kanji") or a.get("name_romaji") for a in data.get("actresses", []) if a]
+        return {
+            "actress": " / ".join(actresses[:3]),
+            "title": data.get("title_ja") or data.get("title_en") or "",
+            "date": data.get("release_date", ""),
+            "image": data.get("jacket_full_url", ""),
+            "maker": (data.get("maker") or {}).get("name_ja") or "",
+        }
+    except Exception:
+        return {}
+
+
+def fetch_av_releases(limit: int = 6) -> list:
+    releases = []
+    seen_codes = set()
+
+    def add_release(source, code, actress, title, date_str, url, image):
+        norm_code = re.sub(r"[^A-Z0-9]", "", (code or "").upper())
+        if not norm_code or norm_code in seen_codes:
+            return
+        if not actress or not image:
+            meta = enrich_from_r18dev(code)
+            actress = actress or meta.get("actress", "")
+            image = image or meta.get("image", "")
+            date_str = date_str or meta.get("date", "")
+        seen_codes.add(norm_code)
+        actor_prefix = f"【{actress}】" if actress else ""
+        releases.append({
+            "source": f"新片番号 · {source}",
+            "time": date_str or "近期发售",
+            "title": f"{actor_prefix}[{code}] {title}".strip(),
+            "summary": f"番号：{code}" + (f" ｜ 出演女优：{actress}" if actress else "") + (f" ｜ 发售日：{date_str}" if date_str else ""),
+            "url": url,
+            "image": image,
+        })
+
+    # 1. JavBus (有码/无码每日新片)
+    for jb_url in ("https://www.javbus.com/", "https://www.javbus.com/uncensored"):
+        if len(releases) >= limit:
+            break
+        try:
+            req = urllib.request.Request(jb_url, headers={**HEADERS, "Cookie": "existmag=all"})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                page = resp.read().decode("utf-8", errors="ignore")
+            blocks = re.findall(r'<a class="movie-box" href="([^"]+)"[^>]*>.*?<img src="([^"]+)" title="([^"]+)".*?<date>([^<]+)</date>\s*/\s*<date>([^<]+)</date>', page, re.S)
+            for link, img, title, code, rel_date in blocks[:4]:
+                if img.startswith("/"):
+                    img = "https://www.javbus.com" + img
+                add_release("JavBus", code.strip(), "", html.unescape(title.strip()), rel_date.strip(), link, img)
+        except Exception as e:
+            print(f"[WARN] JavBus fetch failed: {e}")
+
+    # 2. JavTrailers (海外英文新片库)
+    if len(releases) < limit:
+        try:
+            req = urllib.request.Request("https://javtrailers.com/videos", headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                page = resp.read().decode("utf-8", errors="ignore")
+            cards = re.findall(r'<a[^>]+href="(/video/[^"]+)"[^>]*>.*?<img[^>]+src="(https?://[^"]+)"[^>]*alt="([^"]+)"', page, re.S)
+            for path, img, alt in cards[:4]:
+                m = re.match(r"([A-Z0-9-]+)\s+(.*)", alt.strip())
+                code = m.group(1) if m else path.split("/")[-1].upper()
+                title = m.group(2) if m else alt.strip()
+                add_release("JavTrailers", code, "", html.unescape(title), "最新上架", "https://javtrailers.com" + path, img)
+        except Exception as e:
+            print(f"[WARN] JavTrailers fetch failed: {e}")
+
+    # 3. 1Pondo 官方无码新作 JSON
+    if len(releases) < limit:
+        try:
+            req = urllib.request.Request("https://www.1pondo.tv/dyn/phpauto/movie_lists/list_newest_0.json", headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            for row in data.get("Rows", [])[:3]:
+                mid = row.get("MovieID", "")
+                actor = row.get("Actor", "")
+                title = row.get("Title", "")
+                rel = row.get("Release", "")
+                img = row.get("ThumbHigh") or row.get("ThumbUltra") or ""
+                if mid:
+                    add_release("1Pondo无码", mid, actor, title, rel, f"https://www.1pondo.tv/movies/{mid}/", img)
+        except Exception as e:
+            print(f"[WARN] 1Pondo fetch failed: {e}")
+
+    return releases[:limit]
 
 
 def extract_image(item_el, raw_html: str, link: str) -> str:
@@ -254,7 +375,7 @@ def extract_image(item_el, raw_html: str, link: str) -> str:
     return ""
 
 
-def fetch_feed(source_name: str, url: str, limit: int = 4):
+def fetch_feed(source_name: str, url: str, limit: int = 5):
     results = []
     try:
         req = urllib.request.Request(url, headers=HEADERS)
@@ -295,10 +416,13 @@ def main():
     sections = []
     for group in FEEDS:
         raw_items = []
+        if group.get("is_av_section"):
+            raw_items.extend(fetch_av_releases(limit=6))
         for s_name, s_url in group["urls"]:
-            raw_items.extend(fetch_feed(s_name, s_url, limit=4))
+            raw_items.extend(fetch_feed(s_name, s_url, limit=5))
 
         deduped = []
+        cap = group.get("max_items", 8)
         for item in raw_items:
             u_norm = normalize_url(item["url"])
             t_norm = normalize_title(item["title"])
@@ -309,7 +433,7 @@ def main():
             seen_urls.add(u_norm)
             seen_titles.append(t_norm)
             deduped.append(item)
-            if len(deduped) >= 5:
+            if len(deduped) >= cap:
                 break
 
         sections.append({
