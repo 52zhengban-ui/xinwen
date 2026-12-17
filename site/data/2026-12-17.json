@@ -1,0 +1,696 @@
+[
+  {
+    "category": "国际娱乐新闻",
+    "layout": "hero",
+    "sources": "Variety / Hollywood Reporter / The A.V. Club / TMZ / Open Culture",
+    "items": [
+      {
+        "source": "Variety",
+        "time": "Thu, 17 Dec 2026 00:24",
+        "title": "与爱泼斯坦有联系的独立电影将在洛杉矶郡艺术博物馆的新史蒂夫蒂施剧院放映“不是节目”",
+        "summary": "该组织周三证实，“独立电影”将不会“按照之前的计划”为洛杉矶艺术博物馆的新史蒂夫蒂施剧院进行规划。价格的变化...",
+        "url": "https://variety.com/2026/film/news/film-independent-lacma-steve-tisch-theater-epstein-1236977322/",
+        "image": "https://variety.com/wp-content/uploads/2025/06/Screenshot-2025-06-29-at-12.47.04 PM.png"
+      },
+      {
+        "source": "Variety",
+        "time": "Thu, 17 Dec 2026 00:00",
+        "title": "CAA 提拔 29 人担任代理和行政人员",
+        "summary": "Creative Artists Agency 已将 29 名学员提升为经纪人或高管职位。 CAA Elevate 是该机构的下一代培训和实践发展课程。托...",
+        "url": "https://variety.com/2026/film/news/caa-agent-executive-promotions-1236977332/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/1405689461.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Wed, 16 Dec 2026 23:45",
+        "title": "《复仇者联盟：世界末日》在首映前一天晚上的烂番茄评分降至 45%，创下 MCU 历史最低评分",
+        "summary": "《复仇者联盟：世界末日》在影院上映之前就已经为漫威电影宇宙创造了历史，尽管这并不是漫威影业希望的那样。漫画本...",
+        "url": "https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020-e1797462889485.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Wed, 16 Dec 2026 23:26",
+        "title": "《我扮演洛基》如何重现洛基的公寓和标志性夹克，以及彼得·法拉利为何结局是他最大的挑战",
+        "summary": "1977 年的电影《洛奇》几乎没有幕后花絮或照片。这使得“我玩洛奇”部门负责人的工作更具挑战性，尤其是......",
+        "url": "https://variety.com/2026/artisans/features/i-play-rocky-recreated-rocky-peter-farrelly-1236977089/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/i-play-rocky-IPR-08784_RC1_rgb.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Wed, 16 Dec 2026 22:43",
+        "title": "大卫·伯恩、克莱罗、特雷·阿纳斯塔西奥等人点亮了杰克·安东诺夫的年度盟友联盟音乐会",
+        "summary": "大卫·伯恩 (David Byrne)、克莱罗 (Clairo)、杰森·伊斯贝尔 (Jason Isbell)、特雷·阿纳斯塔西奥 (Trey Anastasio)、雷切尔·齐格勒 (Rachel Zegler) 等人是盟友联盟第 12 届年度达人秀的主角，该秀由杰克·安东诺夫 (Jack Antonoff) 和...",
+        "url": "https://variety.com/2026/music/news/david-byrne-clairo-jack-antonoff-ally-coalition-concert-1236977234/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/2026TalentShow_DavidByrne_ValerieTerranova-e1797460790650.jpg"
+      },
+      {
+        "source": "Hollywood Reporter",
+        "time": "Thu, 17 Dec 2026 00:18",
+        "title": "关于美国针对人工智能巨头的诉讼，您需要了解的五件事",
+        "summary": "它能阻止什么，不能阻止什么。",
+        "url": "https://www.hollywoodreporter.com/business/digital/states-sue-ag-ai-companies-why-1236778944/",
+        "image": ""
+      },
+      {
+        "source": "Hollywood Reporter",
+        "time": "Wed, 16 Dec 2026 22:44",
+        "title": "哥斯达黎加的这个 4D 音响度假村拥有好莱坞下一个热点的所有要素",
+        "summary": "在开创了现代 CBD 运动——将 THC 的非醉酒兄弟姐妹从美国边缘带入主流之后，乔什·斯坦利 (Josh Stanley) 进入了他的下一个前沿领域：The Vessyl。",
+        "url": "https://www.hollywoodreporter.com/lifestyle/shopping/the-vessyl-costa-rica-4d-sound-wellness-resort-review-guide-1236778086/",
+        "image": ""
+      },
+      {
+        "source": "Hollywood Reporter",
+        "time": "Wed, 16 Dec 2026 22:00",
+        "title": "迈克尔·麦基恩 (Michael McKean) 登上福克斯电视剧《凯蒂·格里夫斯》(Katie Greaves) 2027-28 季",
+        "summary": "这位《风骚律师》和《脊椎敲击》的主演将与伊迪·法尔科一起出演该剧。",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/michael-mckean-fox-drama-katie-greaves-1236778657/",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "美国电影/电视剧",
+    "layout": "cinema",
+    "sources": "TVLine / IndieWire / Collider / Deadline / Bleeding Cool TV",
+    "items": [
+      {
+        "source": "TVLine",
+        "time": "Wed, 16 Dec 2026 23:48",
+        "title": "《蜘蛛侠》第二季预告片中 5 个最重要的内容",
+        "summary": "彼得·帕克在一部预告片中能惹出多少麻烦？我们在《友好邻里蜘蛛侠》第二季的新面貌中发现了五个重大惊喜。",
+        "url": "https://www.tvline.com/2348783/your-friendly-neighborhood-spiderman-season-2-trailer-biggest-reveals/",
+        "image": "https://www.tvline.com/img/gallery/5-biggest-reveals-in-your-friendly-neighborhood-spider-mans-season-2-trailer/l-intro-1797464557.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Wed, 16 Dec 2026 22:12",
+        "title": "这部根据热门系列丛书改编的被低估的历史剧值得更多粉丝",
+        "summary": "这部英国连续剧在 PBS 的 Masterpiece 频道播出。这是一部安静的时代作品，详细描述了 20 世纪 30 年代和 40 年代三位兽医的生活。",
+        "url": "https://www.tvline.com/2343529/underrated-historical-drama-based-popular-book-series-all-creatures-great-and-small/",
+        "image": "https://www.tvline.com/img/gallery/this-underrated-historical-drama-based-on-a-popular-book-series-deserves-more-fans/l-intro-1797006904.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Wed, 16 Dec 2026 21:08",
+        "title": "ABC 正式续订吉米·坎摩尔直播！到 2028 年——但将会发生变化",
+        "summary": "ABC 继续与吉米·金梅尔合作，将他的深夜脱口秀节目续订至 2028 年 5 月，但该节目即将发生一些变化。",
+        "url": "https://www.tvline.com/2348611/jimmy-kimmel-live-renewed-abc-2028-changes/",
+        "image": "https://www.tvline.com/img/gallery/abc-officially-renews-jimmy-kimmel-live-through-2028-but-there-will-be-changes/l-intro-1797455055.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Wed, 16 Dec 2026 20:00",
+        "title": "选角新闻：皮特明星加盟伊丽莎白·莫斯戏剧、米兰达·科斯格罗夫饰演查理·辛的女儿等",
+        "summary": "皮特明星肖恩·海托西 (Shawn Hatosy) 与伊丽莎白·莫斯 (Elisabeth Moss) 一起出演孔雀执导的《闯入》(The Break-In)，米兰达·科斯格罗夫 (Miranda Cosgrove) 登上《快乐杰克》(Happy Jack)，以及更多电视选角新闻。",
+        "url": "https://www.tvline.com/2348434/shawn-hatosy-cast-elisabeth-moss-peacock-series-miranda-cosgrove-charlie-sheen-sitcom/",
+        "image": "https://www.tvline.com/img/gallery/casting-news-the-pitt-star-joins-elisabeth-moss-drama-miranda-cosgrove-to-play-charlie-sheens-daughter-and-more/l-intro-1797448817.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Wed, 16 Dec 2026 19:13",
+        "title": "《新秀》第 9 季预告片：#Chenford Torture、《美少女谎言》校友作为新秀以及更多 — 观看",
+        "summary": "在最新发布的第九季预览中，观看中威尔郡船员们如何拯救自己的同胞。",
+        "url": "https://www.tvline.com/2348415/the-rookie-season-9-trailer-chenford-troian-bellisario-abc/",
+        "image": "https://www.tvline.com/img/gallery/the-rookie-season-9-trailer-chenford-torture-pretty-little-liars-alum-as-new-rookie-and-more-watch/l-intro-1797448288.jpg"
+      },
+      {
+        "source": "IndieWire",
+        "time": "Wed, 16 Dec 2026 23:45",
+        "title": "好莱坞正试图将电影带回洛杉矶。为什么它仍然让那些从未离开的独立电影制作人失望？",
+        "summary": "两名当地电影制片人必须支付近 45,000 美元才能获得许可，拍摄一支因帕利塞兹大火而流离失所的高中棒球队，几乎相当于他们剧组人员的工资。在...",
+        "url": "https://www.indiewire.com/features/interviews/los-angeles-film-permits-high-costs-indie-filmmakers-1235234639/",
+        "image": ""
+      },
+      {
+        "source": "IndieWire",
+        "time": "Wed, 16 Dec 2026 21:30",
+        "title": "为什么连独立影院都对迪士尼的无限愿景感兴趣",
+        "summary": "《复仇者联盟：世界末日》的放映认证对于那些需要为其 PLF 屏幕提供额外支持和品牌宣传的影院来说是一个福音。",
+        "url": "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/",
+        "image": ""
+      },
+      {
+        "source": "IndieWire",
+        "time": "Wed, 16 Dec 2026 21:01",
+        "title": "ABC 赢得对特朗普 FCC 的法律胜利后，《吉米·坎摩尔现场秀》续订至 2028 年 5 月",
+        "summary": "在与电视网进行了广泛的合同谈判以及深夜的存在主义情绪之后，该节目延长了一年。",
+        "url": "https://www.indiewire.com/news/business/jimmy-kimmel-live-extends-may-2028-1235237078/",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "日本女优娱乐",
+    "layout": "spotlight",
+    "sources": "新片番号(AVBase/JavBus/JavTrailers/1Pondo) + 港台暗黑娱乐 + 日文榜单综艺",
+    "items": [
+      {
+        "source": "新片番号 · JavTrailers",
+        "time": "最新上架",
+        "title": "[SAVR-01279] jav",
+        "summary": "番号：SAVR-01279 ｜ 发售日：最新上架",
+        "url": "https://javtrailers.com/video/savr01279",
+        "image": "https://images.javtrailers.com/digital/video/savr01279/savr01279ps.w360.webp"
+      },
+      {
+        "source": "新片番号 · JavTrailers",
+        "time": "最新上架",
+        "title": "[URVRSP-650] 日本AV",
+        "summary": "番号：URVRSP-650 ｜ 发售日：最新上架",
+        "url": "https://javtrailers.com/video/urvrsp00650",
+        "image": "https://images.javtrailers.com/digital/video/urvrsp00650/urvrsp00650ps.w360.webp"
+      },
+      {
+        "source": "新片番号 · JavTrailers",
+        "time": "最新上架",
+        "title": "[HONBH-014] 熟",
+        "summary": "番号：HONBH-014 ｜ 发售日：最新上架",
+        "url": "https://javtrailers.com/video/h_1133honbh00014",
+        "image": "https://images.javtrailers.com/digital/video/h_1133honbh00014/h_1133honbh00014ps.w360.webp"
+      },
+      {
+        "source": "新片番号 · 1Pondo无码",
+        "time": "2026-12-17",
+        "title": "[桥场吉乃] [121726_001] 心跳～单板滑雪情侣～",
+        "summary": "编号：121726_001｜演员：桥场芳乃｜歌曲日期：2026-12-17",
+        "url": "https://www.1pondo.tv/movies/121726_001/",
+        "image": "https://www.1pondo.tv/moviepages/121726_001/images/str.jpg"
+      },
+      {
+        "source": "暗黑娱乐速递",
+        "time": "Wed, 16 Dec 2026 10:12",
+        "title": "【日本超正「D奶空姐」下海當AV女優！ 羞曝入行契機：偶像是AV前輩】\n原來是人氣AV女優MINAMO的鐵粉！  （#01J） - Facebook",
+        "summary": "【日本超正「D奶空姐」下海當AV女優！ 羞曝入行契機：偶像是AV前輩】 原來是人氣AV女優MINAMO的鐵粉！ （#01J）    Facebook",
+        "url": "https://news.google.com/rss/articles/CBMijARBVV95cUxPRDRYTUU4eGR4NzV6VE5iNDlfUDlxOXhkVjdENkEzcVJLY3lQMGNlOGhidXM2U3VtTUZ0RXU3NXZSc3Rpbmxkc0pReFh1c3dVQndLYlU1MHZEMG43QTdxdndGOFlzb0xVQ3BIWnNpVFJhamdpN1hBWUNJcWNuQ09DRHZyYndVRVN0cl94N2ZmdE9lWkxESDJXaWxUWldGZzVqemF3SEE2MGhTXzAzdXBqZUZfRTgzZWFlUVFjRzAwTWEtbGpGeGhSeFE5dTNhdTJvZWhYRXhGTGpwakdWSmwtWmVUdzdsd1JNdWF6ZFo1R1NMcjVqMU44NWRnZW5QREkwRkk2UDF5T1Ayb2dOMnQ2dEhLTERxdER6UE9pdTFsWUdlYTR1Z1BtV2Z6OHBOMEpVVGdBZmFqTHNDNEl4Y0NUX0RzdmYxUFJLNzZtM0U5NlBucFUxMXdCeEt5S2pwbFJtRnZsdzcyN2hsZTVQdU5ndGpESHFPdVMwTXpKaGh2OGRxWGY0cUgyMlF3aldZV1QwME1hR09hLW1ER2dCSUNqdFRLZkFDdDItTkZPN1hmMno3MVZJV2F1dS1vekwtU3dTbTJwejlyM0pxbXZZODJYYWdmRXFoS1lsUXExTEY3NXI2Y1JweEM4Zm5lWFdiR3Q2Q3cySzZtaVI1NHBVRjVCTENTWUk1QVVvWF8xaw?oc=5",
+        "image": ""
+      },
+      {
+        "source": "暗黑娱乐速递",
+        "time": "Wed, 16 Dec 2026 09:50",
+        "title": "「D奶超正空姐」轉行AV女優！9月剛出道現身拍賣節目舉牌 羞認：太崇拜MINAMO才入行 - 鏡週刊Mirror Media",
+        "summary": "「D奶超正空姐」轉行AV女優！9月剛出道現身拍賣節目舉牌 羞認：太崇拜MINAMO才入行    鏡週刊Mirror Media",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBOEM3OW9ZMTJ3dTJwVVBXZEdYVkYxZ1NtM19BWDZDVk5UZTZvZW5MY3NaelJ4eDBNOHpUSWFRUmhXUGlhUHJadWtZY2FrWWxCcWRqYWpfUlZZNjVS?oc=5",
+        "image": ""
+      },
+      {
+        "source": "暗黑娱乐速递",
+        "time": "Wed, 16 Dec 2026 12:30",
+        "title": "從空姐變性感女優！鈴北梨乃為追隨偶像轉行 告白驚呆全場 - TVBS新聞",
+        "summary": "從空姐變性感女優！鈴北梨乃為追隨偶像轉行 告白驚呆全場    TVBS新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85MG1PQ2gyXzJBVXdGRUFaSndXOUd5SlUtanhrbVZ3T053U0FESXpzN2FxZFl6S0xJNTB0SGNuTEpVQXhyVUhfQTc3X3ZuY29iRGVFOF9yYmZHdTYyRFNnMFM3Zmo?oc=5",
+        "image": ""
+      },
+      {
+        "source": "榜单与新作",
+        "time": "Wed, 16 Dec 2026 06:55",
+        "title": "当姐姐以性感女演员身份出道时，她的想法是什么？退休后听到“当时的真实想法”（SPA！） - 雅虎！消息",
+        "summary": "当姐姐以性感女演员身份出道时，她的想法是什么？退休后听到“当时的真实想法”（SPA！）雅虎！消息",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GcllOUE9WZXhvYnI3b2JEYzMtejZPVWRkbXhGYkxDUno5b1djVWRMTjMxY2ZtOVJjUkhfNXNZWGRrTk9xQnFvcTJsbDQxYnAzYVpYTy00bTAtNkdKRGtQVzFITlZkTUJRNlVoVTFyTEpTM0l1U3VwRzVQNXNvMTA?oc=5",
+        "image": ""
+      },
+      {
+        "source": "综艺与节目",
+        "time": "Wed, 16 Dec 2026 12:00",
+        "title": "图片/照片 |性感女星宫下丽奈在粉丝梦寐以求的特典“60秒”、“120秒”写真集活动中第四张“梦幻般的体验”照片 - Oricon新闻",
+        "summary": "图片/照片 |性感女演员宫下丽奈在粉丝梦寐以求的奖金“60秒”和“120秒”写真集活动中提供“梦幻般的体验”第4张照片Oricon新闻",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HUnA4UjF6QTBfOU9YNVRYUVRCN0JianU3aDlIaXd6YlFZbk5SVVFhd1d2TlhTMWJJczRRY2VmZlpQRU9DNTRxblZqV3A4RmdXT0dxRVlkbXc2dw?oc=5",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "脱口秀",
+    "layout": "stage",
+    "sources": "Chortle / r/StandUpComedy / 欧美脱口秀 / 华语喜剧动态",
+    "items": [
+      {
+        "source": "Chortle",
+        "time": "Wed, 16 Dec 2026 13:32",
+        "title": "安迪·扎尔兹曼：2026 - 可证实的历史",
+        "summary": "新闻测验主持人过去 12 个月的综述回顾",
+        "url": "https://www.chortle.co.uk/review/2026/12/16/62239/andy_zaltzman%3A_2026_-_the_certifiable_history?rss",
+        "image": "https://www.chortle.co.uk/images/photos/small/az-andy-zaltzman-26.jpg"
+      },
+      {
+        "source": "Chortle",
+        "time": "Wed, 16 Dec 2026 13:06",
+        "title": "俄罗斯喜剧演员将前往英国巡演，无视莫斯科“外国特工”的标签",
+        "summary": "萨沙·内兹洛比 (Sasha Nezlobi) 公开反对乌克兰入侵并维护 LGBT 权利",
+        "url": "https://www.chortle.co.uk/news/2026/12/16/62238/set_to_tour_britain%2C_the_russian_comedian_defying_moscows_label_of_foreign_agent?rss",
+        "image": "https://www.chortle.co.uk/images/photos/small/sn-sacha-nezbolin.jpg"
+      },
+      {
+        "source": "欧美脱口秀",
+        "time": "Wed, 16 Dec 2026 21:40",
+        "title": "Kimmel 和 ABC 同意延长 1 年继续深夜节目 - The Hill",
+        "summary": "Kimmel 和 ABC 同意将深夜节目延长一年",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3EwZzFQbGtCWUF1QmhOTmJnY2RRN19LR2F0MFZKS1oxQXIxZkwySHBhdTJ2X2hlRGluczVGNmF3RGo3Q2YwUUVnNmRmMkVoQ1lBaFF5bmRkTGFLNW1xdU1naDFKYnNVTENkQ0U0OVRhdWVqS01OejhBWU1pamx5RXotTmk5LUpwcWstM3JGTG40bG5JcUFzZVJmWWpGVElG0gGmAUFVX3lxTE5oeUZhd3dRZjRIZWxtaTcwa2s2SFVDaDhHcDk0cVNWV3VfQ2RhRU44a2U5YmlkNHdDVExTcVljZ1l6TGdKdW9ERjJmd0NjNHNqSW9BUjBWQ2ZDbEJDcUdWR3NuQW8zYW1Mb21kU1NXSFFkZHVFbFVLSXdMc0tFQU1Vd3Jwb25yRWpQTDF3NUxKWjJLVkhYVDc5OW5LOU5LRUVERTBQc3c?oc=5",
+        "image": ""
+      },
+      {
+        "source": "欧美脱口秀",
+        "time": "Wed, 16 Dec 2026 20:43",
+        "title": "迪士尼在与吉米·坎摩尔的交易还剩几个月的情况下做出决定 - 《纽约邮报》",
+        "summary": "迪士尼在与吉米·坎摩尔的交易还剩几个月的情况下做出决定《纽约邮报》",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEJvdTYzNzZSWlY0QVpIbHg1S3lVcFhudUlhT0ZMX2tpeGRHRVJxT3Vlb1RBUEVkV0hOZllycHZGaUxGOUo0aGdWVU12ZEJLSFZ1QTZNNDh3My15ckZYZG5FNVNCWlRMOEg1eThrZ1pvS3NKRTZWTC1EOXJwb3BMRHFkNmFUanZXUm5jN3JtQ3p2WEJFVnd5NlFYZ1hIREdQa0xiZnVTdUt1aXlZU0VyWnh1VkU?oc=5",
+        "image": ""
+      },
+      {
+        "source": "欧美脱口秀",
+        "time": "Wed, 16 Dec 2026 05:47",
+        "title": "加里·古尔曼 (Gary Gulman) 解释了激发他新喜剧特辑《滚石》杂志灵感的博学侮辱",
+        "summary": "加里·古尔曼 (Gary Gulman) 解释了激发他的新喜剧特辑《滚石》灵感的博学侮辱",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXRyZHZGZURhS2hNTTJFenlIbFlnQUItRGxJY052NGFudXQwY04wQnoyQzF0eUNBUTVqQlJncHdHcE1oWU9ER0ZxdXJscGdYZVY3T3FSVWs4NVR6cy1ZcEdiVkN0MGJFZHNTSWYxeDJIQ2xwM2txYjk1ZndNNDBmVFpKaWEwMWRNbEMzT1Y0TzZKSlpoNkR1T1dQNy12LWhjWFFPNQ?oc=5",
+        "image": ""
+      },
+      {
+        "source": "欧美脱口秀",
+        "time": "Tue, 15 Dec 2026 23:24",
+        "title": "OC Fair 宣布 2027 年现场表演系列的第一场演出 - Orange County Register",
+        "summary": "OC Fair 宣布 2027 年现场表演系列的第一场演出    Orange County Register",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdDRKWS1ZMUNZVmJ3cGpPYmEyTXEzZzJ6eWRLSGhsY2ljOTEteWxFUzMxQkl3M2hmX0ZOQm96dUZidzMtd0c0TFpJM0xfQ3Q1LUQ5NjBJS3Q1bHNtNW16TnpkbTVlSUxkVGZEbmstSkNxNmtiS0M4RGFkQU5oYUc0YXJKdVgxWUkwUWN4TS1MSWZISllVb1dRNHR5aGpfZXlFY2hn?oc=5",
+        "image": ""
+      },
+      {
+        "source": "单口喜剧",
+        "time": "Tue, 08 Dec 2026 21:40",
+        "title": "研究表明，课堂上的单口喜剧可以加深 ESL 学生对语言的理解 - Phys.org",
+        "summary": "研究表明，课堂上的单口喜剧可以加深 ESL 学生对语言的理解 Phys.org",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtc05qYjcweTRPNUVBV1RjV0pvd0NLNWNFVzRTUDlxTW5ybTlTYmh2NmJ6VUUzMXBkV2NlODR2bTZ5T1dmZzVudHNwVDRXMTdaZjdvX1NGWjU2U0NwdVFWSW5SU3Q2ZDFuMjF4aTBsX3dSbGdsV3k1UC1GQQ?oc=5",
+        "image": ""
+      },
+      {
+        "source": "单口喜剧",
+        "time": "Fri, 10 Jul 2026 07:00",
+        "title": "人生终点站 debuts as experiential talk show exploring life and death - The Online Citizen",
+        "summary": "人生终点站 debuts as experiential talk show exploring life and death    The Online Citizen",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0N5djdYZEREZzFiU1VBN1JLVDUwVzRlXzZkcEVlZC1pY2lJdnZiXzhOOFc4b3JfdzFlSDdoQkt1ODEwd3JRV19kanJtVkFGLVJpUXRSUWM1S2YyWmR6WGZ5YmF6T0xRZ21pM2hmZGcyS3hYU0JkM0xFTXp0WE56eVVvbUNnSFNQNXZvQmlWSm9QaDhTMV84LUFIZThUS250QzJ0YUUwWlZyc3dyNmExdTQ5cjM?oc=5",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "国际重大新闻",
+    "layout": "broadsheet",
+    "sources": "BBC World / The Guardian / NPR / Al Jazeera / NYT World",
+    "items": [
+      {
+        "source": "BBC World",
+        "time": "Wed, 16 Dec 2026 20:46",
+        "title": "机构称，四名联合国维和人员在叙利亚南部被以色列炮火炸死",
+        "summary": "以色列军方表示，炮火“无意中”击中戈兰高地的联合国阵地，造成尼泊尔维和人员死亡。",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Wed, 16 Dec 2026 14:22",
+        "title": "美国特使库什纳和威特科夫出席乌克兰与俄罗斯最大规模的囚犯交换",
+        "summary": "周二至周三，白俄罗斯交换了 2,000 多名战俘，这是自俄罗斯战争开始以来最大规模的此类交换。",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Wed, 16 Dec 2026 21:50",
+        "title": "美国最高法院将审查 E Jean Carroll 对特朗普的判决",
+        "summary": "2024 年，美国总统因诽谤作家 E Jean Carroll 被勒令支付 8300 万美元（6600 万英镑）。",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Wed, 16 Dec 2026 14:21",
+        "title": "法国全国集会因计划参加奥斯威辛幸存者悼念活动而受到批评",
+        "summary": "马琳·勒庞表示，在吉内特·科林卡的家人敦促不要参加全国集会后，全国向整个国家致敬。",
+        "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Wed, 16 Dec 2026 19:26",
+        "title": "因亚历克斯·普雷蒂之死而被指控的美国移民代理继续逃避逮捕",
+        "summary": "赫苏斯·奥乔亚 (Jesus Ochoa) 已在全国范围内发出逮捕令，他被控谋杀美国公民。",
+        "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg"
+      },
+      {
+        "source": "The Guardian",
+        "time": "Wed, 16 Dec 2026 16:31",
+        "title": "英国外交官呼吁联合国发布有关阿联酋在苏丹内战中所扮演角色的报告",
+        "summary": "延迟报告称阿拉伯联合酋长国武装派系和雇佣军无视联合国武器禁运英国驻纽约联合国代表团正在敦促紧急...",
+        "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+        "image": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=17388c6b9c39b3031b43851020b7d583"
+      },
+      {
+        "source": "NPR News",
+        "time": "Wed, 16 Dec 2026 18:35",
+        "title": "特朗普加大施压古巴释放700名囚犯",
+        "summary": "在美国政治压力和军事威胁不断加大的情况下，古巴政府采取了一项重大宽大举措，赦免了700多名囚犯，其中包括政治犯",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+        "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+      },
+      {
+        "source": "NPR News",
+        "time": "Wed, 16 Dec 2026 15:51",
+        "title": "“早间版”主持人重温他们最喜欢的 2026 年采访",
+        "summary": "好奇我们今年除了头条新闻之外还谈论了什么？这里有八篇早间版的采访值得再听一遍。",
+        "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+156/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fb3%2F0e37deff4fc59a0dd1093bba7a26%2Fnaza-raye-diptych.jpg"
+      }
+    ]
+  },
+  {
+    "category": "科技与 AI",
+    "layout": "bento",
+    "sources": "VentureBeat AI / MIT AI News / MarkTechPost / Google Research / IEEE / BBC Tech",
+    "items": [
+      {
+        "source": "MarkTechPost",
+        "time": "Wed, 16 Dec 2026 15:27",
+        "title": "谷歌发布 Lyria 4：带有 Stem 编辑和 5 分钟歌曲的音乐模型",
+        "summary": "Google Lyria 4 是一种音乐模型，可以编辑部分、主干和歌词，而无需重新生成整首歌曲。它可以创建长达 5 分钟的曲目，G 中每个请求的费用为 0.10 美元...",
+        "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+        "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-1-2-scaled.png"
+      },
+      {
+        "source": "MarkTechPost",
+        "time": "Wed, 16 Dec 2026 11:04",
+        "title": "NVIDIA 发布 Nemotron 3.5 Decision，这是一个针对 AI 代理的开放 8B 模型",
+        "summary": "NVIDIA 发布了 Nemotron 3.5 Decision，这是一个面向 AI 代理的开放 8B 决策模型。它在 1 次前向传递中返回每个选项的概率，并在人工分析上得分 66...",
+        "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+        "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-4-scaled.png"
+      },
+      {
+        "source": "MarkTechPost",
+        "time": "Wed, 16 Dec 2026 02:12",
+        "title": "Base Labs 发布 Nibbling：Inkling 2 Small，输出代币减少 35%",
+        "summary": "Base Labs 发布了 Nibbling，这是 Thinking Machines 的 Inkling 2 Small 的训练后版本。在 15 个未见过的基准测试中，它的得分为 44.5，而使用的输出令牌减少了 35%……",
+        "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+        "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-1-1-scaled.png"
+      },
+      {
+        "source": "MarkTechPost",
+        "time": "Wed, 16 Dec 2026 01:13",
+        "title": "阿里巴巴开源 OpenGuardrail，人工智能代理的证据之门",
+        "summary": "阿里巴巴 OpenGuardrail 是一项开源服务，可将代理提交的证据转化为允许或拒绝决策。它控制 MCP 工具调用、文件删除和生产部署，b...",
+        "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+        "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-3-scaled.png"
+      },
+      {
+        "source": "Google Research",
+        "time": "Wed, 16 Dec 2026 21:50",
+        "title": "增强全球抵御疾病爆发的能力",
+        "summary": "地球人工智能",
+        "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+        "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif"
+      },
+      {
+        "source": "Google Research",
+        "time": "Fri, 11 Dec 2026 17:00",
+        "title": "10年：从一篇里程碑式的论文到百万次AI眼部筛查",
+        "summary": "健康与生物科学",
+        "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png"
+      },
+      {
+        "source": "Google Research",
+        "time": "Tue, 08 Dec 2026 22:34",
+        "title": "全球模型、当地河流：我们与世界气象组织合作的洪水预报试点",
+        "summary": "气候与可持续发展",
+        "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+        "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png"
+      },
+      {
+        "source": "Google Research",
+        "time": "Fri, 04 Dec 2026 16:05",
+        "title": "承诺调整：在没有注释的基本原理的情况下训练推理模型",
+        "summary": "普通科学",
+        "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png"
+      }
+    ]
+  },
+  {
+    "category": "哲学与思想",
+    "layout": "essay",
+    "sources": "Aeon / Daily Nous / The Philosophers' Magazine",
+    "items": [
+      {
+        "source": "Aeon",
+        "time": "Wed, 16 Dec 2026 11:01",
+        "title": "柏拉图的国家之船",
+        "summary": "对于柏拉图来说，国家是一艘由说服力而不是航海艺术统治的船——听起来很熟悉吗？ - by Aeon 视频 在 Aeon 上观看",
+        "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+        "image": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=auto"
+      },
+      {
+        "source": "Daily Nous",
+        "time": "Wed, 16 Dec 2026 17:35",
+        "title": "约翰·华莱士 (1938-2026)",
+        "summary": "明尼苏达大学哲学系名誉教授约翰·华莱士去世。华莱士教授致力于语言哲学和哲学[...] ...",
+        "url": "https://dailynous.com/2026/12/16/john-wallace-1938-2026/",
+        "image": "https://dailynous.com/wp-content/uploads/2026/12/Wallace-John-philosophy-minnesota.jpg"
+      },
+      {
+        "source": "Philosophers' Mag",
+        "time": "Fri, 16 Oct 2026 02:06",
+        "title": "见证",
+        "summary": "向阿南德·瓦伊迪亚致敬：曼朱拉·梅农讨论了非凡经历对三位科幻作家菲利普·迪克、康斯坦丁·齐奥尔科夫斯基和奥尔德的意义……",
+        "url": "https://philosophersmag.com/testimony/",
+        "image": "https://philosophersmag.com/wp-content/uploads/2026/10/anandworking-copy-1-scaled.jpg"
+      },
+      {
+        "source": "Philosophers' Mag",
+        "time": "Thu, 15 Oct 2026 03:32",
+        "title": "捕捉众神",
+        "summary": "约书亚·贝内特 (Joshua Bennett) 回顾了夸梅·安东尼·阿皮亚 (Kwame Anthony Appiah) 关于宗教思考如何塑造早期社会科学的研究。捕获诸神帖子首次出现在哲学家的玛伽上......",
+        "url": "https://philosophersmag.com/capturing-the-gods/",
+        "image": "https://philosophersmag.com/wp-content/uploads/2026/10/Barcelona_The_Golden_Bough_-_Joseph_Mallord_William_Turner_-_Tate_Britain.jpg"
+      },
+      {
+        "source": "Philosophers' Mag",
+        "time": "Fri, 04 Sep 2026 06:52",
+        "title": "没有种族的世袭主义？",
+        "summary": "奥利弗·特拉迪（Oliver Traldi）对于世袭主义如此有争议的原因得出了一个有争议的结论。后世袭主义没有种族？首次出现在《哲学家杂志》上......",
+        "url": "https://philosophersmag.com/hereditarianism-without-races/",
+        "image": "https://philosophersmag.com/wp-content/uploads/2026/09/black-and-white.png"
+      }
+    ]
+  },
+  {
+    "category": "脑科学与生物前沿",
+    "layout": "lab",
+    "sources": "Nature Neuroscience / Quanta / ScienceDaily / Scientific American",
+    "items": [
+      {
+        "source": "Quanta Magazine",
+        "time": "Wed, 16 Dec 2026 14:55",
+        "title": "这些小行星旋转得如此之快，它们应该会自毁。他们为什么不呢？",
+        "summary": "新发现的“超快旋转体”正在挑战科学家对小行星构成的假设。帖子这些小行星旋转得如此之快，它们应该自我毁灭......",
+        "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp"
+      },
+      {
+        "source": "ScienceDaily",
+        "time": "Tue, 15 Dec 2026 23:25",
+        "title": "鱼、鸡肉还是牛肉？其中之一与抑郁症风险降低 17% 有关",
+        "summary": "您吃的肉的类型会影响您患抑郁症和焦虑症的风险吗？对 22 项研究的回顾发现，食用鱼类与更好的心理治疗有着最一致的联系......",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+        "image": "https://www.sciencedaily.com/images/1920/raw-meat-and-fish-salmon-beef-pork-chicken.webp"
+      },
+      {
+        "source": "ScienceDaily",
+        "time": "Wed, 16 Dec 2026 05:42",
+        "title": "长寿的秘诀可能涉及更少的蛋白质，而不是更少的卡路里",
+        "summary": "少吃蛋白质可能有助于延长寿命，其作用远远超出了单个细胞的范围。路易斯安那州立大学彭宁顿生物医学研究中心的研究人员提出，蛋白质限制...",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+        "image": "https://www.sciencedaily.com/images/1920/woman-holding-birthday-cake-for-100-year-old.webp"
+      },
+      {
+        "source": "ScienceDaily",
+        "time": "Wed, 16 Dec 2026 07:50",
+        "title": "科学家使用我们通常扔掉的原料制作出更健康的面包",
+        "summary": "新加坡国立大学理学院食品科学与技术系周伟标教授领导的研究小组表明，从红龙中提取的化合物...",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+        "image": "https://www.sciencedaily.com/images/1920/dragon-fruit-and-artisanal-bread.webp"
+      },
+      {
+        "source": "ScienceDaily All",
+        "time": "Wed, 16 Dec 2026 07:38",
+        "title": "146,000年前的发现揭示了古代人类隐藏的天才",
+        "summary": "科学家发现，中国中部地区复杂的石器可以追溯到 146,000 年前，揭示了古代人类出人意料的先进技术能力。",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+        "image": "https://www.sciencedaily.com/images/1920/crystals-in-bone.webp"
+      },
+      {
+        "source": "ScienceDaily All",
+        "time": "Wed, 16 Dec 2026 06:41",
+        "title": "亨利八世值得信赖的执法者可能秘密保存了一本他本打算销毁的书",
+        "summary": "研究人员发现了证据，证明亨利八世宗教改革的有力执行者约翰·盖奇爵士秘密保护了一份危险的天主教手稿。发现...",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+        "image": "https://www.sciencedaily.com/images/1920/manuscript-keep-fragment-sir-john-gage.webp"
+      },
+      {
+        "source": "Scientific American",
+        "time": "Wed, 16 Dec 2026 19:00",
+        "title": "尼安德特人是食人者的理论可能是完全错误的",
+        "summary": "尼安德特人骨头上的切割痕迹与这些古代人类屠杀的驯鹿骨头上的切割痕迹不同",
+        "url": "https://www.scientificamerican.com/article/the-theory-that-neanderthals-were-cannibals-may-be-all-wrong/",
+        "image": "https://static.scientificamerican.com/dam/asset/d2c49ea9-cfeb-465a-947c-34239cb96841/shutterstock_2380503675.jpg?m=1797366332.637&w=1200"
+      },
+      {
+        "source": "Scientific American",
+        "time": "Wed, 16 Dec 2026 16:30",
+        "title": "科学家刚刚创造了新的超导记录",
+        "summary": "三个实验室在低于冰点的温度下发现了超导性",
+        "url": "https://www.scientificamerican.com/article/scientists-just-set-a-new-superconductivity-record/",
+        "image": "https://static.scientificamerican.com/dam/asset/a8636da7-9961-46ac-9d92-e6da0fcaebf0/atom-concept.jpg?m=1797441520.442&w=1200"
+      }
+    ]
+  },
+  {
+    "category": "战争与地缘冲突",
+    "layout": "dispatch",
+    "sources": "Bellingcat / Defense News / 国际冲突追踪",
+    "items": [
+      {
+        "source": "Bellingcat",
+        "time": "Wed, 16 Dec 2026 15:53",
+        "title": "前间谍头目分享的照片中乌克兰“情报人员”在刚果民主共和国前线拍摄",
+        "summary": "本文是与 Jeune Afrique 合作的成果。您可以在这里找到他们相应的作品。来自 B 的 Livio Spani、Nicole Kies、Mathis Noizet 和 Riccardo Giannadi...",
+        "url": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/",
+        "image": "https://www.bellingcat.com/app/uploads/2026/12/Kyrylo_Budanov_post.jpg"
+      },
+      {
+        "source": "Defense News",
+        "time": "Wed, 16 Dec 2026 20:10",
+        "title": "赫格斯的“Elite 8”将扩大五角大楼的“无人机优势”计划",
+        "summary": "国防部长皮特·赫格塞斯 (Pete Hegseth) 宣布，五角大楼的无人机优势计划将从小型攻击无人机扩展到他称之为“精英 8”的八个类别。",
+        "url": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/9180688.jpg"
+      },
+      {
+        "source": "Defense News",
+        "time": "Wed, 16 Dec 2026 18:19",
+        "title": "美国陆军派遣无人货船进行 90 天的后勤试验",
+        "summary": "陆军派遣一艘没有任何船员的货船出海，在美国大陆、加勒比海和中美洲港口之间进行为期 90 天的试验。",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Marauder-01.jpeg"
+      },
+      {
+        "source": "Defense News",
+        "time": "Wed, 16 Dec 2026 18:09",
+        "title": "法国议员呼吁结束与德国的坦克计划，推动国产坦克",
+        "summary": "法国议员在向国民议会国防委员会提交的一份报告中呼吁政府正式终止与德国合作开发未来地面作战系统的计划...",
+        "url": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
+        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2284056898.jpg"
+      },
+      {
+        "source": "Defense News",
+        "time": "Wed, 16 Dec 2026 17:59",
+        "title": "GE航空航天公司将投资近3.5亿美元提高美国军用发动机产量",
+        "summary": "喷气发动机制造商通用电气航空航天公司周二表示，将投资近 3.5 亿美元在俄亥俄州西南部建造和装备新的制造工厂，以支持先进发动机的生产。",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-15T162048Z_1_LYNXNPEMBE1PO_RTROPTP_4_GE-AEROSPACE-BOEING.jpg"
+      },
+      {
+        "source": "Defense News",
+        "time": "Wed, 16 Dec 2026 17:07",
+        "title": "通用原子公司将斥资约6亿美元恢复“收割者”无人机生产",
+        "summary": "美国国防公司通用原子公司正在采取措施恢复其位于圣地亚哥的 MQ-9 Reaper 无人机生产线，预计支出约为 6 亿美元。",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
+        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/08/6404142.jpg.jpg"
+      },
+      {
+        "source": "冲突防务动态",
+        "time": "Thu, 17 Dec 2026 00:01",
+        "title": "美国：史诗愤怒行动期间军事人员转移到酒店“将平民生命置于危险之中”——新简报 - 国际特赦组织",
+        "summary": "美国：史诗愤怒行动期间军事人员转移到酒店“将平民生命置于危险之中”——国际特赦组织的最新简报",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1dlaVhMQnFRMk1PQnBHUWlCblRITjg3dm9weEotLTRrM3RGWjl1THRneXIzbDc0UHpiVXNTNWFodFM2SGluemdBUjIyRlF6cFVSMVNMTmNEdktlbXhqNW1Qb05FaVNZU000X0NmS0V0T3ZHejNpaWVVT3pMSF9GVkZBcWd5c0NUNDZzQ1VwSTNTSTVkQWtTWm9aV1Z4dWZfdVdzTDZueENvV1RoZnJMZU83NDJKTDB4a3lELWVIdTlFNmJ0SFR6WDJMX1lGRG5kcWhsd2toZ2hrNjRkLW41UERQLTNQb2s?oc=5",
+        "image": ""
+      },
+      {
+        "source": "冲突防务动态",
+        "time": "Wed, 16 Dec 2026 21:11",
+        "title": "五角大楼批准第一位因良心拒服兵役的伊朗战争者",
+        "summary": "五角大楼批准第一位因良心拒服兵役的伊朗战争者",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "国内新闻事件",
+    "layout": "china",
+    "sources": "BBC 中文 / 德国之声中文 / 纽约时报中文网 / 联合早报检索",
+    "items": [
+      {
+        "source": "BBC 中文",
+        "time": "Wed, 16 Dec 2026 11:36",
+        "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
+        "summary": "美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。",
+        "url": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c79/live/d9647400-f938-11f1-a11e-7d1d67700488.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Wed, 16 Dec 2026 06:17",
+        "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+        "summary": "在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。",
+        "url": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Thu, 17 Dec 2026 00:23",
+        "title": "BBC新收費每戶每年150英鎊，為何難以說服英國民眾？",
+        "summary": "為何英國政府和BBC要說服公眾接受改革後的電視牌照費制度，將面臨重重挑戰？",
+        "url": "https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Wed, 16 Dec 2026 06:00",
+        "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+        "summary": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。",
+        "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f09/live/be81c890-f898-11f1-bf9a-b5a2f62eb40e.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Thu, 17 Dec 2026 00:23",
+        "title": "你身體內住著其他人的細胞，它們如何影響你的健康？",
+        "summary": "我們很多人身體內藏著別人的細胞，可能來自媽媽、消失雙胞胎甚至性伴侶的「嵌合細胞」正悄悄影響傷口癒合、免疫與自體免疫疾病。這發現正重寫人類對遺傳的認知。",
+        "url": "https://www.bbc.com/zhongwen/articles/cm0ev02wly1wo/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg"
+      },
+      {
+        "source": "德国之声中文",
+        "time": "2026-12-16T16:15:00Z",
+        "title": "泽连斯基称愿卸任换停战 特朗普相信普京想要达成协议",
+        "summary": "",
+        "url": "https://www.dw.com/zh/泽连斯基称愿卸任换停战-特朗普相信普京想要达成协议/a-80243450?maca=chi-rss-chi-all-1127-xml-atom",
+        "image": ""
+      },
+      {
+        "source": "德国之声中文",
+        "time": "2026-12-16T15:13:00Z",
+        "title": "德语媒体：中国也同样需要欧洲",
+        "summary": "",
+        "url": "https://www.dw.com/zh/德语媒体：中国也同样需要欧洲/a-80241996?maca=chi-rss-chi-all-1127-xml-atom",
+        "image": ""
+      },
+      {
+        "source": "德国之声中文",
+        "time": "2026-12-16T14:04:00Z",
+        "title": "台日签署经济架构协议 台北：伙伴关系的新里程碑",
+        "summary": "",
+        "url": "https://www.dw.com/zh/台日签署经济架构协议-台北：伙伴关系的新里程碑/a-80241085?maca=chi-rss-chi-all-1127-xml-atom",
+        "image": ""
+      }
+    ]
+  }
+]
