@@ -1,0 +1,592 @@
+[
+  {
+    "category": "国际娱乐新闻",
+    "layout": "hero",
+    "sources": "Variety / Hollywood Reporter / The A.V. Club / TMZ / Open Culture",
+    "items": [
+      {
+        "source": "Variety",
+        "time": "Sun, 27 Dec 2026 00:48",
+        "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+        "summary": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions,...",
+        "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/arabella-stanton-dominic-mclaughlin-alastair-stout_21fdb8.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Sat, 26 Dec 2026 22:28",
+        "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+        "summary": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the r...",
+        "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/The-Fashion-Awards-2024-Presented-by-Pandora-Arrivals-Primetime-Screening-The-70th-BFI-London-Film-Festival-Primetime-Photocall-The-83rd-Venice-International-Film-Festival-1000.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Sat, 26 Dec 2026 21:47",
+        "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+        "summary": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Kar...",
+        "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/UFP25_R3_Rec709_2p4gamma_6188x3240_20260826.0274641_R2.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Sat, 26 Dec 2026 19:55",
+        "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
+        "summary": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and...",
+        "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
+        "image": "https://variety.com/wp-content/uploads/2026/03/Doja-Cat_Zero-Bond-at-Wynn-Las-Vegas-Preview-Weekend_Courtesy-of-Zach-Hilty_BFA.com_.jpeg-e1773078763850.jpeg"
+      },
+      {
+        "source": "Variety",
+        "time": "Sat, 26 Dec 2026 19:19",
+        "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
+        "summary": "HBO’s new “Harry Potter” series has officially debuted, and J.K. Rowling has taken to social media to share her thoughts on the reimagining of her book series — and specifically to...",
+        "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Fantastic-Beasts-The-Secrets-of-Dumbledore-World-Premiere-Arrivals-Harry-Potter-And-The-Philosophers-Stone-World-Premiere-Arrivals-1000.jpg"
+      },
+      {
+        "source": "Hollywood Reporter",
+        "time": "Sun, 27 Dec 2026 02:58",
+        "title": "Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free",
+        "summary": "This year's honorees are Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell.",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-kennedy-center-honors-2026-ceremony-stream-online-free-1236781575/",
+        "image": ""
+      },
+      {
+        "source": "Hollywood Reporter",
+        "time": "Sun, 27 Dec 2026 01:00",
+        "title": "Italian Filmmaker Pier Paolo Pasolini’s Brutal Murder Is Being Investigated Again, 51 Years Later",
+        "summary": "A teenager confessed, then recanted. Prosecutors are now taking another look at one of the country's most notorious cold cases.",
+        "url": "https://www.hollywoodreporter.com/news/general-news/pier-paolo-pasolinis-murder-investigated-51-years-later-1236784076/",
+        "image": ""
+      },
+      {
+        "source": "Hollywood Reporter",
+        "time": "Sun, 27 Dec 2026 00:19",
+        "title": "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
+        "summary": "The first two episodes of HBO's adaptation of J.K. Rowling's books premiered on Christmas Day, with Dominic McLaughlin, Arabella Stanton and Alastair Stout taking over the roles of...",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-hbo-series-reviews-roundup-critics-1236784074/",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "美国电影/电视剧",
+    "layout": "cinema",
+    "sources": "TVLine / IndieWire / Collider / Deadline / Bleeding Cool TV",
+    "items": [
+      {
+        "source": "TVLine",
+        "time": "Sun, 27 Dec 2026 02:12",
+        "title": "The '90s Iron Man Series That Perfectly Captured Tony Stark Before The MCU",
+        "summary": "The '90s series featured a different take on Tony Stark than fans may be used to, and also influenced the MCU's iconic version of the character.",
+        "url": "https://www.tvline.com/2345771/iron-man-90s-tv-series-tony-stark-before-mcu/",
+        "image": "https://www.tvline.com/img/gallery/the-90s-iron-man-series-that-perfectly-captured-tony-stark-before-the-mcu/l-intro-1797274438.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Sun, 27 Dec 2026 02:02",
+        "title": "15 Most Underrated '90s Sitcoms, Ranked",
+        "summary": "The '90s boasted a stacked roster of sitcoms throughout the decade. Here are the 15 shows that still deserve far more recognition today, ranked.",
+        "url": "https://www.tvline.com/2356757/most-underrated-90s-sitcoms-ranked/",
+        "image": "https://www.tvline.com/img/gallery/15-most-underrated-90s-sitcoms-ranked/l-intro-1797735228.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Sun, 27 Dec 2026 01:12",
+        "title": "Fifty Shades Star Jamie Dornan's First TV Role Was An Iconic Disney Character",
+        "summary": "The fan-favorite series puts a unique spin on classic fairy-tale characters, including Jamie Dornan's role as one of Disney's most legendary figures.",
+        "url": "https://www.tvline.com/2353776/fifty-shades-jamie-dornan-tv-role-iconic-disney-character-one-upon-a-time/",
+        "image": "https://www.tvline.com/img/gallery/fifty-shades-star-jamie-dornans-first-tv-role-was-an-iconic-disney-character/l-intro-1797537561.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Sun, 27 Dec 2026 00:12",
+        "title": "The 5 Biggest Changes ABC's Will Trent Makes To Karin Slaughter's Novels",
+        "summary": "ABC's \"Will Trent\" changes plenty from Karin Slaughter's novels, including character backgrounds, relationships, and some of the books' darkest storylines.",
+        "url": "https://www.tvline.com/2353775/biggest-changes-abc-will-trent-karin-slaughter-novels/",
+        "image": "https://www.tvline.com/img/gallery/the-5-biggest-changes-abcs-will-trent-makes-to-karin-slaughters-novels/l-intro-1797622790.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Sat, 26 Dec 2026 23:52",
+        "title": "Roseanne Barr Threatened To Quit Her Own Sitcom After One Episode",
+        "summary": "Roseanne was one of ABC's biggest sitcoms for years, but the series almost never made it to air after the pilot episode nearly made Roseanne Barr walk.",
+        "url": "https://www.tvline.com/2352905/roseanne-barr-threaten-quit-sitcom-one-episode/",
+        "image": "https://www.tvline.com/img/gallery/roseanne-barr-threatened-to-quit-her-own-sitcom-after-one-episode/l-intro-1797877196.jpg"
+      },
+      {
+        "source": "IndieWire",
+        "time": "Sat, 26 Dec 2026 18:21",
+        "title": "‘Werwulf’ Isn’t Black-and-White — Robert Eggers Explains Why It Almost Looks That Way",
+        "summary": "Shot in color, printed in black and white, and graded like orthochromatic early silent film — inside the “Werwulf” cinematography experiment.",
+        "url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+        "image": ""
+      },
+      {
+        "source": "IndieWire",
+        "time": "Sat, 26 Dec 2026 16:00",
+        "title": "‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’",
+        "summary": "Costume Designer Siân Jenkins tells IndieWire about Mary becoming Mrs. Hayward and 2026’s Jane Austen renaissance.",
+        "url": "https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/",
+        "image": ""
+      },
+      {
+        "source": "Collider",
+        "time": "Sun, 27 Dec 2026 03:01",
+        "title": "Spider-Man Officially Returns to Disney+ in January 2027",
+        "summary": "Marvel’s Your Friendly Neighborhood Spider-Man Season 2 premieres January 13, 2027, on Disney+, with Gwen Stacy and an alien symbiote.",
+        "url": "https://collider.com/your-friendly-neighborhood-spider-man-season-2-disney-plus-release-date/",
+        "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/symbiote-spider-man-poster-yfnsm.jpg"
+      }
+    ]
+  },
+  {
+    "category": "日本女优娱乐",
+    "layout": "spotlight",
+    "sources": "新片番号(AVBase/JavBus/JavTrailers/1Pondo) + 港台暗黑娱乐 + 日文榜单综艺",
+    "items": [
+      {
+        "source": "暗黑娱乐速递",
+        "time": "Fri, 25 Dec 2026 08:56",
+        "title": "21歲AV女優離世消息震驚粉絲 友人3年後改口：她仍在世 - TVBS新聞",
+        "summary": "21歲AV女優離世消息震驚粉絲 友人3年後改口：她仍在世    TVBS新聞",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xcmpLS0tNVFhaVXJJWFdYZmJpS1FXVGNOY1lYdlFtUENkNEtyRHV0YjhmeU9sOTYyTXUzQnhxSnVQSk5ueFJfTGpzRndwZ1pQUUl6QXA4WWJiTDBDZ2V3ZWFxMA?oc=5",
+        "image": ""
+      },
+      {
+        "source": "暗黑娱乐速递",
+        "time": "Sat, 26 Dec 2026 05:18",
+        "title": "21歲AV女優橫宮七海爆死訊3年後大逆轉？友刪帳號前揭真相 - 噓！星聞",
+        "summary": "21歲AV女優橫宮七海爆死訊3年後大逆轉？友刪帳號前揭真相    噓！星聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hUE9PZDRrQlJBclN3Yk9iMXhNX0xwWi1HN18wZ0ZkN3lyYmdJQlQwYkwwMklSTUNRNXcxRVFBOWlIRHNBblVvT0hwek9RSVJfSzRfdG5rLXk4MG_SAWBBVV95cUxPWHMtOXBSLWRrRFFaTXdqU1hfSzhMcl9zZE9vWUplUlkwQXJhQmRfTldVMUZHX2toenJLWUdYOWlwV09DX0xpYUd6REs5RllPWTFXWU85Qko2ZFNvaGVqdWo?oc=5",
+        "image": ""
+      },
+      {
+        "source": "榜单与新作",
+        "time": "Fri, 25 Dec 2026 01:00",
+        "title": "加藤鷹＆セクシー女優出演！人気シリーズ最新作『天道寺ショウ3 堕天編 -神の手vs悪魔の指-』12/25配信！年末年始は作品全話無料公開も！──2027年には新作時代劇が配信決定！ | 株式会社SWIPEDRAMAのプレスリリース - PR TIMES",
+        "summary": "加藤鷹＆セクシー女優出演！人気シリーズ最新作『天道寺ショウ3 堕天編 -神の手vs悪魔の指-』12/25配信！年末年始は作品全話無料公開も！──2027年には新作時代劇が配信決定！ | 株式会社SWIPEDRAMAのプレスリリース    PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kTEN3TlJ6WDJCalBpMThUWVgwM3lqOUFFOFgyal94SGlQMm5Hd1Q3d1NzdkFLVE1vWWtPVUJfMWwyblgzbnkyb1hZNkdfYVgtSVd4SUFHaVUzQ3pYUE5hMGNLX0RpRDBSTGtr?oc=5",
+        "image": ""
+      },
+      {
+        "source": "榜单与新作",
+        "time": "Tue, 22 Dec 2026 13:55",
+        "title": "“１００年に一度”の『人気セクシー女優』２０２６年末【引退】に「絶望」悲鳴も…“約５年半の歴史”に刻む「化け物級」の功績 - TRILL",
+        "summary": "“１００年に一度”の『人気セクシー女優』２０２６年末【引退】に「絶望」悲鳴も…“約５年半の歴史”に刻む「化け物級」の功績    TRILL",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5SG44cGduMlBoU3JzUTRvM05zVFpZOG9ma3JFTjdjTWtSeHVmZDd4ckp6amNaNjFZU2xMNFZSbmF6cnNRbGFNLTVrZTJlQWs?oc=5",
+        "image": ""
+      },
+      {
+        "source": "综艺与节目",
+        "time": "Sat, 26 Dec 2026 12:30",
+        "title": "一世風靡した“元芸能人”セクシー女優、現役時代のギャラに驚きの声「1本出たら…」 - ABEMA TIMES",
+        "summary": "一世風靡した“元芸能人”セクシー女優、現役時代のギャラに驚きの声「1本出たら…」    ABEMA TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02U1BobEswUGNJckZXZXhielZmZXB1VHFkcnFFYVYtMmFmOUo4X1IxRHRYRzUtd0Itb1liZXZIMmpxTXdYVlZpeXRoWFh5UkE0WUhUSQ?oc=5",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "脱口秀",
+    "layout": "stage",
+    "sources": "Chortle / r/StandUpComedy / 欧美脱口秀 / 华语喜剧动态",
+    "items": [
+      {
+        "source": "Chortle",
+        "time": "Sat, 26 Dec 2026 10:40",
+        "title": "Michael McIntyre is king of Christmas Day TV",
+        "summary": "And 2.9m watch Amandaland as viewing figures slump",
+        "url": "https://www.chortle.co.uk/news/2026/12/26/62289/michael_mcintyre_is_king_of_christmas_day_tv?rss",
+        "image": "https://www.chortle.co.uk/images/photos/small/mm-michael-mcinyre-xmas-wheel26.jpg"
+      },
+      {
+        "source": "欧美脱口秀",
+        "time": "Fri, 18 Dec 2026 21:38",
+        "title": "Netflix Comedian Ryan Hamilton Brings 2027 Stand-Up Comedy Tour To Escondido - Patch",
+        "summary": "Netflix Comedian Ryan Hamilton Brings 2027 Stand-Up Comedy Tour To Escondido    Patch",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQlNacExTUkdBaU93WFlZYjRoWTBZd0kxbFhVVXVoMGNQd2tObHlITUp6V29hd0hDbmhrZVEtTmNvYlpBd0p5S2VFWGR6STNzUTFtRkY0amYwRWV3RHZqSkR3Y3ctZmhZZVpPT3hnUFlFX2FYcWdqSEtrUFdJVkR2ZFVfc3VIVk5DMkZUWDZNUnd6ZEhCaFgxM3psTWc2bjd6bnkwTTJFZjU4NnBwUkHSAccBQVVfeXFMTmw5ZjBNYWZMenZqMjRFZjJTUlR6ejNCdzdZRUx6UVBtSDU3XzhybnFBUko1Q0I0MEZPWjdZODFOQ3lmNjFZUEFacXVQYURZUnBDa0EtTnpmNTg4NG9heUxyMGFiQmR1RENyVFJ6WE1YbnkwTDBSU1o4RTBETnNQYkVQX2ZYTU5zaVJGRFFjSy1xTkhHSWhlRzdCQ05XVmtKSmlueUV6T2FaZWZZZ196a0s3X2dDQ2I2azFMQXdkVUlvaVlNRFdSdw?oc=5",
+        "image": ""
+      },
+      {
+        "source": "单口喜剧",
+        "time": "Tue, 10 Nov 2026 08:00",
+        "title": "Aunty Henn Stand-up Comedy Special 'Laugh Laugh Laugh Laugh Sang' Adds Penang and Singapore Shows - 联合日报",
+        "summary": "Aunty Henn Stand-up Comedy Special 'Laugh Laugh Laugh Laugh Sang' Adds Penang and Singapore Shows    联合日报",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YT2pyVXZYZzh5WEhoUW9JbDE1bkU3ZXVrN29BRzRhYUlyekw0N1AzV29jWjdpRUctWk9hVExXcHQwWEtnY05yUHVGUmFqUFNucE93LUFCZ1RYWml4V3h0MmdMNFljRy0xdzRraDk2dw?oc=5",
+        "image": ""
+      },
+      {
+        "source": "单口喜剧",
+        "time": "Wed, 13 Oct 2021 07:00",
+        "title": "Is reality TV driving China's stand-up comedy boom? - The World of Chinese",
+        "summary": "Is reality TV driving China's stand-up comedy boom?    The World of Chinese",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFkeEFoMENFdUpYNk5qQ20xYVVYMlFWeUhHVnpIQ1FwRlowV3F6MzNVYUdNeDJsN2Y1ZXktMDA0UVp1Z29SVmYtZDhDRlpvYUVmRzJaR05pc2QwY0dNYXFNX2g4MVZSbmx3Vk1PNHY0TENBdDkxMmFhSE9JX3ZiNWk5NktLcVVsZzhJd1MwemM?oc=5",
+        "image": ""
+      },
+      {
+        "source": "单口喜剧",
+        "time": "Thu, 19 Oct 2023 07:00",
+        "title": "Chinese feminists are rebuilding their movement abroad - The Economist",
+        "summary": "Chinese feminists are rebuilding their movement abroad    The Economist",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbGFpTUFJZVV2WXkwZzlDNXBtUkJneWZHY3lvbC1SOFVNV1JpUi1yNk96bnpjd1o5bjFTRmVFQjY4UG5RRGo4T3k3MHlCRUZhMWVwRDNJenMzRnF6V2FsMXR6VGlrdF9oNWIzemhCaERYc3RmTE9xcW5nUXpFSUhucFhxV0hXUUdlTzA5Y0xKRlVQNV82c1FaVi13QmJOUQ?oc=5",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "国际重大新闻",
+    "layout": "broadsheet",
+    "sources": "BBC World / The Guardian / NPR / Al Jazeera / NYT World",
+    "items": [
+      {
+        "source": "BBC World",
+        "time": "Sun, 27 Dec 2026 00:38",
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Sun, 27 Dec 2026 00:40",
+        "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+        "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+        "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d33f/live/f5cf7410-01a2-11f2-9837-c380dafa2d95.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Sat, 26 Dec 2026 13:05",
+        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Sat, 26 Dec 2026 16:48",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Sat, 26 Dec 2026 19:03",
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg"
+      },
+      {
+        "source": "The Guardian",
+        "time": "Sat, 26 Dec 2026 12:00",
+        "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+        "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private c...",
+        "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+        "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855"
+      },
+      {
+        "source": "The Guardian",
+        "time": "Sat, 26 Dec 2026 07:15",
+        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and woun...",
+        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+        "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81"
+      },
+      {
+        "source": "NPR News",
+        "time": "Sat, 26 Dec 2026 17:21",
+        "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+        "summary": "The UN names its first female Secretary-General — but only for two months.",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+        "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+      }
+    ]
+  },
+  {
+    "category": "科技与 AI",
+    "layout": "bento",
+    "sources": "VentureBeat AI / MIT AI News / MarkTechPost / Google Research / IEEE / BBC Tech",
+    "items": [
+      {
+        "source": "MIT AI News",
+        "time": "Tue, 22 Dec 2026 15:15",
+        "title": "MIT community members elected to the National Academy of Inventors for 2026",
+        "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+        "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+        "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB"
+      },
+      {
+        "source": "MIT AI News",
+        "time": "Tue, 22 Dec 2026 05:00",
+        "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+        "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+        "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+        "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe"
+      },
+      {
+        "source": "MIT AI News",
+        "time": "Fri, 18 Dec 2026 11:00",
+        "title": "Concerto Biosciences is tapping into the power of microbial communities",
+        "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+        "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+        "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu"
+      },
+      {
+        "source": "MarkTechPost",
+        "time": "Sat, 26 Dec 2026 11:16",
+        "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+        "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. Th...",
+        "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+        "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-technologies-2026-01-decision-models.png"
+      },
+      {
+        "source": "Google Research",
+        "time": "Tue, 22 Dec 2026 15:57",
+        "title": "Embedding-free topic discovery in Google Shopping",
+        "summary": "Machine Intelligence",
+        "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+        "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png"
+      },
+      {
+        "source": "Google Research",
+        "time": "Fri, 18 Dec 2026 22:05",
+        "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+        "summary": "Machine Intelligence",
+        "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+        "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg"
+      },
+      {
+        "source": "IEEE Spectrum",
+        "time": "Tue, 22 Dec 2026 14:00",
+        "title": "AI’s Next New Thing Could Be an Old Idea",
+        "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T...",
+        "url": "https://spectrum.ieee.org/recurrent-neural-network",
+        "image": "https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=980"
+      }
+    ]
+  },
+  {
+    "category": "哲学与思想",
+    "layout": "essay",
+    "sources": "Aeon / Daily Nous / The Philosophers' Magazine",
+    "items": [
+      {
+        "source": "Aeon",
+        "time": "Tue, 22 Dec 2026 11:00",
+        "title": "Mapping our dynamic minds",
+        "summary": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
+        "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+        "image": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&quality=75&format=auto"
+      },
+      {
+        "source": "Daily Nous",
+        "time": "Tue, 22 Dec 2026 17:36",
+        "title": "Alvin Plantinga (1932-2026)",
+        "summary": "Alvin Carl Plantinga, professor emeritus of philosophy at the University of Notre Dame and one of the most influential philosophers of religion of his time, […] The post Alvin Plan...",
+        "url": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/",
+        "image": "https://dailynous.com/wp-content/uploads/2026/12/plantinga-alvin.jpg"
+      },
+      {
+        "source": "Daily Nous",
+        "time": "Tue, 22 Dec 2026 14:07",
+        "title": "Two Philosophers In Inaugural Class of Humboldt Research Professors",
+        "summary": "The Alexander von Humboldt Foundation has established a new research award, the Humboldt Research Professorship, and announced its inaugural class of 24 professors. Humboldt Resear...",
+        "url": "https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/",
+        "image": "https://dailynous.com/wp-content/uploads/2026/12/graham-staffel.png"
+      }
+    ]
+  },
+  {
+    "category": "脑科学与生物前沿",
+    "layout": "lab",
+    "sources": "Nature Neuroscience / Quanta / ScienceDaily / Scientific American",
+    "items": [
+      {
+        "source": "Quanta Magazine",
+        "time": "Fri, 18 Dec 2026 14:37",
+        "title": "Why Does Nature Rhyme?",
+        "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme...",
+        "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp"
+      },
+      {
+        "source": "Quanta Magazine",
+        "time": "Mon, 14 Dec 2026 14:50",
+        "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+        "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new wor...",
+        "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp"
+      },
+      {
+        "source": "ScienceDaily",
+        "time": "Mon, 21 Dec 2026 07:31",
+        "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+        "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the ...",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+        "image": "https://www.sciencedaily.com/images/1920/tau-tangles-amyloid-beta-neuron-cells-in-brain-alzheimers-dementia.webp"
+      },
+      {
+        "source": "ScienceDaily All",
+        "time": "Tue, 22 Dec 2026 08:59",
+        "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+        "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserv...",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+        "image": "https://www.sciencedaily.com/images/1920/apollo-17-harrison-schmitt-on-moon.webp"
+      },
+      {
+        "source": "Scientific American",
+        "time": "Sat, 26 Dec 2026 12:00",
+        "title": "Inside the troubled mind behind modern anthropology",
+        "summary": "Living among Kiriwinians in the 1910s, Bronislaw Malinowski abandoned his faith in “pure fact” while battling loneliness, anxiety and his own contradictions",
+        "url": "https://www.scientificamerican.com/article/inside-the-troubled-mind-behind-modern-anthropology/",
+        "image": "https://static.scientificamerican.com/dam/asset/0a7655e6-9db3-4036-8347-fa79b894a3f6/Wmalinowski_trobriand_isles_1918.jpg?m=1797958334.111&w=1200"
+      },
+      {
+        "source": "Scientific American",
+        "time": "Sat, 26 Dec 2026 11:00",
+        "title": "This geothermal power plant generated electricity a mile underwater",
+        "summary": "For nearly nine seconds, a deep-sea geothermal plant yielded more power than it consumed—and a tantalizing glimpse of a new energy source",
+        "url": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+        "image": "https://static.scientificamerican.com/dam/asset/3cb73209-92d5-4b8e-8bd1-6e64ff776105/Adelie-underwater.png?m=1798115882.08&w=1200"
+      }
+    ]
+  },
+  {
+    "category": "战争与地缘冲突",
+    "layout": "dispatch",
+    "sources": "Bellingcat / Defense News / 国际冲突追踪",
+    "items": [
+      {
+        "source": "Bellingcat",
+        "time": "Sat, 05 Dec 2026 15:58",
+        "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+        "summary": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pal...",
+        "url": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/",
+        "image": "https://www.bellingcat.com/app/uploads/2026/12/Bellingcat_Def-1200x705.jpg"
+      },
+      {
+        "source": "Bellingcat",
+        "time": "Tue, 01 Dec 2026 09:13",
+        "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
+        "summary": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you accept the challenge, to geolocate...",
+        "url": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/",
+        "image": "https://www.bellingcat.com/app/uploads/2026/11/December-Daily.jpg"
+      },
+      {
+        "source": "Bellingcat",
+        "time": "Sat, 28 Nov 2026 15:04",
+        "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
+        "summary": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run i...",
+        "url": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
+        "image": "https://www.bellingcat.com/app/uploads/2026/11/Screenshot-2026-12-05-at-4.13.52-PM-1-e1796487485507.jpg"
+      },
+      {
+        "source": "Bellingcat",
+        "time": "Thu, 05 Nov 2026 09:46",
+        "title": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
+        "summary": "Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published. Become a member and support our work here. In September, CBS News obtained new i...",
+        "url": "https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/",
+        "image": "https://www.bellingcat.com/app/uploads/2026/11/Buehring.jpg"
+      },
+      {
+        "source": "Defense News",
+        "time": "Sat, 26 Dec 2026 18:58",
+        "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+        "summary": "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship.",
+        "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-26T060647Z_1_LYNXMPEMBP02L_RTROPTP_4_USA-DEFENCE-CUBA.jpg"
+      },
+      {
+        "source": "冲突防务动态",
+        "time": "Sat, 26 Dec 2026 15:46",
+        "title": "Air Force tankers land in Florida as Trump weighs military action against Cuba - Miami Herald",
+        "summary": "Air Force tankers land in Florida as Trump weighs military action against Cuba    Miami Herald",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkp3eWl4bC1nYXA3Q2NFcGo4b3hQMjNYOUg0MnlidDZZZFlQOFZwckNzV2hkenhjU05obkVjZUNMVjBVWUR6NmVVaG1ydWVYemRla1NnRDFabk9xeVg2RFBPdklucWIyQV9KRm51WWFwZmtiNGtCLTgyZ3c3V2s5ODdnVkZ2bHM4Q0owMVN6LTfSAZABQVVfeXFMUDRsQnZQTFNvS2oyM0dmWmFGdUhDUEoya1FXdC1ybXhmZFB4ZFZwd25SaDRMQ0VzZmRVN2NNUDRXd1NHbGxnVHdvbnVua3IxcWVXSEVTV1hvTFF2cUl5SzBwbjdRMTNIVmpoTWpRUG1tVklhVDJlb0s4YjA1OUp0OWlYN3BsajV6bGtUNHRUcVlR?oc=5",
+        "image": ""
+      },
+      {
+        "source": "冲突防务动态",
+        "time": "Sat, 26 Dec 2026 23:02",
+        "title": "Wave of US military aircraft positioning near Cuba: AFP analysis - AFP.com",
+        "summary": "Wave of US military aircraft positioning near Cuba: AFP analysis    AFP.com",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeFIyNzdOMm5KM2x2Z0puZm03R1NyZzBHZmNEQndreDlFVUVSLVJPekpjTDhUTWI1d09qX2hucEpoNUFDTEprSVZzN2ZJb014aXBmRW5YRG0xNmxBOGJQV3V6d1lMbHVEZGEtQUZsUGpfdlVRZ1BMcC05cVppSDJ1QjJmS0pGbFhIdWxF?oc=5",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "国内新闻事件",
+    "layout": "china",
+    "sources": "BBC 中文 / 德国之声中文 / 纽约时报中文网 / 联合早报检索",
+    "items": [
+      {
+        "source": "BBC 中文",
+        "time": "Sun, 27 Dec 2026 02:05",
+        "title": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
+        "summary": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
+        "url": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Sun, 27 Dec 2026 03:19",
+        "title": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
+        "summary": "韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。",
+        "url": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Sun, 27 Dec 2026 02:33",
+        "title": "芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈",
+        "summary": "芬蘭國防部長表示，會嚴肅看待這宗「涉嫌侵犯領土的事件」，並已展開調查。",
+        "url": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Sat, 26 Dec 2026 05:21",
+        "title": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
+        "summary": "每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？",
+        "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/079d/live/afeaca20-fee2-11f1-83aa-1be806eb3ef7.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Sat, 26 Dec 2026 06:31",
+        "title": "《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
+        "summary": "距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。",
+        "url": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
+      },
+      {
+        "source": "德国之声中文",
+        "time": "2026-12-26T15:06:00Z",
+        "title": "美舰现身古巴近海 古巴小学生练习防空避难",
+        "summary": "",
+        "url": "https://www.dw.com/zh/美舰现身古巴近海-古巴小学生练习防空避难/a-80298354?maca=chi-rss-chi-all-1127-xml-atom",
+        "image": ""
+      },
+      {
+        "source": "德国之声中文",
+        "time": "2026-12-26T14:40:00Z",
+        "title": "从削减经费到施压媒体 AfD上台后公民社会如何抵抗？",
+        "summary": "",
+        "url": "https://www.dw.com/zh/从削减经费到施压媒体-afd上台后公民社会如何抵抗？/a-80298303?maca=chi-rss-chi-all-1127-xml-atom",
+        "image": ""
+      },
+      {
+        "source": "德国之声中文",
+        "time": "2026-12-26T10:24:00Z",
+        "title": "圣诞两日停火结束，基辅遭导弹袭击致11人受伤",
+        "summary": "",
+        "url": "https://www.dw.com/zh/圣诞两日停火结束，基辅遭导弹袭击致11人受伤/a-80297644?maca=chi-rss-chi-all-1127-xml-atom",
+        "image": ""
+      }
+    ]
+  }
+]
