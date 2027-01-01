@@ -1,0 +1,616 @@
+[
+  {
+    "category": "国际娱乐新闻",
+    "layout": "hero",
+    "sources": "Variety / Hollywood Reporter / The A.V. Club / TMZ / Open Culture",
+    "items": [
+      {
+        "source": "Variety",
+        "time": "Fri, 01 Jan 2027 02:30",
+        "title": "《Avijatrik》导演 Subhrajit Mitra 正在制作室利·罗摩克里希纳两部式传记片（独家）",
+        "summary": "室利·罗摩克里希纳·帕拉玛罕萨 (Sri Ramakrishna Paramahamsa) 是 19 世纪的孟加拉神秘主义者，他的追随者将他的教义传播到了印度以外的地区，他的一生即将以两部分的形式搬上大银幕……",
+        "url": "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Ramakrishna-collage.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Fri, 01 Jan 2027 01:17",
+        "title": "基弗·萨瑟兰被洛杉矶市检察官指控殴打和袭击",
+        "summary": "基弗·萨瑟兰被洛杉矶市检察官指控犯有三项轻罪，包括刑事威胁、殴打和可能造成严重身体伤害的袭击。那个...",
+        "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/2293629398.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Fri, 01 Jan 2027 00:45",
+        "title": "Los Lobos 联合创始人 Louis Pérez 去世，享年 73 岁",
+        "summary": "Louie Pérez，作曲家、吉他手、原声多乐器演奏家和原创鼓手，带领东洛杉矶乐队 Los Lobos 在整个课程中获得国际声誉......",
+        "url": "https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-933485554-e1798764298369.jpg"
+      },
+      {
+        "source": "Variety",
+        "time": "Fri, 01 Jan 2027 00:06",
+        "title": "查普尔·罗恩 (Chappell Roan) 表示，她已经克服了作家的“地狱”障碍，她的第二张专辑已“写完 80%”：“我又开心了，因此制作有趣的歌曲变得容易多了”",
+        "summary": "查普尔·罗恩 (Chappell Roan) 每年年底都会给她的粉丝写一份时事通讯。 2025 年即将结束，她的精神状态似乎并不好。 “生活非常艰难，非常黑暗，尤其是......",
+        "url": "https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-3.40.37-PM.png"
+      },
+      {
+        "source": "Variety",
+        "time": "Thu, 31 Dec 2026 23:49",
+        "title": "评论家因未观看该剧而受到猛烈抨击，并从烂番茄上删除了对《哈利·波特》的负面评论",
+        "summary": "YouTuber 兼评论家 Jessie Earl（在 X 和 YouTube 上被称为 Jessie Gender）在社交媒体发布后，从烂番茄上删除了她对 HBO 新《哈利·波特》系列的负面评论……",
+        "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
+        "image": "https://variety.com/wp-content/uploads/2026/12/HarryPotter-DominicMcLaughin-wand.jpg"
+      },
+      {
+        "source": "Hollywood Reporter",
+        "time": "Fri, 01 Jan 2027 04:05",
+        "title": "当安迪·科恩建议在新年期间与人工智能对峙时，安德森·库珀失去了理智：“不是我们的朋友”",
+        "summary": "Bravo 的中流砥柱让记者在 CNN 的假日特别节目“除夕直播”中再次开怀大笑。",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/anderson-cooper-laughs-andy-cohen-suggests-sparring-ai-nye-1236788424/",
+        "image": ""
+      },
+      {
+        "source": "Hollywood Reporter",
+        "time": "Fri, 01 Jan 2027 02:18",
+        "title": "随着冬季经典赛的到来，曲棍球已经准备好迎接它的时尚时刻",
+        "summary": "犹他猛犸象队在 2026 年 NHL 冬季经典赛之前以滑雪后风格为灵感打造的造型。",
+        "url": "https://www.hollywoodreporter.com/lifestyle/style/winter-classic-style-utah-mammoth-arrival-outfits-1236787841/",
+        "image": ""
+      },
+      {
+        "source": "Hollywood Reporter",
+        "time": "Fri, 01 Jan 2027 00:41",
+        "title": "《真正的家庭主妇》明星温迪·奥瑟福的丈夫表示 Netflix 应该在法律诉讼后制作一部关于他们的“故事”的电影",
+        "summary": "《波托马克的真正主妇》明星和她的丈夫埃迪·奥瑟福于 2025 年 10 月因 16 项保险欺诈指控被捕。",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/real-housewives-wendy-osefo-husband-netflix-movie-legal-battle-1236788022/",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "美国电影/电视剧",
+    "layout": "cinema",
+    "sources": "TVLine / IndieWire / Collider / Deadline / Bleeding Cool TV",
+    "items": [
+      {
+        "source": "TVLine",
+        "time": "Fri, 01 Jan 2027 03:12",
+        "title": "哈利·波特明星多米尼克·麦克劳克林唯一的另一部电视节目无法播放",
+        "summary": "在成为《大难不死的男孩》之前，《哈利·波特》演员多米尼克·麦克劳克林曾主演过另一部电视剧，但美国观众无法观看该剧。",
+        "url": "https://www.tvline.com/2357312/harry-potter-star-dominic-mclaughlin-other-tv-show-impossible-stream/",
+        "image": "https://www.tvline.com/img/gallery/harry-potter-star-dominic-mclaughlins-only-other-tv-show-is-impossible-to-stream/l-intro-1798465243.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Thu, 31 Dec 2026 21:12",
+        "title": "波士顿蓝之后 5 种可能的蓝血衍生品",
+        "summary": "蓝血宇宙已经转向波士顿蓝，但里根家族的生活从未放慢脚步，还有无数城市等待着他们自己的衍生剧。",
+        "url": "https://www.tvline.com/2357279/blue-bloods-possible-spin-offs-after-boston-blue/",
+        "image": "https://www.tvline.com/img/gallery/5-possible-blue-bloods-spin-offs-after-boston-blue/l-intro-1798463827.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Thu, 31 Dec 2026 17:00",
+        "title": "60 多部电视节目今年已完结——你最想念哪部？",
+        "summary": "距离 2026 年只剩下几个小时了，TVLine 正在回顾今年永久离开我们屏幕的许多电视节目。对你来说最艰难的告别是什么？",
+        "url": "https://www.tvline.com/2361062/tv-shows-that-ended-2026/",
+        "image": "https://www.tvline.com/img/gallery/60-tv-shows-have-ended-this-year-which-will-you-miss-most/l-intro-1798733921.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Thu, 31 Dec 2026 14:00",
+        "title": "如何观看除夕夜直播：纳什维尔的盛大狂欢",
+        "summary": "除夕现场：纳什维尔的盛大狂欢以一点乡村音乐风格庆祝新年。以下是观看时间、地点以及观看内容。",
+        "url": "https://www.tvline.com/2352634/how-watch-new-years-eve-live-nashvilles-big-bash/",
+        "image": "https://www.tvline.com/img/gallery/how-to-watch-new-years-eve-live-nashvilles-big-bash/l-intro-1797871955.jpg"
+      },
+      {
+        "source": "TVLine",
+        "time": "Thu, 31 Dec 2026 14:00",
+        "title": "如何观看 2026-27 棉花碗比赛",
+        "summary": "圣母大学对阵爱荷华大学的比赛定于元旦举行。以下是棉花碗比赛的开始时间、比赛人员以及在哪里可以通过直播电视和流媒体观看比赛。",
+        "url": "https://www.tvline.com/2353049/how-watch-2026-2027-cotton-bowl/",
+        "image": "https://www.tvline.com/img/gallery/how-to-watch-the-2026-27-cotton-bowl/l-intro-1798724237.jpg"
+      },
+      {
+        "source": "IndieWire",
+        "time": "Thu, 31 Dec 2026 20:00",
+        "title": "电影制片人马克·海曼对邪教了解很多——这就是为什么他的导演处女作是关于邪教的",
+        "summary": "这位《黑天鹅》和《骷髅双胞胎》的编剧向 IndieWire 讲述了他自己在“邪教”环境下的童年如何启发了《钟摆》，并提出了他自己对何...",
+        "url": "https://www.indiewire.com/features/interviews/mark-heyman-pendulum-cults-aronofsky-ai-1235240308/",
+        "image": ""
+      },
+      {
+        "source": "IndieWire",
+        "time": "Thu, 31 Dec 2026 18:40",
+        "title": "《剪刀手爱德华》、《亚当斯一家》和《圣诞夜惊魂》的编剧卡罗琳·汤普森去世，享年 70 岁",
+        "summary": "这位蒂姆·伯顿的长期合作者、《秘密花园》的编剧和《黑美人》的导演，于 2026 年 7 月公开分享了她的 ALS 诊断结果。",
+        "url": "https://www.indiewire.com/news/obituary/caroline-thompson-dead-tim-burton-screenwriter-1235240309/",
+        "image": ""
+      },
+      {
+        "source": "IndieWire",
+        "time": "Thu, 31 Dec 2026 17:47",
+        "title": "A24 购买洛杉矶 Los Feliz 3 剧院",
+        "summary": "该剧院此前曾作为美国电影资料馆的节目举办地，并将持续开放至 2027 年秋季。",
+        "url": "https://www.indiewire.com/news/breaking-news/a24-buys-los-feliz-3-theatre-east-los-angeles-1235240289/",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "日本女优娱乐",
+    "layout": "spotlight",
+    "sources": "新片番号(AVBase/JavBus/JavTrailers/1Pondo) + 港台暗黑娱乐 + 日文榜单综艺",
+    "items": [
+      {
+        "source": "新片番号 · JavTrailers",
+        "time": "最新上架",
+        "title": "[GOJI-126] jav",
+        "summary": "番号：GOJI-126 ｜ 发售日：最新上架",
+        "url": "https://javtrailers.com/video/h_1729goji00126",
+        "image": "https://images.javtrailers.com/digital/video/h_1729goji00126/h_1729goji00126ps.w360.webp"
+      },
+      {
+        "source": "新片番号 · 1Pondo无码",
+        "time": "2027-01-01",
+        "title": "[绫野遥] [010127_001] 绫野遥，来自邻居的顽皮的无胸罩妻子，早上倒垃圾",
+        "summary": "编号：010127_001｜演员：绫野遥｜歌曲日期：2027-01-01",
+        "url": "https://www.1pondo.tv/movies/010127_001/",
+        "image": "https://www.1pondo.tv/moviepages/010127_001/images/str.jpg"
+      },
+      {
+        "source": "暗黑娱乐速递",
+        "time": "Mon, 28 Dec 2026 23:59",
+        "title": "49歲傳奇AV女優近況曝光！昔簽約金達3億日圓 親揭實際到手沒多少 - Yahoo新聞",
+        "summary": "49歲傳奇AV女優近況曝光！昔簽約金達3億日圓 親揭實際到手沒多少    Yahoo新聞",
+        "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQdkUzdnpGZE1EeTgwT0NZWEg1LUZVb0RyTFNFbFBsS0IyN3F4bVdXNDhyY3cyRngyR3JSeXNZOTZKWnYyN1pCMGJQdXFTOV9MNmRGQUtxRkZRUVhDVEZMSHR1dE5TOGtnOURDek1DVE9BUU1zTUpWYWVKbmJEY2FyWV9TNkMwcW9TeFZiRHp4WlhjWmZINkEyUndka3dvYW0ycjRtTXZtUVJodXB6encwcjk4QWZYUjRCRnR4dGVpZGNaZlhBT1Fla3RDS1dXYkF5Z1JUc2tkcVczNldJRlBWSExtSGpsX0VUc2lFcHE5X25DM202dTF0ZHIydXhDVXdYZkhhd3U0Qy02a2dBUDQ5SjliWU9Tby01MnJlVTFPTDhRem9xdHcta3N3YlRvX2p5SURuMTRGWXpwV1BoZ2EyUW1GQjF3UXJwRS1QRzhoaW5VTF84a01VbklTZkh1d2tUaXlaeTdWZDdmTmZxV2JIVk1STkJibHRaQnJBcWxOeWNsNUJGdk56clVsSHE1bjkzZ3k5eg?oc=5",
+        "image": ""
+      },
+      {
+        "source": "暗黑娱乐速递",
+        "time": "Sat, 26 Dec 2026 03:01",
+        "title": "AV女優橫宮七海死訊疑造假！友人鬆口背後原因：想退圈、結婚生子 - 緯來新聞網",
+        "summary": "AV女優橫宮七海死訊疑造假！友人鬆口背後原因：想退圈、結婚生子    緯來新聞網",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUmpnaXlrVE41bW0xeDdiWVo2RnQxbFkwRkRzOWY0S29sOS05a1U3SHVBWURINmJ3clhTMDJwNjRuS2k5TGtmZDRpSEFmank5Sk80aWdMSGR1ZFhMUng0enhLTWdfZjRuckdCeThmcmtaREpQbUdOX1BhWjZJVk5WU0hpZHF2Zw?oc=5",
+        "image": ""
+      },
+      {
+        "source": "榜单与新作",
+        "time": "Thu, 31 Dec 2026 06:35",
+        "title": "18岁出道“遭受严重欺凌”的前传奇性感女星接受全面整容，欠税8000万……荣耀【背面】曝光 - TRILL",
+        "summary": "18岁出道“遭受严重欺凌”的前传奇性感女星接受全面整容，欠税8000万……荣耀【背面】曝光TRILL",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82b2Q1N0NmdGxaM2U1enBOdm1QaU80Y1YySXhtT1V1MDQ5TmRURUVwdU5WLVdONkhBa2FPUE9uX0ZacDB2TGN6RDg1WWtoQnc?oc=5",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "脱口秀",
+    "layout": "stage",
+    "sources": "Chortle / r/StandUpComedy / 欧美脱口秀 / 华语喜剧动态",
+    "items": [
+      {
+        "source": "Chortle",
+        "time": "Thu, 24 Dec 2026 14:40",
+        "title": "2026 年你在读什么？",
+        "summary": "Chortle 年度最受欢迎的故事",
+        "url": "https://www.chortle.co.uk/features/2026/12/24/62285/what_were_you_reading_in_2026%3F?rss",
+        "image": "https://www.chortle.co.uk/images/photos/small/2026-top-5.jpg"
+      },
+      {
+        "source": "欧美脱口秀",
+        "time": "Sat, 19 Dec 2026 08:00",
+        "title": "喜剧演员透露一个深夜笑话如何改变了他的生活 - 雅虎",
+        "summary": "喜剧演员透露一个深夜笑话如何改变了他的生活 雅虎",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONzlGZnhGX3R2QkhZYkN4bEsycnR5cHdWQVRGN3VoV0hMb1UzajRXZHFCVnZQa2dhMnpUampKOGJSNm56UHllZnladHFJMWdOTTF6ZkhyeFVQNnVEYlM2dHU5Q0duRWpYcXU3dkM1SFhYaGZ4X0hmalpjZ3UzdmdIVnZxb1dpZDg?oc=5",
+        "image": ""
+      },
+      {
+        "source": "单口喜剧",
+        "time": "Tue, 10 Nov 2026 08:00",
+        "title": "海恩阿姨单口喜剧特辑《笑笑笑笑生》增设槟城及新加坡演出 - 联合日报",
+        "summary": "阿姨海恩单口喜剧特别节目“笑笑笑笑桑”增加槟城和新加坡演出    联合日报",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YT2pyVXZYZzh5WEhoUW9JbDE1bkU3ZXVrN29BRzRhYUlyekw0N1AzV29jWjdpRUctWk9hVExXcHQwWEtnY05yUHVGUmFqUFNucE93LUFCZ1RYWml4V3h0MmdMNFljRy0xdzRraDk2dw?oc=5",
+        "image": ""
+      },
+      {
+        "source": "单口喜剧",
+        "time": "Wed, 13 Oct 2021 07:00",
+        "title": "真人秀节目正在推动中国的单口喜剧热潮吗？ - 华人世界",
+        "summary": "真人秀节目正在推动中国的单口喜剧热潮吗？    华人世界",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFkeEFoMENFdUpYNk5qQ20xYVVYMlFWeUhHVnpIQ1FwRlowV3F6MzNVYUdNeDJsN2Y1ZXktMDA0UVp1Z29SVmYtZDhDRlpvYUVmRzJaR05pc2QwY0dNYXFNX2g4MVZSbmx3Vk1PNHY0TENBdDkxMmFhSE9JX3ZiNWk5NktLcVVsZzhJd1MwemM?oc=5",
+        "image": ""
+      },
+      {
+        "source": "单口喜剧",
+        "time": "Fri, 31 May 2024 07:00",
+        "title": "认识海外重新定义中国喜剧的女权主义单口喜剧 - RADII",
+        "summary": "认识一下在海外重新定义中国喜剧的女权主义单口喜剧 RADII",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUE15QlFFbEhKUWlqXzZaOWQ0elpaVWFpR0RuQ1gzS1NBRTJ3RDdlNzFJZ0NxNmxBRHh0WEZzVHR0djdRbzdNcnZSY0lJaW1RUXd3NUNYOHBSam5NM2VqOFhJbElGbzBHVDQ0cjNCUk4zVExJT2NrSVBwWXVZdlk1YllR?oc=5",
+        "image": ""
+      },
+      {
+        "source": "单口喜剧",
+        "time": "Thu, 19 Oct 2023 07:00",
+        "title": "中国女权主义者正在海外重建她们的运动 - 《经济学人》",
+        "summary": "中国女权主义者正在海外重建她们的运动 经济学人",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbGFpTUFJZVV2WXkwZzlDNXBtUkJneWZHY3lvbC1SOFVNV1JpUi1yNk96bnpjd1o5bjFTRmVFQjY4UG5RRGo4T3k3MHlCRUZhMWVwRDNJenMzRnF6V2FsMXR6VGlrdF9oNWIzemhCaERYc3RmTE9xcW5nUXpFSUhucFhxV0hXUUdlTzA5Y0xKRlVQNV82c1FaVi13QmJOUQ?oc=5",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "国际重大新闻",
+    "layout": "broadsheet",
+    "sources": "BBC World / The Guardian / NPR / Al Jazeera / NYT World",
+    "items": [
+      {
+        "source": "BBC World",
+        "time": "Fri, 01 Jan 2027 01:43",
+        "title": "雪崩掩埋克什米尔村庄 至少60人死亡",
+        "summary": "一位部长表示，由于极端的天气条件，尸体的打捞“非常困难”。",
+        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Fri, 01 Jan 2027 04:10",
+        "title": "贸易战升级，特朗普提高美国对加拿大汽车关税",
+        "summary": "专家表示，这些征税可能会扰乱北美汽车行业——该行业是仅次于中国的全球第二大汽车行业。",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Thu, 31 Dec 2026 21:09",
+        "title": "“古巴人最艰难的一年”——BBC 哈瓦那报道",
+        "summary": "英国广播公司 (BBC) 的威尔·格兰特 (Will Grant) 在古巴哈瓦那街头进行报道，美国发动袭击后，那里的局势依然高度紧张。",
+        "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Thu, 31 Dec 2026 21:46",
+        "title": "特朗普称美国正在努力将滞留的美国人带出古巴",
+        "summary": "美国总统表示，他已获悉以色列情报，古巴可能会袭击他佛罗里达州的庄园，但以色列前总理否认知情。",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+      },
+      {
+        "source": "BBC World",
+        "time": "Fri, 01 Jan 2027 02:52",
+        "title": "龙卷风袭击洛杉矶，强大的风暴颠覆了加州的新年庆祝活动",
+        "summary": "南加州正面临持续的过量降雨、大风和潜在的洪水。",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
+      },
+      {
+        "source": "The Guardian",
+        "time": "Thu, 31 Dec 2026 06:00",
+        "title": "30年后，非国大对南非政坛的统治地位是否正在减弱？",
+        "summary": "未能改善人民的生活和持续存在的腐败指控使该党在最近的选举中付出了高昂的代价随着 11 月地方选举的尘埃落定，南非人......",
+        "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+        "image": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e"
+      },
+      {
+        "source": "The Guardian",
+        "time": "Thu, 31 Dec 2026 05:00",
+        "title": "数万名阿拉伯少数民族在大规模驱逐令之前逃离尼日尔",
+        "summary": "人权组织称，军政府的“非法”命令可能导致马哈米德游牧民无国籍。数以万计的阿拉伯游牧民在 12 月 31 日最后期限之前逃离了尼日尔……",
+        "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+        "image": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=ddec56efea9053165e814176b1e55e29"
+      },
+      {
+        "source": "The Guardian",
+        "time": "Sun, 27 Dec 2026 16:48",
+        "title": "法国说唱歌手蒂亚科拉演出前，喀麦隆体育场发生碾压事故，造成至少 21 人死亡",
+        "summary": "数千人试图通过雅温得场馆的小入口，喀麦隆一座体育场内球迷排队时发生的挤压事件，造成至少 21 人死亡、31 人受伤。",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96"
+      }
+    ]
+  },
+  {
+    "category": "科技与 AI",
+    "layout": "bento",
+    "sources": "VentureBeat AI / MIT AI News / MarkTechPost / Google Research / IEEE / BBC Tech",
+    "items": [
+      {
+        "source": "MIT AI News",
+        "time": "Thu, 31 Dec 2026 11:00",
+        "title": "人工智能驱动的方法可以释放更强大的聚变能源磁铁",
+        "summary": "麻省理工学院的研究人员开发了一种方法来模拟超导磁体中微观结构缺陷的影响，从而实现更小的聚变反应堆。",
+        "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+        "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC"
+      },
+      {
+        "source": "MIT AI News",
+        "time": "Wed, 23 Dec 2026 09:40",
+        "title": "塞缪尔·马登 (Samuel Madden) 被任命为电气工程和计算机科学系系主任",
+        "summary": "作为一名领先的数据库系统研究员，Madden 为这一职位带来了学术成就、教学和全研究所领导力的记录。",
+        "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+        "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc"
+      },
+      {
+        "source": "MarkTechPost",
+        "time": "Thu, 31 Dec 2026 17:58",
+        "title": "CMU 的潜在空间编程将 MiniMax-H3 的物理智商提升至 64.9%",
+        "summary": "卡内基梅隆大学的研究人员介绍了潜在空间编程，这是一种无需训练的方法，其中法学硕士可以编辑冻结的生成模型的潜在变量。作者报告 MiniMax-H3 不断上升......",
+        "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+        "image": "https://www.youtube.com/embed/Kzend4JQKIk"
+      },
+      {
+        "source": "MarkTechPost",
+        "time": "Thu, 31 Dec 2026 10:33",
+        "title": "2027 年的人工智能：展望以及 2020 年以来我们如何实现这一目标",
+        "summary": "到 2027 年，预计人工智能代理的工作时间会更长，相同质量的成本会更低，并且需要更多的检查。本指南展示了人工智能从 2020 年到 2026 年的演变过程。它涵盖了 OpenAI、Goo...",
+        "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+        "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-in-2027-v2-01-timeline.png"
+      },
+      {
+        "source": "MarkTechPost",
+        "time": "Thu, 31 Dec 2026 08:32",
+        "title": "阿里巴巴 Qwen 发布 Qwen-Audio-4 Live、ASR 和 TTS 语音模型",
+        "summary": "阿里巴巴 Qwen 发布了 Qwen-Audio-4，一系列 3 个托管语音模型。 Live 处理全双工对话的费用为每活动分钟 0.039 美元，ASR 涵盖 153 种语言，TTS 涵盖...",
+        "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+        "image": "https://www.youtube.com/embed/dldqwevCLcc"
+      },
+      {
+        "source": "Google Research",
+        "time": "Wed, 23 Dec 2026 15:21",
+        "title": "将原始 NMR 光谱转化为精确的分子结构",
+        "summary": "普通科学",
+        "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+        "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif"
+      },
+      {
+        "source": "Google Research",
+        "time": "Fri, 18 Dec 2026 19:40",
+        "title": "Gemini 的数学证明发现",
+        "summary": "算法与理论",
+        "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+        "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg"
+      },
+      {
+        "source": "Google Research",
+        "time": "Fri, 18 Dec 2026 16:53",
+        "title": "超越瓶颈：使用 Model Specializer 快速构建 AI 原型",
+        "summary": "健康与生物科学",
+        "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+        "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif"
+      }
+    ]
+  },
+  {
+    "category": "哲学与思想",
+    "layout": "essay",
+    "sources": "Aeon / Daily Nous / The Philosophers' Magazine",
+    "items": [
+      {
+        "source": "Aeon",
+        "time": "Wed, 23 Dec 2026 11:01",
+        "title": "佩妮，在这里",
+        "summary": "在加利福尼亚州的狂野海岸，一位自由奔放的九十多岁老人用波斯诗歌和即兴钢琴迎接晚年 - 由 Aeon 视频观看",
+        "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+        "image": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto"
+      },
+      {
+        "source": "Daily Nous",
+        "time": "Thu, 31 Dec 2026 19:10",
+        "title": "哲学家评论美国袭击古巴",
+        "summary": "在《哲学走向战争》中，格雷厄姆·帕森斯（瓦萨）正在主持一系列哲学家关于美国袭击古巴的帖子。到目前为止，[...]哲学家对美国的评论发表...",
+        "url": "https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/",
+        "image": "https://dailynous.com/wp-content/uploads/2016/01/trump-2.jpg"
+      },
+      {
+        "source": "Philosophers' Mag",
+        "time": "Sat, 24 Oct 2026 21:45",
+        "title": "政治斯多葛主义：利普修斯的教训",
+        "summary": "在当代政治中对斯多葛主义的使用和误用中，瓦基尔·贝尔哈达德提出了学习贾斯图斯·利普修斯（Justus Lipsius，1547-1606）政治思想的理由。后政治...",
+        "url": "https://philosophersmag.com/political-stoicism-lessons-from-lipsius/",
+        "image": "https://philosophersmag.com/wp-content/uploads/2026/10/Screenshot-2026-10-23-at-2.08.39-PM-edited-1.png"
+      },
+      {
+        "source": "Philosophers' Mag",
+        "time": "Wed, 21 Oct 2026 04:35",
+        "title": "当时间变成一条线",
+        "summary": "Christoph Lüthy 研究了用线条表示时间的起源。 《当时间成为一条线》一文首次出现在《哲学家杂志》上。",
+        "url": "https://philosophersmag.com/when-time-became-a-line/",
+        "image": "https://philosophersmag.com/wp-content/uploads/2026/10/Playfair_TimeSeries-2.png"
+      }
+    ]
+  },
+  {
+    "category": "脑科学与生物前沿",
+    "layout": "lab",
+    "sources": "Nature Neuroscience / Quanta / ScienceDaily / Scientific American",
+    "items": [
+      {
+        "source": "Quanta Magazine",
+        "time": "Wed, 23 Dec 2026 15:18",
+        "title": "数学永远改变的一年",
+        "summary": "今年的视频回顾了数学领域的最大突破，必须跟上大量突破性的人工智能证明。数学变革之年的帖子...",
+        "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+        "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp"
+      },
+      {
+        "source": "ScienceDaily",
+        "time": "Thu, 31 Dec 2026 09:14",
+        "title": "微小芯片揭示了罕见肾癌的隐藏弱点",
+        "summary": "微型芯片肿瘤模型揭示了两种基因相似的癌症使用令人惊讶的不同策略来确保其血液供应。这一发现暴露了一个隐藏的...",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+        "image": "https://www.sciencedaily.com/images/1920/observing-cancers-in-chip-form.webp"
+      },
+      {
+        "source": "Scientific American",
+        "time": "Thu, 31 Dec 2026 13:00",
+        "title": "脑电波可能是理解意识的关键",
+        "summary": "一项新理论认为，脑电波比我们想象的更重要，并且可以解释意识的基本奥秘",
+        "url": "https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/",
+        "image": "https://static.scientificamerican.com/dam/asset/161b65a5-a116-47ef-8b8c-973338788a10/brainwaves-illo.jpg?m=1798473179.74&w=1200"
+      },
+      {
+        "source": "Scientific American",
+        "time": "Thu, 31 Dec 2026 12:00",
+        "title": "看看美国冰川是如何缩小的",
+        "summary": "该国的冰川正在以惊人的速度消失",
+        "url": "https://www.scientificamerican.com/article/see-how-u-s-glaciers-are-shrinking/",
+        "image": "https://static.scientificamerican.com/dam/asset/c4646f46-e837-4e9d-a0a9-a6657a3a139f/saw0227-Advances-shutterstock_2262576997.jpg?m=1798039567.587&w=1200"
+      },
+      {
+        "source": "Scientific American",
+        "time": "Wed, 30 Dec 2026 12:00",
+        "title": "扁虫可以再生整个大脑——研究人员正在研究如何再生",
+        "summary": "人类与大脑再生扁虫有共同的基因",
+        "url": "https://www.scientificamerican.com/article/flatworms-can-regenerate-their-entire-brains-and-researchers-are-learning-how/",
+        "image": "https://static.scientificamerican.com/dam/asset/c15e0a4d-5425-4ac3-bf33-2daf2e253d17/saw0227-Advances-sciam-brainworm5.jpg?m=1798038862.035&w=1200"
+      }
+    ]
+  },
+  {
+    "category": "战争与地缘冲突",
+    "layout": "dispatch",
+    "sources": "Bellingcat / Defense News / 国际冲突追踪",
+    "items": [
+      {
+        "source": "Defense News",
+        "time": "Thu, 31 Dec 2026 17:45",
+        "title": "被 SpaceX 拖慢，被俄罗斯干扰：乌克兰及其盟友需要快速替代星链卫星",
+        "summary": "乌克兰军队表示，随着俄罗斯电子战切断接入和星链服务速度放缓，他们正在失去无人机，这增加了欧洲寻找埃隆·马斯克网络替代品的紧迫性。",
+        "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2300466871.jpg"
+      },
+      {
+        "source": "Defense News",
+        "time": "Thu, 31 Dec 2026 16:40",
+        "title": "DARPA 探索开采小行星以获取火箭推进剂",
+        "summary": "军事研究机构表示，从小行星开采推进剂将使太空旅行变得更加实用。",
+        "url": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/NASA-Bennu-Asteroid-cover.jpg"
+      },
+      {
+        "source": "Defense News",
+        "time": "Thu, 31 Dec 2026 14:44",
+        "title": "五角大楼新报告称，中国奉行“预警即发射”的核态势",
+        "summary": "此类政策令军控专家感到担忧，他们指出在极端的时间压力下做出灾难性决定的危险。",
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
+        "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2232853511.jpg"
+      },
+      {
+        "source": "冲突防务动态",
+        "time": "Thu, 31 Dec 2026 17:37",
+        "title": "特朗普对 Axios 表示：“我们尚未就新的伊朗袭击做出决定” - Axios",
+        "summary": "特朗普对 Axios：“我们尚未就新的伊朗袭击做出决定” Axios",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5",
+        "image": ""
+      },
+      {
+        "source": "冲突防务动态",
+        "time": "Thu, 31 Dec 2026 20:15",
+        "title": "尽管声称存在违规行为，但俄罗斯和乌克兰在新年停火期间交换了更多囚犯 - BBC",
+        "summary": "尽管声称存在违规行为，但随着新年停火的实施，俄罗斯和乌克兰交换了更多囚犯",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+        "image": ""
+      },
+      {
+        "source": "冲突防务动态",
+        "time": "Fri, 01 Jan 2027 02:59",
+        "title": "特朗普表示德黑兰寻求地区谈判之际对伊朗袭击“没有迫在眉睫” - 路透中文网",
+        "summary": "特朗普表示，德黑兰寻求地区谈判，对伊朗袭击“不会立即发生” 路透",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+        "image": ""
+      },
+      {
+        "source": "冲突防务动态",
+        "time": "Thu, 31 Dec 2026 20:51",
+        "title": "德黑兰的秘密计划和一个严重错误如何重塑了伊朗战争 - 纽约时报中文网",
+        "summary": "德黑兰的秘密计划和一个严重错误如何重塑伊朗战争 纽约时报",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRzQjlYNThwcnVlT3FXS2dDREp5b1JZczE2VFNJR1lzYjlGTXFjbkFtbXlucldzYWZWN1RvWXZHY2hTeDRtQjlxbEtWZTVjdkpWY0VGek1KMGRWZHkyRXZJc2lkeWRQOEp5aWN0c2RnX2lrQ21PMHZvMmhORXU5a1ZPa19TSVJMSDVkNnRIM0NqelBoS0Y4WFJKU1F2QQ?oc=5",
+        "image": ""
+      },
+      {
+        "source": "冲突防务动态",
+        "time": "Thu, 31 Dec 2026 09:56",
+        "title": "俄罗斯和乌克兰进入为期两天的新年停火，准备交换更多囚犯 - NPR",
+        "summary": "俄罗斯和乌克兰进入为期 2 天的新年停火，准备交换更多囚犯 NPR",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WjV0VHJUNy1FclozRWNrU3RvdDdHWElLRVZnSzhENWE0Sy1RbFNORU5xbldSVzhVa2RGQzF2eFNxeFh0VEw5T2pHbV9VMzRlZTRtWEw5bzZJYTVwajVRZ242eDd2U0JYOEViZW90cmdtVEpkM3c?oc=5",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "category": "国内新闻事件",
+    "layout": "china",
+    "sources": "BBC 中文 / 德国之声中文 / 纽约时报中文网 / 联合早报检索",
+    "items": [
+      {
+        "source": "BBC 中文",
+        "time": "Thu, 31 Dec 2026 15:58",
+        "title": "習近平新年賀詞冀台胞參與「和平發展」學者：論述轉趨「懷柔」",
+        "summary": "中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。",
+        "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Fri, 01 Jan 2027 02:36",
+        "title": "印控克什米爾雪崩造成嚴重傷亡",
+        "summary": "一名部長表示，由於天氣條件極端惡劣，遺體搜索工作「面臨困難」。",
+        "url": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Fri, 01 Jan 2027 04:18",
+        "title": "從 Gucci 到 Lululemon：老闆失言如何損害企業生意？",
+        "summary": "公司領導人若發表不合言論可能會引發反彈，而要平息這些反彈則需耗費時日。",
+        "url": "https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Fri, 01 Jan 2027 01:33",
+        "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
+        "summary": "這位蘇格蘭歌手中風後奇蹟般康復，令她重獲新生，並對抱有遠大的抱負。",
+        "url": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg"
+      },
+      {
+        "source": "BBC 中文",
+        "time": "Fri, 01 Jan 2027 01:33",
+        "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
+        "summary": "我們的大腦和腸道之間有著深刻的連結——那麼，正確的食物能否促進我們的心理健康呢？",
+        "url": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS&at_campaign=rss",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/405c/live/15dd0e50-0583-11f2-a92a-09596270a234.jpg"
+      },
+      {
+        "source": "德国之声中文",
+        "time": "2026-12-31T15:18:00Z",
+        "title": "陈吉宁、王忠林等被罢免人大代表资格",
+        "summary": "",
+        "url": "https://www.dw.com/zh/陈吉宁、王忠林等被罢免人大代表资格/a-80326908?maca=chi-rss-chi-all-1127-xml-atom",
+        "image": ""
+      },
+      {
+        "source": "德国之声中文",
+        "time": "2026-12-31T15:02:00Z",
+        "title": "中國公布《反間諜法實施條例》 納入AI與無人機",
+        "summary": "",
+        "url": "https://www.dw.com/zh/中國公布《反間諜法實施條例》-納入ai與無人機/a-80324205?maca=chi-rss-chi-all-1127-xml-atom",
+        "image": ""
+      },
+      {
+        "source": "德国之声中文",
+        "time": "2026-12-31T14:50:00Z",
+        "title": "告别动荡的2026 世界盼望和平",
+        "summary": "",
+        "url": "https://www.dw.com/zh/告别动荡的2026-世界盼望和平/a-80326676?maca=chi-rss-chi-all-1127-xml-atom",
+        "image": ""
+      }
+    ]
+  }
+]
